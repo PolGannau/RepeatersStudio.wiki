@@ -36,3 +36,5 @@
 
 
 ## Team Photo
+
+![Team photo](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Team%20Photo.jpeg?raw=true)
