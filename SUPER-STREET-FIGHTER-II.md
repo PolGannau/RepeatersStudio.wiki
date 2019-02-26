@@ -1,5 +1,3 @@
-# STREET FIGHTER II
-
 
 ## Team Members
 
