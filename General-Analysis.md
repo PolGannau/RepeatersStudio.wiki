@@ -95,6 +95,8 @@ ___
 The series is about to add another game title, *Samurai Shodown VII* early summer 2019.
 
 ## Market Positioning
+Due to the low stock the games were selling for seven times the cost ($119.19 or $213 in 2019).
+The original arcade version of the game, was awarded as the *Best Game of 1991* in their *Fifth Annual Grand Prize* and also won in the genre of *Best Action Game*.
 
 ## History of the Game
 
