@@ -35,6 +35,10 @@ In the game Ryu is a pretty standard character, being able to fit an all-rounder
 Ryu's most notable moves in-game are the following three. First, the Hadoken (translating to Surge Fist), a blast of energy focused on the fighter's hands and then propelled forward. Second, the Shoryuken (translating to Rising Dragon Fist), which is a rising uppercut followed by a spinning motion. Lastly we find the Tatsumaki Senpukyaku(also known as and translating to Hurricane Kick), which is a move performed by propelling oneself in a circular motion while executing kicks, in a movement similar to that of a spinning top but mid-air.
 
 ![Hadoken](https://cdn.discordapp.com/attachments/556547182443102260/556547368342781964/hadouken.gif)
+![Tatsumaki](https://cdn.discordapp.com/attachments/556547182443102260/556559206090539009/Ryu-SF2-Tatsumaki-Senpuukyaku.gif)
+![Shoryuken](https://cdn.discordapp.com/attachments/556547182443102260/556547382934765582/Ryu-SF2-Shoryuken_1.gif)
+
+> Ryu's Hadoken, Tatsumaki and Shoryuken.
 
 **Chun-Li**
 
