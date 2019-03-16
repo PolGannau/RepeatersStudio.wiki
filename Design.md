@@ -52,20 +52,32 @@ Ken is, together with Ryu and Sagat, one of the only characters that got passed 
 
 **Zangief**
 
-Zangief is one of the playable characters in Street Fighter II: World Warrior. He is regarded as a Russian Hero and may also be known as "The Red Cyclone". Zangief fights for the glory of his country, using a wide array of wrestling-style moves.
+Zangief is one of the playable characters in Street Fighter II: World Warrior. He is a pro wrestler(known as "The Red Cyclone") and is regarded as a Russian Hero. Zangief fights for the glory of his country, using a wide array of wrestling-style moves.
 
 In game Zangief works mainly as a grappler, rooting the enemy with his especial attacks and having multiple movements that allow him to control the flow of combat by moving, interrupting or disabling his opponents. 
 
-Zangief has multiple iconic moves, the most important of them being the Screw Piledriver, the Double Lariat and the Suplex. The first one is used by grabbing the opponent and dropping them to the ground from the air in a spinning motion. The second by opening both arms and spinning into the enemy. The last one is a classic suplex, grabbing the opponent over one's head and dropping them by falling backwards.
+Zangief has multiple iconic moves, the most important of them being the Screw Piledriver (or Spinning Piledriver), the Double Lariat and the Suplex. The first one is used by grabbing the opponent and dropping them to the ground from the air in a spinning motion. The second by opening both arms and spinning into the enemy. The last one is a classic suplex, grabbing the opponent over one's head and dropping them by falling backwards.
 
  
 **Dhalsim**
 
+Dhalsim is one of the characters which are playable in Street Fighter II: World Warrior. He is a Yogi master who seeks to help his village in India through winning the World Tournament. By being able to master his own body, he is capable of exerting it to unreasonable lengths, elongating different parts of it at his will. He is also able to breathe fire.
 
+Dhalsim in game is a control character, being able to attack from afar or to crowd control from up close, he depends on managing the flow of combat in order to wear off his opponents.
+
+Dhalsim counts with various notably distinctive attacks. First we have the Yoga Flame and Fire, in which he breathes fire in order to damage the enemy. Flame is close up crowd control and damage, Fire is a long range projectile. Then we have the Yoga Mummy, a dash which can be used to deal damage and close the gap from your opponent. Lastly we have multiple attacks in which dhalsim elongates his arms and legs in order to hit from affar, being the most noticeable considering the background from the character.
 
 **E. Honda**
 
+Edmond Honda(more popularly known as E. Honda) is another playable character from Street Fighter II: World Warrior, first introduced to the franchise in this game. He is a sumo wrestler from Japan who wants to prove his style, being elaborated in the lore his reasoning is that "is only natural that a Sumo should become the World's strongest".
+
+In game E.Honda is a ngrappler which boasts of multiple ways of approaching the enemy in order to attack with one of his many techniques. Favoring an agressive and close up playstyle, E.Honda lacks in range but makes up for it in mobility and control techniques.
+
+E.Honda has two very distinctive grapples, the Bear Hug and the Knee bash, both of which crowd control the opponent while dealing damage. He also has a couple of has closers, the most notable one being his Sumo Smash. His signature attack however, is The Hundred Hand Slaps, in which he covers the area in front of him by slapping in a cone. Hundred Hand Slaps is higly similar to Chun-Li's Lightning Kick.
+
 **Blanka**
+
+
 
 **Guile**
 
