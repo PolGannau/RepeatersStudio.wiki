@@ -50,7 +50,7 @@ _(Up to 2006)_
 * Xbox.
 * PlayStation Prtable
 
-# Similar Game
+# Similar Games
 
 * **Tekken:** 
 * **Mortal Combat:** 
