@@ -74,6 +74,8 @@ _(Up to 2006)_
 
 It was different from the other games of the same genre since it the control of the character had dependence on what buttons the player was pressing, so the actions done by the user had a more deep connection with the on going action on the screen.
 
+___
+
 * **Mortal Combat** 
 *Mortal Kombat* is a fighting game is a series as *Tekken* and *Street Fighter*. It was created by Ed Boon and John Tobias in 1992. I was first released in arcade machines by *Midway Games* and later it was also available in consoles.
 
@@ -81,6 +83,8 @@ It was different from the other games of the same genre since it the control of 
 > *Mortal Kombat Screenshot*
 
 This series are known because of the amount of blood and violence shown in screen, as it is also known by *fatalities* as a special movement, each one with a different combination of buttons, that allows the player who is about to win to end its adversary. Now the series will have a new memeber *Mortal Kombat XI* to be released in April 2019.
+
+___
 
 * **Samurai Shodown** 
 *Samurai Shodown* also known as *Samurai Spirits* in Japan is also a game series in fighting genre developed and published by *SNK*. It was initially released on the game console *MVS* of Neo-Geo.
