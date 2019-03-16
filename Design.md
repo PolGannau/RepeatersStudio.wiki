@@ -73,11 +73,11 @@ Edmond Honda(more popularly known as E. Honda) is another playable character fro
 
 In game E.Honda is a ngrappler which boasts of multiple ways of approaching the enemy in order to attack with one of his many techniques. Favoring an agressive and close up playstyle, E.Honda lacks in range but makes up for it in mobility and control techniques.
 
-E.Honda has two very distinctive grapples, the Bear Hug and the Knee bash, both of which crowd control the opponent while dealing damage. He also has a couple of has closers, the most notable one being his Sumo Smash. His signature attack however, is The Hundred Hand Slaps, in which he covers the area in front of him by slapping in a cone. Hundred Hand Slaps is higly similar to Chun-Li's Lightning Kick.
+E.Honda has two very distinctive grapples, the Bear Hug and the Knee bash, both of which crowd control the opponent while dealing damage. He also has a couple of closers, the most notable one being his Sumo Smash. His signature attack however, is The Hundred Hand Slaps, in which he covers the area in front of him by slapping in a cone. Hundred Hand Slaps is higly similar to Chun-Li's Lightning Kick.
 
 **Blanka**
 
-
+Blanka (whose real name is Jimmy) is one of the playable characters first introduced into the Street Fighter franchise in Street Fighter II: World Warrior. He's a mutated man who's become feral after living in the Brazilian jungles. Despite his appareance 
 
 **Guile**
 
