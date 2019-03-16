@@ -53,3 +53,8 @@ _(Up to 2006)_
 ![](https://upload.wikimedia.org/wikipedia/commons/3/3b/Video_game-20061027.jpg)
 
 There are some games that made competition with this one like: **Morthal Kombat**, **WWF**, **Samurai Showdown**, and more.
+
+[< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki) /
+[Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/Design)
+
+[Go to Top](#genre)
