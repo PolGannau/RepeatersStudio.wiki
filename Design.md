@@ -17,6 +17,11 @@
 > [Character Hitboxes](#character-hitboxes)
 
 ## Narrative Structure
+
+Street Fighter II has little to no narrative structure, relying in a simple linear story mode, which only differs in opponent order and ending for each character, simply giving us a glimpse at their personalities through the victory quotes and the final scene which shows us the realisation of each character after winning, letting the player see the aftermatch of the tournament together mith the morals of each character.
+
+
+
 ## Characters
 ## Stages
 ## Gameplay Mechanics
