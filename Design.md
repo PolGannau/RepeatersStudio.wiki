@@ -52,11 +52,16 @@ Ken is, together with Ryu and Sagat, one of the only characters that got passed 
 
 **Zangief**
 
-Zangief is one of the playable characters in Street Fighter II: World Warrior. He is regarded as a Russian Hero and may also be known as "The Red Cyclone". Zangief fights for the glory of his country.
+Zangief is one of the playable characters in Street Fighter II: World Warrior. He is regarded as a Russian Hero and may also be known as "The Red Cyclone". Zangief fights for the glory of his country, using a wide array of wrestling-style moves.
 
 In game Zangief works mainly as a grappler, rooting the enemy with his especial attacks and having multiple movements that allow him to control the flow of combat by moving, interrupting or disabling his opponents. 
 
+Zangief has multiple iconic moves, the most important of them being the Screw Piledriver, the Double Lariat and the Suplex. The first one is used by grabbing the opponent and dropping them to the ground from the air in a spinning motion. The second by opening both arms and spinning into the enemy. The last one is a classic suplex, grabbing the opponent over one's head and dropping them by falling backwards.
+
+ 
 **Dhalsim**
+
+
 
 **E. Honda**
 
