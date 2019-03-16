@@ -44,13 +44,17 @@ Chun-li's most notable moves in-game are the following three. First we have the 
 
 **Ken Masters**
 
-Ken is the deuteragonist of the Street Fighter franchise, having a kit identical to that of Ryu's in the Street Fighter II: World Warrior intsllment. Ken, similar to Ryu, is a dedicated fighter which strives to improve by fighting many different opponents. However, he shows more restraint than Ryu in order to not endanger his private life.
+Ken is the deuteragonist of the Street Fighter franchise, having a kit identical to that of Ryu's in the Street Fighter II: World Warrior intsllment. Ken, similar to Ryu, is a dedicated fighter which strives to improve by fighting many different opponents. However, he shows more restraint than Ryu in order to not endanger his private life. He is described to be Ryu's childhood friend, but also his best one. 
 
 In game, Ken is an all rounder. Since his Kit is the same as Ryu's, his options are the same as well. He also has the same special attacks, those being the Hadoken, Shoryuken and Tatsumaki Senpukyaku.
 
+Ken is, together with Ryu and Sagat, one of the only characters that got passed from the first installment of the franchise.
+
 **Zangief**
 
+Zangief is one of the playable characters in Street Fighter II: World Warrior. He is regarded as a Russian Hero and may also be known as "The Red Cyclone". Zangief fights for the glory of his country.
 
+In game Zangief works mainly as a grappler, rooting the enemy with his especial attacks and having multiple movements that allow him to control the flow of combat by moving, interrupting or disabling his opponents. 
 
 **Dhalsim**
 
