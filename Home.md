@@ -52,4 +52,4 @@ The game is composed by short combats between one player and the CPU, or between
 
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis)
 
-[Go to Top](#street-fighter-ii:-the-world-warrior)
+[Go to Top](home)
