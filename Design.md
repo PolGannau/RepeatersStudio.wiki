@@ -18,11 +18,41 @@
 
 ## Narrative Structure
 
-Street Fighter II has little to no narrative structure, relying in a simple linear story mode, which only differs in opponent order and ending for each character, simply giving us a glimpse at their personalities through the victory quotes and the final scene which shows us the realisation of each character after winning, letting the player see the aftermatch of the tournament together mith the morals of each character.
+**Street Fighter II: World Warrior** has little to no narrative structure, relying in a simple linear story mode, which only differs in opponent order and ending for each character, simply giving us a glimpse at their personalities through the victory quotes and the final scene which shows us the realisation of each character after winning, letting the player see the aftermatch of the tournament in each scenario explaining a different story.
 
 
 
 ## Characters
+
+### Playable Characters
+
+**Ryu**
+
+**Chun-Li**
+
+**Ken Masters**
+
+**Zangief**
+
+**Dhalsim**
+
+**E. Honda**
+
+**Blanka**
+
+**Guile**
+
+### Non-Playable Characters
+
+
+**Sagat**
+
+**Balrog**
+
+**Vega**
+
+**M. Bison**
+
 ## Stages
 ## Gameplay Mechanics
 ### Difficulty
