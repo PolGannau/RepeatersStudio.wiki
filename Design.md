@@ -32,7 +32,7 @@ Ryu is the main character in the Street Fighter franchise, working as face for t
 
 In the game Ryu is a pretty standard character, being able to fit an all-rounder playstyle. Not dedicated to grapples or control, nor being extremly fast or a slow heavy hitter. A mid point character with no preset style.
 
-Ryu's most notable moves in-game are the following three. First, the Hadoken (translating to Surge Fist), a blast of energy focused on the fighter's hands and then propelled forward. Second, the Shoryuken (translating to Rising Dragon Fist), which is a rising uppercut followed by a spinning motion. Lastly we find the Tatsumaki (also known as and translating to Hurricane Kick), which is a move performed by propelling oneself in a circular motion while executing kicks, in a movement similar to that of a spinning top but mid-air.
+Ryu's most notable moves in-game are the following three. First, the Hadoken (translating to Surge Fist), a blast of energy focused on the fighter's hands and then propelled forward. Second, the Shoryuken (translating to Rising Dragon Fist), which is a rising uppercut followed by a spinning motion. Lastly we find the Tatsumaki Senpukyaku(also known as and translating to Hurricane Kick), which is a move performed by propelling oneself in a circular motion while executing kicks, in a movement similar to that of a spinning top but mid-air.
 
 **Chun-Li**
 
@@ -40,11 +40,17 @@ Chun-Li was the first female character to ever appear as a fighter in the street
 
 In game Chun-Li is one of the faster characters, boasting multiple hit combos and movility. Her kit can be mainly described as fit for those who are mainly agressive players, but since she has also a fair bit of range she can't be denied as capable of a safe and stable playstyle.
 
-Chun-li's most notable moves in-game are the following three. First we have the Kikoken(translating to Quigong Fist), similar to the Hadoken but bearing smaller power, Chun-Li fires and energy ball from her palms that deals damage on impact. Second we have the Hyakuretsukyaku (translating to Hundred Rending Legs, and commonly known as Lightning Kick), in which a rapid succession of kicks is performed, the quantity of kicks defined by how fast the player can press the attack button. Lastly we have the Spinning Bird Kick, which is similar to Ryu's Tatsumaki, but having the main difference of Chun-Li being upside down while performing it and having both legs extended, as if propelling herself from the rotating motion (whihc is the case in latter installments of the franchise). 
+Chun-li's most notable moves in-game are the following three. First we have the Kikoken(translating to Quigong Fist), similar to the Hadoken but bearing smaller power, Chun-Li fires and energy ball from her palms that deals damage on impact. Second we have the Hyakuretsukyaku (translating to Hundred Rending Legs, and commonly known as Lightning Kick), in which a rapid succession of kicks is performed, the quantity of kicks defined by how fast the player can press the attack button. Lastly we have the Spinning Bird Kick, which is similar to Ryu's Tatsumaki, but having the main difference of Chun-Li being upside down while performing it and having both legs extended, as if propelling herself from the rotating motion (whihc is the case in latter installments of the franchise). The motion in the Spinning Bird Kick is started by Chun-Li pushing herself off the ground with her hands. 
 
 **Ken Masters**
 
+Ken is the deuteragonist of the Street Fighter franchise, having a kit identical to that of Ryu's in the Street Fighter II: World Warrior intsllment. Ken, similar to Ryu, is a dedicated fighter which strives to improve by fighting many different opponents. However, he shows more restraint than Ryu in order to not endanger his private life.
+
+In game, Ken is an all rounder. Since his Kit is the same as Ryu's, his options are the same as well. He also has the same special attacks, those being the Hadoken, Shoryuken and Tatsumaki Senpukyaku.
+
 **Zangief**
+
+
 
 **Dhalsim**
 
