@@ -27,7 +27,12 @@
 ### Playable Characters
 
 **Ryu**
-Ryu is the main character in the Street Fighter franchise, working as face for the game as well as a protagonist for the story and lore behind each installment. Ryu is portrayed as a dedicated martial artist who lives for the fight and who is only focused on imporving and mastering his martial arts style.
+
+Ryu is the main character in the Street Fighter franchise, working as face for the game as well as a protagonist for the story and lore behind each installment. Ryu is portrayed as a dedicated martial artist who lives for the fight and who is only focused on imporving and mastering his martial arts style, called Ansatsuken(in the Street Fighter lore portraied as a martial art designated to slaying one's opponent).
+
+In the game Ryu is a pretty standard character, being able to fit an all-rounder playstyle. Not dedicated to grapples or control, nor being extremly fast or a slow heavy hitter. A mid point character with not preset style.
+
+Ryu's most notable moves in-game are the following three. First, the Hadoken (translating to Surge Fist), a blast of energy focused on the fighter's hands and then propelled forward. Second, the Shoryuken (translating to Rising Dragon Fist), which is a rising uppercut followed by a spinning motion. Lastly we find the Tatsumaki (also known as and translating to Hurricane Kick), which is a move performed by propelling oneself in a circular motion while executing kicks, in a movement similar to that of a spinning top but mid-air.
 
 **Chun-Li**
 
