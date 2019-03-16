@@ -36,6 +36,12 @@ Ryu's most notable moves in-game are the following three. First, the Hadoken (tr
 
 **Chun-Li**
 
+Chun-Li was the first female character to ever appear as a fighter in the street fighter series. In the story she is an Interpol officer versed in martial arts who seeks revenge for his late father, who died at the hands of M. Bison. She uses Kung-Fu as main martial art.
+
+In game Chun-Li is one of the faster characters, boasting multiple hit combos and movility. Her kit can be mainly described as fit for those who are mainly agressive players, but since she has also a fair bit of range she can't be denied as capable of a safe and stable playstyle.
+
+Chun-li's most notable moves in-game are the following three. First we have the Kikoken(translating to Quigong Fist), similar to the Hadoken but bearing smaller power, Chun-Li fires and energy ball from her palms that deals damage on impact. Second we have the Hyakuretsukyaku (translating to Hundred Rending Legs, and commonly known as Lightning Kick), in which a rapid succession of kicks is performed, the quantity of kicks defined by how fast the player can press the attack button. Lastly we have the Spinning Bird Kick, which is similar to Ryu's Tatsumaki, but having the main difference of Chun-Li being upside down while performing it and having both legs extended, as if propelling herself from the rotating motion (whihc is the case in latter installments of the franchise). 
+
 **Ken Masters**
 
 **Zangief**
