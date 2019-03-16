@@ -101,7 +101,11 @@ All non-playable characters are avaliable to fight against after beating the 7 o
 
 Sagat was the previos world champion but was defeated by Ryu who scarred his chest. He thinks of Ryu as the only man who he can consider a worthy adversary. 
 
+Sagat is an adversary who fights 
+
 **Balrog**
+
+
 
 **Vega**
 
