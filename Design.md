@@ -46,7 +46,7 @@ Chun-li's most notable moves in-game are the following three. First we have the 
 
 Ken is the deuteragonist of the Street Fighter franchise, having a kit identical to that of Ryu's in the Street Fighter II: World Warrior intsllment. Ken, similar to Ryu, is a dedicated fighter which strives to improve by fighting many different opponents. However, he shows more restraint than Ryu in order to not endanger his private life. He is described to be Ryu's childhood friend, but also his best one. 
 
-In game, Ken is an all rounder. Since his Kit is the same as Ryu's, his options are the same as well. He also has the same special attacks, those being the Hadoken, Shoryuken and Tatsumaki Senpukyaku.
+In game, Ken is an all rounder. Since his Kit is the same as Ryu's, with minor ajustments, his options are the same as well. He also has the same special attacks, those being the Hadoken, Shoryuken and Tatsumaki Senpukyaku. Ken has slightly faster attacks and a more powerful Hadoken, but less stability than Ryu. 
 
 Ken is, together with Ryu and Sagat, one of the only characters that got passed from the first installment of the franchise.
 
@@ -89,11 +89,15 @@ Guile is a playable character introduced into the franchise in Street Fighter II
 
 In game, Guile is a fast character which benefits the most of a reactionary playstile, due to his short range and small control capabilities. However, since he's a fast character, his playstyle can also be approached in an "upclose and personal" fighting manner, more on the high risk high reward spectre.
 
+Guile has some notable special attacks. In the first place we find Sonic Boom, a harrass-like ranged attack which consists of a projectile launched forward. Secondly we find Flash Kick, a kick upwards ended in a backflip. At last we have a classic supplex. 
+
 ### Non-Playable Characters
 
 All non-playable characters are avaliable to fight against after beating the 7 other playable ones in story modes. All of them would also be later implemented into the next installment of the franchise Super Street Fighter II.
 
 **Sagat**
+
+Sagat was the previos world champion but was defeated by Ryu who scarred his chest. He thinks of Ryu as the only man who he can consider a worthy adversary. 
 
 **Balrog**
 
