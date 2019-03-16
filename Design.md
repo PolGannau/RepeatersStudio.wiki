@@ -73,16 +73,25 @@ Edmond Honda(more popularly known as E. Honda) is another playable character fro
 
 In game E.Honda is a ngrappler which boasts of multiple ways of approaching the enemy in order to attack with one of his many techniques. Favoring an agressive and close up playstyle, E.Honda lacks in range but makes up for it in mobility and control techniques.
 
-E.Honda has two very distinctive grapples, the Bear Hug and the Knee bash, both of which crowd control the opponent while dealing damage. He also has a couple of closers, the most notable one being his Sumo Smash. His signature attack however, is The Hundred Hand Slaps, in which he covers the area in front of him by slapping in a cone. Hundred Hand Slaps is higly similar to Chun-Li's Lightning Kick.
+E.Honda has two very distinctive grapples, the Bear Hug and the Knee bash, both of which crowd control the opponent while dealing damage. He also has a couple of closers, the most notable one being his Sumo Headbutt. His signature attack however, is The Hundred Hand Slaps, in which he covers the area in front of him by slapping in a cone. Hundred Hand Slaps is higly similar to Chun-Li's Lightning Kick.
 
 **Blanka**
 
-Blanka (whose real name is Jimmy) is one of the playable characters first introduced into the Street Fighter franchise in Street Fighter II: World Warrior. He's a mutated man who's become feral after living in the Brazilian jungles. Despite his appareance 
+Blanka (whose real name is Jimmy) is one of the playable characters first introduced into the Street Fighter franchise in Street Fighter II: World Warrior. He's a mutated man who's become feral after living in the Brazilian jungles. Despite his appareance he is said to be quite tame and in high appreciation of his relations of frienship and family.
+
+Blanka in game is an all-rounder character, mostly benefitted from hit and run tactics, cinsidering its capability for closing the gap and crowd control.
+
+Blanka has two attacks which are his most iconic ones. First the Electric Shock attack, which leaves him unable to move but on contact with enemies it stuns briefly and damages them. Then we have all the Rolling Attacks, in which he curls as a ball and dashes forward. Blanka also possesses a grapple which is known as the Head Bite, in which he hugs the enemy from the waist up with his legs in orther to bite their head (as the name states).
 
 **Guile**
 
+Guile is a playable character introduced into the franchise in Street Fighter II: World Warrior. He's a USA Air Force Major in a quest to defeat an evil organisation (called Shadaloo, which is run by M. Bison) and finding his best friend. His style is reminiscent of boxing with a mixture of kick-based martial arts.
+
+In game, Guile is a fast character which benefits the most of a reactionary playstile, due to his short range and small control capabilities. However, since he's a fast character, his playstyle can also be approached in an "upclose and personal" fighting manner, more on the high risk high reward spectre.
+
 ### Non-Playable Characters
 
+All non-playable characters are avaliable to fight against after beating the 7 other playable ones in story modes. All of them would also be later implemented into the next installment of the franchise Super Street Fighter II.
 
 **Sagat**
 
