@@ -83,6 +83,12 @@ It was different from the other games of the same genre since it the control of 
 This series are known because of the amount of blood and violence shown in screen, as it is also known by *fatalities* as a special movement, each one with a different combination of buttons, that allows the player who is about to win to end its adversary. Now the series will have a new memeber *Mortal Kombat XI* to be released in April 2019.
 
 * **Samurai Shodown** 
+*Samurai Shodown* also known as *Samurai Spirits* in Japan is also a game series in fighting genre developed and published by *SNK*. It was initially released on the game console *MVS* of Neo-Geo.
+
+![Samurai Shodown](https://i.ytimg.com/vi/TQNUooWQbZE/maxresdefault.jpg)
+> *Samurai Shodown Screenshot*
+
+The series is about to add another game title, *Samurai Shodown VII* early summer 2019.
 
 ## Market Positioning
 
