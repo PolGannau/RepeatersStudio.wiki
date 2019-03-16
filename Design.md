@@ -27,6 +27,7 @@
 ### Playable Characters
 
 **Ryu**
+Ryu is the main character in the Street Fighter franchise, working as face for the game as well as a protagonist for the story and lore behind each installment. Ryu is portrayed as a dedicated martial artist who lives for the fight and who is only focused on imporving and mastering his martial arts style.
 
 **Chun-Li**
 
