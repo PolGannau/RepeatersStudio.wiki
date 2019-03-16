@@ -4,9 +4,9 @@
 The **Street Fighter II: The World Warrior** is a game developed and released in 1991 by Capcom. It is found in the genre of fighting games originally playable in an arcade machine.
 This is a sequel of its predecesor Street Fighter, but offers multiple playable characters with their own style in fighting arts.
 
-The game is composed by short combats between one player and the CPU, or between two players. Each combat is divided in rounds (maximum of three) and the first to win 2 rounds wins the combat.
-
 ![Game Box](https://upload.wikimedia.org/wikipedia/en/thumb/1/1d/SF2_JPN_flyer.jpg/220px-SF2_JPN_flyer.jpg)
+
+The game is composed by short combats between one player and the CPU, or between two players. Each combat is divided in rounds (maximum of three) and the first to win 2 rounds wins the combat.
 
 ## Team Members
 
