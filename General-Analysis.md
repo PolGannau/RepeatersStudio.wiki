@@ -19,13 +19,16 @@ This game was made by _Capcom_ and in this game as different from the first one 
 
 ## Technical profile of the original arcade
 
+The **Street Fighter II: The World Warrior** first appeared on the arcade machine **CP System** created by *Capcom* which debuted in 1988.
+
+![](https://upload.wikimedia.org/wikipedia/commons/3/3b/Video_game-20061027.jpg)
+> *CP System* 
+
 * **CPU**: Motorola MC68000 16 bit running at 10 up to 12 MHz.
 * **RAM**: 64KB WORK RAM + 192KB VRAM.
 * **Sound card**: Yamaha YM2151 at 3.580MHz + OKI MSM6295 at 7.576MHz or Q-Sound at 4MHz.
 * **Screen**: 384x224 with a refresh rate of 60 Hz and 4096 colors on the screen from a 65,536 color palette.
 * **Controls**: played by one or two people with a joystick and 8 buttons.
-
-![](https://upload.wikimedia.org/wikipedia/commons/3/3b/Video_game-20061027.jpg)
 
 ### Consoles and computers that have this game.
 _(Up to 2006)_
@@ -63,9 +66,23 @@ _(Up to 2006)_
 
 ## Similar Games
 
-* **Tekken:** 
-* **Mortal Combat:** 
-* **Samurai Showdown:** 
+* **Tekken** 
+*Tekken* is a fighting game developed and published by *Namco*. It originally released in arcades in December 1994, as in 1995 it was released in *PlayStation*. Due to its popular entry in August 1995 it was succeeded by the sequel *Tekken 2*. 
+
+![Tekken Image](https://www.insertcoinclasicos.com/wp-content/uploads/2014/09/tekken1.gif)
+> *Tekken Screenshot*
+
+It was different from the other games of the same genre since it the control of the character had dependence on what buttons the player was pressing, so the actions done by the user had a more deep connection with the on going action on the screen.
+
+* **Mortal Combat** 
+*Mortal Kombat* is a fighting game is a series as *Tekken* and *Street Fighter*. It was created by Ed Boon and John Tobias in 1992. I was first released in arcade machines by *Midway Games* and later it was also available in consoles.
+
+![MK](https://images-na.ssl-images-amazon.com/images/I/51dto8bghWL.jpg)
+> *Mortal Kombat Screenshot*
+
+This series are known because of the amount of blood and violence shown in screen, as it is also known by *fatalities* as a special movement, each one with a different combination of buttons, that allows the player who is about to win to end its adversary. Now the series will have a new memeber *Mortal Kombat XI* to be released in April 2019.
+
+* **Samurai Shodown** 
 
 ## Market Positioning
 
