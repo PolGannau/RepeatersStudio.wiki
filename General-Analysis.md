@@ -1,7 +1,7 @@
 # Page Index
 > [Genre](#genre)
 
-> [Technical profile of the original arcade](#technical-profile-of-the-original-arcade)
+> [Technical Profile](#technical-profile)
 
 > [Similar Games](#similar-games)
 
@@ -17,7 +17,7 @@
 
 This game was made by _Capcom_ and in this game as different from the first one the velocity of the gameplay was a little bit slower and it has 8 character to play and 4 final bosses with a differend end for every character. The controller of the game was the same as his predecessor using combinations of one joystick and 6 buttons to execute special attacks during the fight, like the **hadouken** or the **dragon punch**, for example.
 
-## Technical profile of the original arcade
+## Technical pProfile
 
 The **Street Fighter II: The World Warrior** first appeared on the arcade machine **CP System** created by *Capcom* which debuted in 1988.
 
