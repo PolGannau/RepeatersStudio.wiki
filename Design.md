@@ -99,17 +99,27 @@ All non-playable characters are avaliable to fight against after beating the 7 o
 
 **Sagat**
 
-Sagat was the previos world champion but was defeated by Ryu who scarred his chest. He thinks of Ryu as the only man who he can consider a worthy adversary. 
+Sagat is a Muay-Thai master from Thail. He also was the previos world champion but was defeated by Ryu who scarred his chest. He thinks of Ryu as the only man who he can consider a worthy adversary. 
 
-Sagat is an adversary who fights 
+Sagat is an adversary who has both range and close up options, drifting toward control-like capabilities.
 
 **Balrog**
 
+Balrog is an african-american boxer. He was banned from formal competitions because of his brutality.
 
+Balrogs attacks are fast and mostly close-up style, making him an easy boss for hit and run strategies or crowd control loops.
 
 **Vega**
 
+Vega is an egocentric assassin and bullfighter, user of the Spanish Ninjutsu (a mix of ninjutsu with bullfighting and other spanish traditional arts).
+
+Vega is a fast boss, with gap closers and mainly close up attacks. 
+
 **M. Bison**
+
+M. Bison is the final boss for Street Fighter II: World Warrior. He's the head of a drug snuggling cartel known as Shadaloo, of which the other three bosses are operatives.
+
+M. Bison uses hard hitting attacks and gap closers in combination to leave little room for action. 
 
 ## Stages
 ## Gameplay Mechanics
