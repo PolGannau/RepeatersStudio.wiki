@@ -168,6 +168,7 @@ M. Bison uses hard hitting attacks and gap closers in combination to leave littl
 ![Roster](https://cdn.discordapp.com/attachments/556547182443102260/556824134731038751/streetfighter2-character-art-complete-file.png)
 
 > From left to right in the first row: Ryu, Ken, Guile. Chun-Li, Dhalsim and E.Honda.
+
 > From left to right in the second row: Zangief, Blanka, Balrog, Vega, Sagat and M. Bison.
 
 ## Stages
