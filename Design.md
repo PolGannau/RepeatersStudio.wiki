@@ -1545,7 +1545,7 @@ Hold:
 |     Stun Timer|-|
 |Range(from axis)|64|
 |Range advantage|36|
-![throw](http://wiki.shoryuken.com/images/5/5e/Sf2ww-ryu-throw.png)
+![throw](http://wiki.shoryuken.com/images/8/84/Sf2ww-honda-throw.png)
 
 ##### Special Moves
 * **Sumo Headbutt:**
@@ -1570,143 +1570,76 @@ Hold:
 ![h11](http://wiki.shoryuken.com/images/6/6a/Sf2ww-honda-hblp-r13.png)|
 ![h12](http://wiki.shoryuken.com/images/1/17/Sf2ww-honda-hblp-r14.png)|
 ![h13](http://wiki.shoryuken.com/images/0/04/Sf2ww-honda-hblp-r15.png)|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |   Jab|3|4|6|3|3|22|4|4|4|8|2|2|1|
 |Strong|1|3|4|2|2|2|53|4|4|4|8|2|2|1|
 |Fierce|-|1|4|1|1|63|4|4|4|8|2|2|1|
 
-Active:
-
-LP version:
-
-|     Damage    |12 |
-|:-------------:|:-:|
-|        Stun   |13~19|
-|     Stun Timer|120 |
-|Frame advantage|-|
-|Frame Count Simplified|40|
-
-MP version:
-
-|     Damage    |14 |
-|:-------------:|:-:|
-|        Stun   |13~19|
-|     Stun Timer|120 |
-|Frame advantage|-|
-|Frame Count Simplified|40|
-
-LP version:
-
-|     Damage    |16 |
-|:-------------:|:-:|
-|        Stun   |13~19|
-|     Stun Timer|120 |
-|Frame advantage|-|
-|Frame Count Simplified|40|
-
-|![h1](http://wiki.shoryuken.com/images/d/dc/Sf2ww-ryu-hdk-lp-a1.png)|
-![h2](http://wiki.shoryuken.com/images/b/bb/Sf2ww-ryu-hdk-lp-a2.png)|
-![h3](http://wiki.shoryuken.com/images/d/d1/Sf2ww-ryu-hdk-lp-a3.png)|
-![h4](http://wiki.shoryuken.com/images/d/df/Sf2ww-ryu-hdk-lp-a4.png)|
-|:-:|:-:|:-:|:-:|
-|1|1|2|2..|
-
-* **Shoryuken:**
+* **One Hundred Slaps:**
 
 Startup:
-
-|     Damage    |32 |
-|:-------------:|:-:|
-|        Stun   |13~19|
-|     Stun Timer|120 |
-|Frame advantage|-18/-26/-40|
 
 |
-|![h1](http://wiki.shoryuken.com/images/2/2b/Sf2ww-ryu-srk-s1.png)|
-![h2](http://wiki.shoryuken.com/images/c/c4/Sf2ww-ryu-srk-a1.png)|
-![h3](http://wiki.shoryuken.com/images/9/98/Sf2ww-ryu-srk-a2.png)|
-![h4](http://wiki.shoryuken.com/images/3/35/Sf2ww-ryu-srk-r1.png)|
-![h5](http://wiki.shoryuken.com/images/6/6d/Sf2ww-ryu-srk-r2.png)|
-![h6](http://wiki.shoryuken.com/images/d/d4/Sf2ww-ryu-srk-r3.png)|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|   Jab|4|4|14|6|11|5|
-|Strong|4|4|22|6|14|5|
-|Fierce|4|4|26|6|21|5|
-
-* **Tatsumaki Senpuu Kyaku:**
-
-Startup:
-
-|     Damage    |22 |
-|:-------------:|:-:|
-|        Stun   |13~19|
-|     Stun Timer|120 |
-|Frame advantage|-1|
-
-|![t1](http://wiki.shoryuken.com/images/1/10/Sf2ww-ryu-tsk-s1.png)|
-![t2](http://wiki.shoryuken.com/images/8/8c/Sf2ww-ryu-tsk-s2.png)|
-![t3](http://wiki.shoryuken.com/images/7/78/Sf2ww-ryu-tsk-s3.png)|
+|![h1](http://wiki.shoryuken.com/images/e/e4/Sf2ww-honda-ohs-s1.png)|
+![h2](http://wiki.shoryuken.com/images/8/85/Sf2ww-honda-ohs-s2.png)|
 |:-:|:-:|:-:|
-|4|4|3|
+|   Jab|4|4|
+|Strong|4|4|
+|Fierce|4|4|
 
 Active:
 
-|![ta1](http://wiki.shoryuken.com/images/6/6f/Sf2ww-ryu-tsk-a1.png)|
-![ta2](http://wiki.shoryuken.com/images/3/3c/Sf2ww-ryu-tsk-m1.png)|
-![ta3](http://wiki.shoryuken.com/images/5/55/Sf2ww-ryu-tsk-a2.png)|
-![ta4](http://wiki.shoryuken.com/images/c/c9/Sf2ww-ryu-tsk-m2.png)|
-|:-:|:-:|:-:|:-:|
-|3|3|3|3|
+|     Damage    |24/26/28|
+|:-------------:|:-:|
+|        Stun   |13~19|
+|     Stun Timer|120 |
+|Frame advantage|-|
 
-Short: 1 time
-
-Forward: 2 times
-
-Rounhouse: 3 times
-
-Recovery:
-
-|![tr1](http://wiki.shoryuken.com/images/3/31/Sf2ww-ryu-tsk-r1.png)|
-![tr2](http://wiki.shoryuken.com/images/b/b0/Sf2ww-ryu-tsk-r2.png)|
-![tr3](http://wiki.shoryuken.com/images/9/90/Sf2ww-ryu-tsk-r3.png)|
-![tr4](http://wiki.shoryuken.com/images/f/f3/Sf2ww-ryu-tsk-r4.png)|
-|:-:|:-:|:-:|:-:|
-|4|4|4|0|
+|
+|![h1](http://wiki.shoryuken.com/images/7/79/Sf2ww-honda-ohh-a1.png)|
+![h2](http://wiki.shoryuken.com/images/6/6e/Sf2ww-honda-ohh-a2.png)|
+![h3](http://wiki.shoryuken.com/images/d/d0/Sf2ww-honda-a3.png)|
+![h4](http://wiki.shoryuken.com/images/8/8f/Sf2ww-honda-ohh-a4.png)|
+![h5](http://wiki.shoryuken.com/images/0/09/Sf2ww-honda-ohh-a5.png)|
+![h6](http://wiki.shoryuken.com/images/0/0a/Sf2ww-honda-ohh-a6.png)|
+![h7](http://wiki.shoryuken.com/images/8/85/Sf2ww-honda-ohs-s2.png)|
+![h8](http://wiki.shoryuken.com/images/e/e4/Sf2ww-honda-ohs-s1.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|   Jab|4|4|4|4|4|4|4|4|1|1|
+|Strong|2|2|2|2|2|2|2|2|3|1|
+|Fierce|1|1|1|1|1|1|1|1|5|1|
 
 ##### Misc Animations
 
-|![wb](http://wiki.shoryuken.com/images/c/cd/Sf2ww-ryu-bwd.png)|
-![n](http://wiki.shoryuken.com/images/7/7b/Sf2ww-ryu-cllp-n.png)|
-![wf](http://wiki.shoryuken.com/images/b/b2/Sf2ww-ryu-fwd.png)|
-![c](http://wiki.shoryuken.com/images/9/90/Sf2ww-ryu-cr-n.png)|
+|![wb](http://wiki.shoryuken.com/images/6/6c/Sf2ww-honda-bwd.png)|
+![n](http://wiki.shoryuken.com/images/6/6a/Sf2ww-honda-lp-s0.png)|
+![wf](http://wiki.shoryuken.com/images/e/e4/Sf2ww-honda-fwd.png)|
+![c](http://wiki.shoryuken.com/images/0/06/Sf2ww-honda-cr.png)|
 |:-------:|:-----:|:----------:|:----:|
 |Walk back|Neutral|Walk Forward|Crouch|
 
 * **Standing Reel:**
 
-![sr1](http://wiki.shoryuken.com/images/e/e8/Sf2ww-ryu-reel1.png)
-![sr2](http://wiki.shoryuken.com/images/0/0f/Sf2ww-ryu-reel2.png)
-![sr3](http://wiki.shoryuken.com/images/6/67/Sf2ww-ryu-reel3.png)
-![sr4](http://wiki.shoryuken.com/images/2/27/Sf2ww-ryu-reel4.png)
+![sr1](http://wiki.shoryuken.com/images/6/6d/Sf2ww-honda-reel1.png)
+![sr2](http://wiki.shoryuken.com/images/2/24/Sf2ww-honda-reel2.png)
+![sr3](http://wiki.shoryuken.com/images/6/64/Sf2ww-honda-reel3.png)
 
 * **Standing Gut Reel:**
 
-![sgr1](http://wiki.shoryuken.com/images/9/95/Sf2ww-ryu-gutreel1.png)
-![sgr2](http://wiki.shoryuken.com/images/5/56/Sf2ww-ryu-gutreel2.png)
-![sgr3](http://wiki.shoryuken.com/images/0/06/Sf2ww-ryu-gutreel3.png)
-![sgr4](http://wiki.shoryuken.com/images/f/fb/Sf2ww-ryu-gutreel4.png)
+![sgr1](http://wiki.shoryuken.com/images/9/96/Sf2ww-honda-gutreel1.png)
+![sgr2](http://wiki.shoryuken.com/images/1/15/Sf2ww-honda-gutreel2.png)
+![sgr3](http://wiki.shoryuken.com/images/c/c5/Sf2ww-honda-gutreel3.png)
 
 * **Crouching Reel:**
 
-![cr1](http://wiki.shoryuken.com/images/9/9e/Sf2ww-ryu-creel1.png)
-![cr2](http://wiki.shoryuken.com/images/0/07/Sf2ww-ryu-creel2.png)
-![cr3](http://wiki.shoryuken.com/images/9/9e/Sf2ww-ryu-creel3.png)
+![cr1](http://wiki.shoryuken.com/images/8/81/Sf2ww-honda-creel1.png)
+![cr2](http://wiki.shoryuken.com/images/1/12/Sf2ww-honda-creel2.png)
 
 * **Dizzy:**
 
-![d1](http://wiki.shoryuken.com/images/c/c6/Sf2ww-ryu-dizzy1.png)
-![d2](http://wiki.shoryuken.com/images/0/0f/Sf2ww-ryu-dizzy2.png)
-![d3](http://wiki.shoryuken.com/images/3/3d/Sf2ww-ryu-dizzy3.png)
+![d1](http://wiki.shoryuken.com/images/2/26/Sf2ww-honda-dizzy1.png)
+![d2](http://wiki.shoryuken.com/images/5/5b/Sf2ww-honda-dizzy2.png)
+![d3](http://wiki.shoryuken.com/images/2/29/Sf2ww-honda-dizzy3.png)
 
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
