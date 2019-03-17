@@ -1,4 +1,6 @@
-![Street Fighter 2 Flyer](https://cdn.discordapp.com/attachments/501282608047456256/556945647702376449/sf2-fly22222.jpg)
+<p align="center">
+  <img width="497" height="704" src="https://cdn.discordapp.com/attachments/501282608047456256/556945647702376449/sf2-fly22222.jpg">
+</p>
 
 # Page Index
 
