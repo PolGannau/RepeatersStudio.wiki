@@ -15,6 +15,20 @@ Aesthetically, the game is colorful and denotes quite a bright tone, relying on 
 ![Roster2](https://cdn.discordapp.com/attachments/556547182443102260/556932126017323039/End_Screen_Arcade_Mode.jpg)
 
 ## Sprites
+
+| Character | Spritesheet |
+| --- | --- |
+| Ryu | --- |
+| E. Honda | --- |
+| Blanka | --- |
+| Guile | --- |
+| Ken | --- |
+| Chun Li | --- |
+| Zangief | --- |
+| Dhalsim | --- |
+| Vega | --- |
+| Sagat | --- |
+| M. Bison | --- |
 ## Stage Art
 
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/Audio)
