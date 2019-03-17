@@ -143,7 +143,7 @@ All non-playable characters are avaliable to fight against after beating the 7 o
 
 **Sagat**
 
-Sagat is a Muay-Thai master from Thail. He also was the previos world champion but was defeated by Ryu who scarred his chest. He thinks of Ryu as the only man who he can consider a worthy adversary. 
+Sagat is a Muay-Thai master from Thailand. He also was the previos world champion but was defeated by Ryu who scarred his chest. He thinks of Ryu as the only man who he can consider a worthy adversary. 
 
 Sagat is an adversary who has both range and close up options, drifting toward control-like capabilities.
 
@@ -263,24 +263,13 @@ Street Fighter II: The World Warrior used to be played with an 8 directional gam
 
 The 8 directional stick performed different actions in each position:
 
-| ![forward](https://cdn.discordapp.com/attachments/556547182443102260/556865476928733214/Secuencia_f.png)
-or
-![backwards](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png) | Move forward or backwards. |
+|![forward](https://cdn.discordapp.com/attachments/556547182443102260/556865476928733214/Secuencia_f.png)or![backwards](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png)| Move forward or backwards. | 
 | --- | --- |
 
-| ![jumpback](https://cdn.discordapp.com/attachments/556547182443102260/556865483799003146/Secuencia_ub.png)
-or
-![jump](https://cdn.discordapp.com/attachments/556547182443102260/556865480061616128/Secuencia_u.png)
-or
-![jumpforward](https://cdn.discordapp.com/attachments/556547182443102260/556865487640723467/Secuencia_uf.png) |
- Jump. Jumping diagonally propells the player in the direction in which the stick is moved. |
+| ![jumpback](https://cdn.discordapp.com/attachments/556547182443102260/556865483799003146/Secuencia_ub.png)or![jump](https://cdn.discordapp.com/attachments/556547182443102260/556865480061616128/Secuencia_u.png)or![jumpforward](https://cdn.discordapp.com/attachments/556547182443102260/556865487640723467/Secuencia_uf.png) | Jump. Jumping diagonally propells the player in the direction in which the stick is moved. |
 | --- | --- |
 
-| ![crouchback](https://cdn.discordapp.com/attachments/556547182443102260/556865467524841493/Secuencia_db.png)
-or
-![crouch](https://cdn.discordapp.com/attachments/556547182443102260/556865464291164160/Secuencia_d.png)
-or 
-![crouchfront](https://cdn.discordapp.com/attachments/556547182443102260/556865472071598090/Secuencia_df.png) | Crouch. | 
+| ![crouchback](https://cdn.discordapp.com/attachments/556547182443102260/556865467524841493/Secuencia_db.png)or![crouch](https://cdn.discordapp.com/attachments/556547182443102260/556865464291164160/Secuencia_d.png)or![crouchfront](https://cdn.discordapp.com/attachments/556547182443102260/556865472071598090/Secuencia_df.png) | Crouch. |
 | --- | --- |
 
 | ![backwards](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png) |
