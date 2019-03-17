@@ -48,6 +48,11 @@ In game Chun-Li is one of the faster characters, boasting multiple hit combos an
 
 Chun-li's most notable moves in-game are the following three. First we have the Kikoken(translating to Quigong Fist), similar to the Hadoken but bearing smaller power, Chun-Li fires and energy ball from her palms that deals damage on impact. Second we have the Hyakuretsukyaku (translating to Hundred Rending Legs, and commonly known as Lightning Kick), in which a rapid succession of kicks is performed, the quantity of kicks defined by how fast the player can press the attack button. Lastly we have the Spinning Bird Kick, which is similar to Ryu's Tatsumaki, but having the main difference of Chun-Li being upside down while performing it and having both legs extended, as if propelling herself from the rotating motion (whihc is the case in latter installments of the franchise). The motion in the Spinning Bird Kick is started by Chun-Li pushing herself off the ground with her hands. 
 
+![Spinning Bird Kick](https://cdn.discordapp.com/attachments/556547182443102260/556547313053597762/Chun-Li-SF2-Spinning-Bird-Kick.gif)
+![Lightning Kick](https://cdn.discordapp.com/attachments/556547182443102260/556547310654324746/Chun-Li-SF2-Hyakuretsu-Kyaku.gif)
+
+> Chun-Li's Spinning Bird Kick and Lighting Kick
+
 **Ken Masters**
 
 Ken is the deuteragonist of the Street Fighter franchise, having a kit identical to that of Ryu's in the Street Fighter II: World Warrior intsllment. Ken, similar to Ryu, is a dedicated fighter which strives to improve by fighting many different opponents. However, he shows more restraint than Ryu in order to not endanger his private life. He is described to be Ryu's childhood friend, but also his best one. 
