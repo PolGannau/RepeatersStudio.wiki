@@ -53,4 +53,4 @@ Aesthetically, the game is colorful and denotes quite a bright tone, relying on 
 
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/Audio)
 
-[Go to Top](#mood-analysis)
+[Go to Top](#page-index)
