@@ -168,4 +168,4 @@ In some cases each game had their own ports to some consols too.
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/Design)
 
-[Go to Top](#genre)
+[Go to Top](#page-index)
