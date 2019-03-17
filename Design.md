@@ -2208,7 +2208,6 @@ LP version:
 |     Stun Timer|120 |
 |Frame Advantage|-23|
 
-|
 |![h1](http://wiki.shoryuken.com/images/7/76/Sf2ww-blanka-cllp-r3.png)|
 ![h2](http://wiki.shoryuken.com/images/d/d1/Sf2ww-blanka-elec-lp-a.png)|
 |:-:|:-:|
@@ -2222,7 +2221,6 @@ MP version:
 |     Stun Timer|120 |
 |Frame Advantage|KD/-4|
 
-|
 |![h1](http://wiki.shoryuken.com/images/7/76/Sf2ww-blanka-cllp-r3.png)|
 ![h2](http://wiki.shoryuken.com/images/d/d1/Sf2ww-blanka-elec-lp-a.png)|
 |:-:|:-:|
@@ -2236,7 +2234,6 @@ HP version:
 |     Stun Timer|120 |
 |Frame Advantage|+9|
 
-|
 |![h1](http://wiki.shoryuken.com/images/7/76/Sf2ww-blanka-cllp-r3.png)|
 ![h2](http://wiki.shoryuken.com/images/d/d1/Sf2ww-blanka-elec-lp-a.png)|
 |:-:|:-:|
@@ -2252,7 +2249,6 @@ LP/MP version:
 |     Stun Timer|120 |
 |Frame Advantage|-17|
 
-|
 |![h1](http://wiki.shoryuken.com/images/2/2c/Sf2ww-blanka-roll-lp-a1.png)|
 |:-:|
 |25|
@@ -2265,7 +2261,6 @@ HP version:
 |     Stun Timer|120 |
 |Frame Advantage|-17|
 
-|
 |![h1](http://wiki.shoryuken.com/images/2/2c/Sf2ww-blanka-roll-lp-a1.png)|
 |:-:|
 |~|
