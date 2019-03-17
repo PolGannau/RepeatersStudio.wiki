@@ -284,9 +284,12 @@ The 8 directional stick performed different actions in each position:
 
 
 **Chun-Li**
-| --- | --- |
-| --- | --- |
-| --- | --- |
+
+| Input | Outcome | 
+| --- | --- | 
+| (hold)![crouch](https://cdn.discordapp.com/attachments/556547182443102260/556865464291164160/Secuencia_d.png)![jump](https://cdn.discordapp.com/attachments/556547182443102260/556865480061616128/Secuencia_u.png)+![kick](https://cdn.discordapp.com/attachments/556547182443102260/556869045488451604/Secuencia_k.png) | Spinning Bird Kick |
+| ![kick](https://cdn.discordapp.com/attachments/556547182443102260/556869045488451604/Secuencia_k.png)![spam](https://cdn.discordapp.com/attachments/556547182443102260/556869601355497473/Secuencia_rap.png) | Lightning Kick |
+
 **Ken**
 | --- | --- |
 | --- | --- |
