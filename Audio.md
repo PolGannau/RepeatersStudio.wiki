@@ -42,7 +42,7 @@
 | [Dhalsim's Ending](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Audio/Soundtrack/32%20Dhalsim's%20Ending.ogg)| 0:34 |Ending of Dhalsim's storyline|![dhalsimend](https://cdn.discordapp.com/attachments/556547182443102260/556915369118400534/dhalsim_ending.png)|
 | [Credits](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Audio/Soundtrack/33%20Credits.ogg)| 3:53 |Credits screen|![credits](https://cdn.discordapp.com/attachments/556547182443102260/556924946404737024/sf2cre-2.gif)|
 | [Fight!](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Audio/Soundtrack/99%20''Fight!''.ogg)| 0:02 |Announcer shouts "Fight!" |![Fight!](https://cdn.discordapp.com/attachments/556547182443102260/556926142611980289/Sf2fight.png)|
-| [Pause](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Audio/Soundtrack/99%20Pause.ogg)| 0:04 |Game Paused||
+| [Pause](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Audio/Soundtrack/99%20Pause.ogg)| 0:04 |Game Paused|![pause](https://cdn.discordapp.com/attachments/547084911476080672/556931341867024404/pausa.png)|
 
 ## Game FX
 
