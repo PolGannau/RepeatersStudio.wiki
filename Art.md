@@ -18,7 +18,13 @@ Street Fighter II: World Warrior relies on a midpoint between fiction and realit
 
 Aesthetically, the game is colorful and denotes quite a bright tone, relying on contrasting colors and bright tones in order to establish a relatively cheerful atmosphere, contrary to some of its counterparts like for example Mortal Kombat or Tekken. 
 
-![Roster2](https://cdn.discordapp.com/attachments/556547182443102260/556932126017323039/End_Screen_Arcade_Mode.jpg)
+![](https://cdn.discordapp.com/attachments/501282608047456256/556965005929742359/Chun-Li_28SF2T29.png)
+![](https://cdn.discordapp.com/attachments/501282608047456256/556967617164738570/ken-shoryuken-sf2.png)
+![](https://cdn.discordapp.com/attachments/501282608047456256/556965749126856718/zangief-pile-sf2.png)
+> *Artwork for Chun Li, Ken and Zangief.*
+
+![](https://cdn.discordapp.com/attachments/501282608047456256/556967727806545964/streetfighter2-early-character-designs-sketches.jpg)
+> *Some eraly concept art.*
 
 ## Sprites
 
