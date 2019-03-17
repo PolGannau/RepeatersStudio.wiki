@@ -1905,16 +1905,17 @@ Active:
 |        Stun   |1~7|
 |     Stun Timer|40 |
 |   Chain Cancel|No|
-| Special Cancel|No|
-|Frame Advantage|+3|
+| Special Cancel|Yes|
+|Frame Advantage|+4|
 
-|![clp1](http://wiki.shoryuken.com/images/9/9b/Sf2ww-ehonda-crmp-s1-2.png)|
-![clp2](http://wiki.shoryuken.com/images/5/55/Sf2ww-ehonda-crlp-s3-4.png)|
-![clp3](http://wiki.shoryuken.com/images/f/f5/Sf2ww-ehonda-lp-ehonda-crlp-a5-12.png)|
-![clp4](http://wiki.shoryuken.com/images/5/55/Sf2ww-ehonda-crlp-s3-4.png)|
-![clp5](http://wiki.shoryuken.com/images/9/9b/Sf2ww-ehonda-crmp-s1-2.png)|
-|:-:|:-:|:-:|:-:|:-:|
-|2|2|8|2|1|
+|![clp1](http://wiki.shoryuken.com/images/8/8a/Sf2ww-blankaa-crlp-s1.png)|
+![clp2](http://wiki.shoryuken.com/images/b/b6/Sf2ww-blankaa-crlp-s2.png)|
+![clp3](http://wiki.shoryuken.com/images/d/d3/Sf2ww-blankaa-crlp-a.png)|
+![clp4](http://wiki.shoryuken.com/images/b/b6/Sf2ww-blankaa-crlp-s2.png)|
+![clp5](http://wiki.shoryuken.com/images/8/8a/Sf2ww-blankaa-crlp-s1.png)|
+![clp6](http://wiki.shoryuken.com/images/6/6f/Sf2ww-blankaa-crlp-r3.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|2|4|3|3|3|1|
 
 * **Crouching MP:**
 
@@ -1924,39 +1925,37 @@ Active:
 |     Stun Timer|60 |
 |   Chain Cancel|No|
 | Special Cancel|No|
-|Frame Advantage|+0|
+|Frame Advantage|-1|
 
-|![cmp1](http://wiki.shoryuken.com/images/9/9b/Sf2ww-ehonda-crmp-s1-2.png)|
-![cmp2](http://wiki.shoryuken.com/images/8/83/Sf2ww-ehonda-crmp-s3-4.png)|
-![cmp3](http://wiki.shoryuken.com/images/f/f8/Sf2ww-ehonda-crmp-s5-6.png)|
-![cmp4](http://wiki.shoryuken.com/images/9/91/Sf2ww-lp-ehonda-crmp-a7-14.png)|
-![cmp5](http://wiki.shoryuken.com/images/f/f8/Sf2ww-ehonda-crmp-s5-6.png)|
-![cmp6](http://wiki.shoryuken.com/images/8/83/Sf2ww-ehonda-crmp-s3-4.png)|
-![cmp7](http://wiki.shoryuken.com/images/9/9b/Sf2ww-ehonda-crmp-s1-2.png)|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|2|2|2|8|6|4|1|
+|![cmp1](http://wiki.shoryuken.com/images/6/6a/Sf2ww-blankaa-crmp-s1.png)|
+![cmp2](http://wiki.shoryuken.com/images/e/e0/Sf2ww-blankaa-crmp-s2.png)|
+![cmp3](http://wiki.shoryuken.com/images/e/e1/Sf2ww-blankaa-crmp-a.png)|
+![cmp4](http://wiki.shoryuken.com/images/4/40/Sf2ww-blankaa-crmp-r1.png)|
+![cmp5](http://wiki.shoryuken.com/images/8/83/Sf2ww-blankaa-crmp-r2.png)|
+![cmp6](http://wiki.shoryuken.com/images/e/e0/Sf2ww-blankaa-crmp-s2.png)|
+![cmp7](http://wiki.shoryuken.com/images/6/6a/Sf2ww-blankaa-crmp-s1.png)|
+![cmp8](http://wiki.shoryuken.com/images/6/6f/Sf2ww-blankaa-crlp-r3.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|3|3|3|7|3|3|3|1|
 
 * **Crouching HP:**
 
-|     Damage    |24 |
+|     Damage    |22 |
 |:-------------:|:-:|
 |        Stun   |11~17|
 |     Stun Timer|80 |
 |   Chain Cancel|No|
 | Special Cancel|No|
-|Frame Advantage|-8|
+|Frame Advantage|-1|
 
-|![chp1](http://wiki.shoryuken.com/images/9/9b/Sf2ww-ehonda-crmp-s1-2.png)|
-![chp2](http://wiki.shoryuken.com/images/c/c2/Sf2ww-ehonda-crhp-s3-5.png)|
-![chp3](http://wiki.shoryuken.com/images/d/db/Sf2ww-lp-ehonda-crhp-a6-9.png)|
-![chp4](http://wiki.shoryuken.com/images/4/4c/Sf2ww-ehonda-crhp-r10-15.png)|
-![chp5](http://wiki.shoryuken.com/images/1/19/Sf2ww-ehonda-crhp-r16-23.png)|
-![chp6](http://wiki.shoryuken.com/images/4/4c/Sf2ww-ehonda-crhp-r10-15.png)|
-![chp7](http://wiki.shoryuken.com/images/d/d9/Sf2ww-ehonda-crhp-r30-33.png)|
-![chp8](http://wiki.shoryuken.com/images/5/51/Sf2ww-ehonda-crhp-r34-36.png)|
-![chp9](http://wiki.shoryuken.com/images/9/9b/Sf2ww-ehonda-crmp-s1-2.png)|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|2|3|4|6|8|6|4|3|1|
+|![chp1](http://wiki.shoryuken.com/images/1/16/Sf2ww-blankaa-crhp-s1.png)|
+![chp2](http://wiki.shoryuken.com/images/e/e0/Sf2ww-blankaa-crhp-s2.png)|
+![chp3](http://wiki.shoryuken.com/images/8/80/Sf2ww-blankaa-crhp-a.png)|
+![chp4](http://wiki.shoryuken.com/images/e/e0/Sf2ww-blankaa-crhp-s2.png)|
+![chp5](http://wiki.shoryuken.com/images/1/16/Sf2ww-blankaa-crhp-s1.png)|
+![chp6](http://wiki.shoryuken.com/images/6/6f/Sf2ww-blankaa-crlp-r3.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|3|4|6|10|7|1|
 
 * **Crouching LK:**
 
@@ -1966,17 +1965,16 @@ Active:
 |     Stun Timer|40 |
 |   Chain Cancel|No|
 | Special Cancel|No|
-|Frame Advantage|+4|
+|Frame Advantage|+3|
 
-|![clk1](http://wiki.shoryuken.com/images/9/9b/Sf2ww-ehonda-crmp-s1-2.png)|
-![clk2](http://wiki.shoryuken.com/images/7/7b/Sf2ww-lp-ehonda-crlk-s4-6.png)|
-![clk3](http://wiki.shoryuken.com/images/a/ad/Sf2ww-lp-ehonda-crlk-s7-9.png)|
-![clk4](http://wiki.shoryuken.com/images/a/aa/Sf2ww-ehonda-lp-ehonda-crlk-a10-12.png)|
-![clk5](http://wiki.shoryuken.com/images/a/ad/Sf2ww-lp-ehonda-crlk-s7-9.png)|
-![clk6](http://wiki.shoryuken.com/images/7/7b/Sf2ww-lp-ehonda-crlk-s4-6.png)|
-![clk7](http://wiki.shoryuken.com/images/9/9b/Sf2ww-ehonda-crmp-s1-2.png)|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|3|3|3|3|3|3|1|
+|![clk1](http://wiki.shoryuken.com/images/6/66/Sf2ww-blankaa-crlk-s1.png)|
+![clk2](http://wiki.shoryuken.com/images/f/f2/Sf2ww-blankaa-crlk-s2.png)|
+![clk3](http://wiki.shoryuken.com/images/0/07/Sf2ww-blankaa-crlk-a.png)|
+![clk4](http://wiki.shoryuken.com/images/f/f2/Sf2ww-blankaa-crlk-s2.png)|
+![clk5](http://wiki.shoryuken.com/images/6/66/Sf2ww-blankaa-crlk-s1.png)|
+![clk6](http://wiki.shoryuken.com/images/6/6f/Sf2ww-blankaa-crlp-r3.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|2|2|4|3|3|1|
 
 * **Crouching MK:**
 
@@ -1986,283 +1984,224 @@ Active:
 |     Stun Timer|60 |
 |   Chain Cancel|No|
 | Special Cancel|No|
-|Frame Advantage|+2|
+|Frame Advantage|+8|
 
-|![cmk1](http://wiki.shoryuken.com/images/9/9b/Sf2ww-ehonda-crmp-s1-2.png)|
-![cmk2](http://wiki.shoryuken.com/images/7/7b/Sf2ww-lp-ehonda-crlk-s4-6.png)|
-![cmk3](http://wiki.shoryuken.com/images/7/7a/Sf2ww-ehonda-lp-ehonda-crmk-a7-9.png)|
-![cmk4](http://wiki.shoryuken.com/images/c/ce/Sf2ww-ehonda-lp-ehonda-crmk-a10-15.png)|
-![cmk5](http://wiki.shoryuken.com/images/a/ad/Sf2ww-lp-ehonda-crlk-s7-9.png)|
-![cmk6](http://wiki.shoryuken.com/images/7/7b/Sf2ww-lp-ehonda-crlk-s4-6.png)|
-![cmk6](http://wiki.shoryuken.com/images/9/9b/Sf2ww-ehonda-crmp-s1-2.png)|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|3|3|3|6|5|4|1|
+|![clk1](http://wiki.shoryuken.com/images/6/66/Sf2ww-blankaa-crlk-s1.png)|
+![clk2](http://wiki.shoryuken.com/images/f/f2/Sf2ww-blankaa-crlk-s2.png)|
+![clk3](http://wiki.shoryuken.com/images/0/07/Sf2ww-blankaa-crlk-a.png)|
+![clk4](http://wiki.shoryuken.com/images/f/f2/Sf2ww-blankaa-crlk-s2.png)|
+![clk5](http://wiki.shoryuken.com/images/6/66/Sf2ww-blankaa-crlk-s1.png)|
+![clk6](http://wiki.shoryuken.com/images/6/6f/Sf2ww-blankaa-crlp-r3.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|2|2|4|3|3|1|
 
 * **Crouching HK:**
 
-|     Damage    |24 |
+|     Damage    |22 |
 |:-------------:|:-:|
 |        Stun   |11~17|
 |     Stun Timer|80 |
 |   Chain Cancel|No|
 | Special Cancel|No|
-|Frame Advantage|-1|
+|Frame Advantage|+1|
 
-|![chk1](http://wiki.shoryuken.com/images/9/9b/Sf2ww-ehonda-crmp-s1-2.png)|
-![chk2](http://wiki.shoryuken.com/images/4/4b/Sf2ww-ehonda-crhk-s4-7.png)|
-![chk3](http://wiki.shoryuken.com/images/0/05/Sf2ww-ehonda-crhk-a8-13.png)|
-![chk4](http://wiki.shoryuken.com/images/0/07/Sf2ww-ehonda-crhk-a14-9.png)|
-![chk5](http://wiki.shoryuken.com/images/0/0f/Sf2ww-ehonda-crhk-a10-17.png)|
-![chk6](http://wiki.shoryuken.com/images/1/17/Sf2ww-ehonda-crhk-r18-23.png)|
-![chk7](http://wiki.shoryuken.com/images/9/9b/Sf2ww-ehonda-crmp-s1-2.png)|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|3|4|6|4|8|6|1|
+|![chk1](http://wiki.shoryuken.com/images/4/43/Sf2ww-blankaa-crhk-s1.png)|
+![chk2](http://wiki.shoryuken.com/images/9/9a/Sf2ww-blankaa-crhk-s2.png)|
+![chk3](http://wiki.shoryuken.com/images/8/8e/Sf2ww-blankaa-crhk-a.png)|
+![chk4](http://wiki.shoryuken.com/images/9/9a/Sf2ww-blankaa-crhk-s2.png)|
+![chk5](http://wiki.shoryuken.com/images/4/43/Sf2ww-blankaa-crhk-s1.png)|
+![chk6](http://wiki.shoryuken.com/images/6/6f/Sf2ww-blankaa-crlp-r3.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|2|3|4|10|7|1|
 
 ##### Aerial Normals 
 
-* **Neutral Jumping LP:**
+* **Neutral/Diagonal Jumping LP:**
 
-|     Damage    |18 |
+|     Damage    |16 |
 |:-------------:|:-:|
 |        Stun   |1~7|
 |     Stun Timer|40 |
 
-|![njlp1](http://wiki.shoryuken.com/images/b/b6/Sf2ww-honda-djlp-s0-2.png)|
-![njlp2](http://wiki.shoryuken.com/images/8/8f/Sf2ww-honda-djlp-s3-6.png)|
-![njlp2](http://wiki.shoryuken.com/images/0/0c/Sf2ww-honda-djlp-s7-10.png)|
-![njlp2](http://wiki.shoryuken.com/images/b/bd/Sf2ww-honda-njlp-a11-40.png)|
-![njlp2](http://wiki.shoryuken.com/images/6/6d/Sf2ww-honda-djlp-r.png)|
+|![njlp1](http://wiki.shoryuken.com/images/b/be/Sf2ww-blanka-njlp-s1.png)|
+![njlp2](http://wiki.shoryuken.com/images/0/0e/Sf2ww-blanka-njlp-s2.png)|
+![njlp2](http://wiki.shoryuken.com/images/5/52/Sf2ww-blanka-njlp-a.png)|
+![njlp2](http://wiki.shoryuken.com/images/0/0e/Sf2ww-blanka-njlp-s2.png)|
+![njlp2](http://wiki.shoryuken.com/images/b/be/Sf2ww-blanka-njlp-s1.png)|
 |:-:|:-:|:-:|:-:|:-:|
-|3|4|4|30|~|
+|2|3|20|3|~|
 
-* **Neutral Jumping MP:**
+* **Neutral/Diagonal Jumping MP:**
 
-|     Damage    |22 |
+|     Damage    |20 |
 |:-------------:|:-:|
 |        Stun   |5~11|
 |     Stun Timer|50 |
 
-|![djlp1](http://wiki.shoryuken.com/images/b/b6/Sf2ww-honda-djlp-s0-2.png)|
-![djlp2](http://wiki.shoryuken.com/images/8/8f/Sf2ww-honda-djlp-s3-6.png)|
-![djlp3](http://wiki.shoryuken.com/images/6/6a/Sf2ww-honda-djmp-a7-10.png)|
-![djlp4](http://wiki.shoryuken.com/images/5/55/Sf2ww-honda-djmp-a11-22.png)|
-![djlp5](http://wiki.shoryuken.com/images/6/6d/Sf2ww-honda-djlp-r.png)|
-![djlp6](http://wiki.shoryuken.com/images/b/b2/Sf2ww-honda-djmp-r31-34.png)|
-![djlp7](http://wiki.shoryuken.com/images/0/0c/Sf2ww-honda-djlp-s7-10.png)|
-![djlp8](http://wiki.shoryuken.com/images/8/8f/Sf2ww-honda-djlp-s3-6.png)|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|3|4|4|12|8|4|4|~|
+|![njlp1](http://wiki.shoryuken.com/images/b/be/Sf2ww-blanka-njlp-s1.png)|
+![njlp2](http://wiki.shoryuken.com/images/0/0e/Sf2ww-blanka-njlp-s2.png)|
+![njlp2](http://wiki.shoryuken.com/images/5/52/Sf2ww-blanka-njlp-a.png)|
+![njlp2](http://wiki.shoryuken.com/images/0/0e/Sf2ww-blanka-njlp-s2.png)|
+![njlp2](http://wiki.shoryuken.com/images/b/be/Sf2ww-blanka-njlp-s1.png)|
+|:-:|:-:|:-:|:-:|:-:|
+|2|3|12|3|~|
 
 * **Neutral Jumping HP:**
 
-|     Damage    |28 |
+|     Damage    |24 |
 |:-------------:|:-:|
 |        Stun   |11~17|
 |     Stun Timer|60 |
 
-|![ndjmp1](http://wiki.shoryuken.com/images/b/b6/Sf2ww-honda-djlp-s0-2.png)|
-![ndjmp2](http://wiki.shoryuken.com/images/6/64/Sf2ww-honda-djhp-r25-28.png)|
-![ndjmp3](http://wiki.shoryuken.com/images/f/f9/Sf2ww-honda-djhp-a7-12.png)|
-![ndjmp4](http://wiki.shoryuken.com/images/3/3a/Sf2ww-honda-djhp-r13-20.png)|
-![ndjmp5](http://wiki.shoryuken.com/images/e/eb/Sf2ww-honda-djhp-r21-24.png)|
-![ndjmp6](http://wiki.shoryuken.com/images/6/64/Sf2ww-honda-djhp-r25-28.png)|
-![ndjmp7](http://wiki.shoryuken.com/images/b/b6/Sf2ww-honda-djlp-s0-2.png)|
+|![ndjmp1](http://wiki.shoryuken.com/images/d/d0/Sf2ww-blanka-njhp-s1.png)|
+![ndjmp2](http://wiki.shoryuken.com/images/4/4e/Sf2ww-blanka-njhp-a.png)|
+![ndjmp3](http://wiki.shoryuken.com/images/4/4f/Sf2ww-blanka-njhp-r1.png)|
+![ndjmp4](http://wiki.shoryuken.com/images/6/68/Sf2ww-blanka-njhp-r2.png)|
+![ndjmp5](http://wiki.shoryuken.com/images/4/4f/Sf2ww-blanka-njhp-r1.png)|
+![ndjmp6](http://wiki.shoryuken.com/images/f/f8/Sf2ww-blanka-njhp-r4.png)|
+![ndjmp7](http://wiki.shoryuken.com/images/a/ac/Sf2ww-blanka-njhp-f.png)|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|3|4|6|8|4|4|~|
-
-* **Neutral Jumping LK:**
-
-|     Damage    |18 |
-|:-------------:|:-:|
-|        Stun   |1~7|
-|     Stun Timer|40 |
-
-|![ndjmp1](http://wiki.shoryuken.com/images/7/77/Sf2ww-honda-djhk-s0-2.png)|
-![ndjmp2](http://wiki.shoryuken.com/images/5/55/Sf2ww-honda-djhk-s3-6.png)|
-![ndjmp3](http://wiki.shoryuken.com/images/8/8b/Sf2ww-honda-njlk-a7-36.png)|
-![ndjmp4](http://wiki.shoryuken.com/images/5/55/Sf2ww-honda-djhk-s3-6.png)|
-![ndjmp5](http://wiki.shoryuken.com/images/7/77/Sf2ww-honda-djhk-s0-2.png)|
-|:-:|:-:|:-:|:-:|:-:|
-|3|4|30|4|~|
-
-* **Neutral Jumping MK:**
-
-|     Damage    |22 |
-|:-------------:|:-:|
-|        Stun   |5~11|
-|     Stun Timer|50 |
-
-|![ndjmp1](http://wiki.shoryuken.com/images/7/77/Sf2ww-honda-djhk-s0-2.png)|
-![ndjmp2](http://wiki.shoryuken.com/images/5/55/Sf2ww-honda-djhk-s3-6.png)|
-![ndjmp3](http://wiki.shoryuken.com/images/8/8b/Sf2ww-honda-njlk-a7-36.png)|
-![ndjmp4](http://wiki.shoryuken.com/images/5/55/Sf2ww-honda-djhk-s3-6.png)|
-![ndjmp5](http://wiki.shoryuken.com/images/7/77/Sf2ww-honda-djhk-s0-2.png)|
-![ndjmp6](http://wiki.shoryuken.com/images/c/c4/Sf2ww-honda-djhk-r27-30.png)|
-![ndjmp7](http://wiki.shoryuken.com/images/8/82/Sf2ww-honda-djhk-r31-34.png)|
-![ndjmp8](http://wiki.shoryuken.com/images/4/49/Sf2ww-honda-njmk-r35-38.png)|
-![ndjmp9](http://wiki.shoryuken.com/images/b/b6/Sf2ww-honda-djlp-s0-2.png)|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|3|4|12|4|4|4|4|4|~|
-
-* **Neutral Jumping HK:**
-
-|     Damage    |28 |
-|:-------------:|:-:|
-|        Stun   |11~17|
-|     Stun Timer|60 |
-
-|![ndjmp1](http://wiki.shoryuken.com/images/7/77/Sf2ww-honda-djhk-s0-2.png)|
-![ndjmp2](http://wiki.shoryuken.com/images/5/55/Sf2ww-honda-djhk-s3-6.png)|
-![ndjmp3](http://wiki.shoryuken.com/images/8/8b/Sf2ww-honda-njlk-a7-36.png)|
-![ndjmp4](http://wiki.shoryuken.com/images/5/55/Sf2ww-honda-djhk-s3-6.png)|
-![ndjmp5](http://wiki.shoryuken.com/images/7/77/Sf2ww-honda-djhk-s0-2.png)|
-![ndjmp6](http://wiki.shoryuken.com/images/c/c4/Sf2ww-honda-djhk-r27-30.png)|
-![ndjmp7](http://wiki.shoryuken.com/images/8/82/Sf2ww-honda-djhk-r31-34.png)|
-![ndjmp8](http://wiki.shoryuken.com/images/4/49/Sf2ww-honda-njmk-r35-38.png)|
-![ndjmp9](http://wiki.shoryuken.com/images/b/b6/Sf2ww-honda-djlp-s0-2.png)|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|2|4|6|4|4|4|4|4|~|
-
-* **Diagonal Jumping LP:**
-
-|     Damage    |18 |
-|:-------------:|:-:|
-|        Stun   |1~7|
-|     Stun Timer|40 |
-
-|![djlk1](http://wiki.shoryuken.com/images/b/b6/Sf2ww-honda-djlp-s0-2.png)|
-![djlk2](http://wiki.shoryuken.com/images/8/8f/Sf2ww-honda-djlp-s3-6.png)|
-![djlk3](http://wiki.shoryuken.com/images/0/0c/Sf2ww-honda-djlp-s7-10.png)|
-![djlk4](http://wiki.shoryuken.com/images/3/38/Sf2ww-honda-djlp-a11-40.png)|
-![djlk5](http://wiki.shoryuken.com/images/6/6d/Sf2ww-honda-djlp-r.png)|
-|:-:|:-:|:-:|:-:|:-:|
-|3|4|4|30|~|
-
-* **Diagonal Jumping MP:**
-
-|     Damage    |22 |
-|:-------------:|:-:|
-|        Stun   |5~11|
-|     Stun Timer|50 |
-
-|![djlk1](http://wiki.shoryuken.com/images/b/b6/Sf2ww-honda-djlp-s0-2.png)|
-![djlk2](http://wiki.shoryuken.com/images/8/8f/Sf2ww-honda-djlp-s3-6.png)|
-![djlk3](http://wiki.shoryuken.com/images/0/0c/Sf2ww-honda-djlp-s7-10.png)|
-![djlk4](http://wiki.shoryuken.com/images/3/38/Sf2ww-honda-djlp-a11-40.png)|
-![djlk5](http://wiki.shoryuken.com/images/6/6d/Sf2ww-honda-djlp-r.png)|
-![djlk6](http://wiki.shoryuken.com/images/b/b2/Sf2ww-honda-djmp-r31-34.png)|
-![djlk7](http://wiki.shoryuken.com/images/0/0c/Sf2ww-honda-djlp-s7-10.png)|
-![djlk8](http://wiki.shoryuken.com/images/8/8f/Sf2ww-honda-djlp-s3-6.png)|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|3|4|4|12|8|4|4|~|
+|1|3|4|6|3|3|~|
 
 * **Diagonal Jumping HP:**
 
-|     Damage    |28 |
+|     Damage    |22 |
 |:-------------:|:-:|
 |        Stun   |11~17|
 |     Stun Timer|60 |
 
-|![djmk1](http://wiki.shoryuken.com/images/b/b6/Sf2ww-honda-djlp-s0-2.png)|
-![djmk2](http://wiki.shoryuken.com/images/6/64/Sf2ww-honda-djhp-r25-28.png)|
-![djmk3](http://wiki.shoryuken.com/images/f/f9/Sf2ww-honda-djhp-a7-12.png)|
-![djmk4](http://wiki.shoryuken.com/images/3/3a/Sf2ww-honda-djhp-r13-20.png)|
-![djmk5](http://wiki.shoryuken.com/images/e/eb/Sf2ww-honda-djhp-r21-24.png)|
-![djmk6](http://wiki.shoryuken.com/images/6/64/Sf2ww-honda-djhp-r25-28.png)|
-![djmk7](http://wiki.shoryuken.com/images/b/b6/Sf2ww-honda-djlp-s0-2.png)|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|3|4|6|8|4|4|~|
+|![ndjmp1](http://wiki.shoryuken.com/images/8/8f/Sf2ww-blanka-djhp-s1.png)|
+![ndjmp2](http://wiki.shoryuken.com/images/7/72/Sf2ww-blanka-djhp-s2.png)|
+![ndjmp3](http://wiki.shoryuken.com/images/5/55/Sf2ww-blanka-djhp-a.png)|
+![ndjmp4](http://wiki.shoryuken.com/images/0/0f/Sf2ww-blanka-djhp-r.png)|
+|:-:|:-:|:-:|:-:|
+|2|3|6|~|
 
-* **Diagonal Jumping LK:**
+* **Neutral Jumping LK:**
 
-|     Damage    |18 |
+|     Damage    |16 |
 |:-------------:|:-:|
 |        Stun   |1~7|
 |     Stun Timer|40 |
 
-|![njhk1](http://wiki.shoryuken.com/images/8/87/Sf2ww-honda-djlk-s0-2.png)|
-![njhk2](http://wiki.shoryuken.com/images/e/ea/Sf2ww-honda-djlk-s3-6.png)|
-![njhk3](http://wiki.shoryuken.com/images/b/bb/Sf2ww-honda-djlk-a7-Infinity.png)|
-|:-:|:-:|:-:|
-|3|4|~|
+|![ndjmp1](http://wiki.shoryuken.com/images/8/83/Sf2ww-blanka-jk-s1.png)|
+![ndjmp2](http://wiki.shoryuken.com/images/3/32/Sf2ww-blanka-jk-s2.png)|
+![ndjmp3](http://wiki.shoryuken.com/images/9/9a/Sf2ww-blanka-njlk-a.png)|
+![ndjmp4](http://wiki.shoryuken.com/images/3/32/Sf2ww-blanka-jk-s2.png)|
+![ndjmp5](http://wiki.shoryuken.com/images/8/83/Sf2ww-blanka-jk-s1.png)|
+|:-:|:-:|:-:|:-:|:-:|
+|2|3|20|3|~|
 
-* **Diagonal Jumping MK:**
+* **Neutral Jumping LK:**
 
-|     Damage    |22 |
+|     Damage    |14 |
+|:-------------:|:-:|
+|        Stun   |1~7|
+|     Stun Timer|40 |
+
+|![ndjmp1](http://wiki.shoryuken.com/images/8/83/Sf2ww-blanka-jk-s1.png)|
+![ndjmp2](http://wiki.shoryuken.com/images/3/32/Sf2ww-blanka-jk-s2.png)|
+![ndjmp3](http://wiki.shoryuken.com/images/9/9a/Sf2ww-blanka-njlk-a.png)|
+![ndjmp4](http://wiki.shoryuken.com/images/3/32/Sf2ww-blanka-jk-s2.png)|
+![ndjmp5](http://wiki.shoryuken.com/images/8/83/Sf2ww-blanka-jk-s1.png)|
+|:-:|:-:|:-:|:-:|:-:|
+|2|3|20|3|~|
+
+* **Neutral Jumping MK:**
+
+|     Damage    |20 |
 |:-------------:|:-:|
 |        Stun   |5~11|
 |     Stun Timer|50 |
 
-|![djhk1](http://wiki.shoryuken.com/images/2/27/Sf2ww-honda-djmk-s0-2.png)|
-![djhk2](http://wiki.shoryuken.com/images/6/65/Sf2ww-honda-djmk-s3-6.png)|
-![djhk3](http://wiki.shoryuken.com/images/c/c9/Sf2ww-honda-djmk-a7-Infinity.png)|
-|:-:|:-:|:-:|
-|3|3|~|
+|![ndjmp1](http://wiki.shoryuken.com/images/8/83/Sf2ww-blanka-jk-s1.png)|
+![ndjmp2](http://wiki.shoryuken.com/images/3/32/Sf2ww-blanka-jk-s2.png)|
+![ndjmp3](http://wiki.shoryuken.com/images/9/9a/Sf2ww-blanka-njlk-a.png)|
+![ndjmp4](http://wiki.shoryuken.com/images/3/32/Sf2ww-blanka-jk-s2.png)|
+![ndjmp5](http://wiki.shoryuken.com/images/8/83/Sf2ww-blanka-jk-s1.png)|
+|:-:|:-:|:-:|:-:|:-:|
+|2|3|20|3|~|
 
-* **Diagonal Jumping HK:**
+* **Diagonal Jumping MK:**
 
-|     Damage    |28 |
+|     Damage    |18 |
+|:-------------:|:-:|
+|        Stun   |5~11|
+|     Stun Timer|50 |
+
+|![ndjmp1](http://wiki.shoryuken.com/images/8/83/Sf2ww-blanka-jk-s1.png)|
+![ndjmp2](http://wiki.shoryuken.com/images/3/32/Sf2ww-blanka-jk-s2.png)|
+![ndjmp3](http://wiki.shoryuken.com/images/9/9a/Sf2ww-blanka-njlk-a.png)|
+![ndjmp4](http://wiki.shoryuken.com/images/3/32/Sf2ww-blanka-jk-s2.png)|
+![ndjmp5](http://wiki.shoryuken.com/images/8/83/Sf2ww-blanka-jk-s1.png)|
+|:-:|:-:|:-:|:-:|:-:|
+|2|3|20|3|~|
+
+* **Neutral Jumping HK:**
+
+|     Damage    |24 |
 |:-------------:|:-:|
 |        Stun   |11~17|
 |     Stun Timer|60 |
 
-|![djhk1](http://wiki.shoryuken.com/images/7/77/Sf2ww-honda-djhk-s0-2.png)|
-![djhk2](http://wiki.shoryuken.com/images/5/55/Sf2ww-honda-djhk-s3-6.png)|
-![djhk3](http://wiki.shoryuken.com/images/5/5f/Sf2ww-honda-djhk-a7-18.png)|
-![djhk4](http://wiki.shoryuken.com/images/5/55/Sf2ww-honda-djhk-s3-6.png)|
-![djhk5](http://wiki.shoryuken.com/images/7/77/Sf2ww-honda-djhk-s0-2.png)|
-![djhk6](http://wiki.shoryuken.com/images/c/c4/Sf2ww-honda-djhk-r27-30.png)|
-![djhk7](http://wiki.shoryuken.com/images/8/82/Sf2ww-honda-djhk-r31-34.png)|
-![djhk8](http://wiki.shoryuken.com/images/4/49/Sf2ww-honda-njmk-r35-38.png)|
-![djhk9](http://wiki.shoryuken.com/images/b/b6/Sf2ww-honda-djlp-s0-2.png)|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|3|4|12|4|4|4|4|4|~|
+|![ndjmp1](http://wiki.shoryuken.com/images/a/a7/Sf2ww-blanka-njhk-s1.png)|
+![ndjmp2](http://wiki.shoryuken.com/images/a/a2/Sf2ww-blanka-njhk-s2.png)|
+![ndjmp3](http://wiki.shoryuken.com/images/3/34/Sf2ww-blanka-njhk-a.png)|
+![ndjmp4](http://wiki.shoryuken.com/images/a/a2/Sf2ww-blanka-njhk-s2.png)|
+![ndjmp5](http://wiki.shoryuken.com/images/a/a7/Sf2ww-blanka-njhk-s1.png)|
+|:-:|:-:|:-:|:-:|:-:|
+|2|3|6|3|~|
+
+* **Diagonal Jumping HK:**
+
+|     Damage    |22 |
+|:-------------:|:-:|
+|        Stun   |11~17|
+|     Stun Timer|60 |
+
+|![ndjmp1](http://wiki.shoryuken.com/images/a/a7/Sf2ww-blanka-njhk-s1.png)|
+![ndjmp2](http://wiki.shoryuken.com/images/a/a2/Sf2ww-blanka-njhk-s2.png)|
+![ndjmp3](http://wiki.shoryuken.com/images/3/34/Sf2ww-blanka-njhk-a.png)|
+![ndjmp4](http://wiki.shoryuken.com/images/a/a2/Sf2ww-blanka-njhk-s2.png)|
+![ndjmp5](http://wiki.shoryuken.com/images/a/a7/Sf2ww-blanka-njhk-s1.png)|
+|:-:|:-:|:-:|:-:|:-:|
+|2|3|6|3|~|
 
 ##### Unique Normals
 
-* **Hiza Geri aka Double Knee:**
+* **Rock Crush aka Headbutt:**
 
-|     Damage    |22,22 |
+|     Damage    |18,18|
 |:-------------:|:-:|
-|        Stun   |5~11,8|
-|     Stun Timer|60,60 |
+|        Stun   |5~11|
+|     Stun Timer|60|
 |Chain Cancel|No|
 |Special Cancel|No|
-|Frame Advantage|+8|
+|Frame Advantage|+3/+4|
 
-|![djhk1](http://wiki.shoryuken.com/images/4/45/Sf2ww-ehonda-lp-s0.png)|
-![djhk2](http://wiki.shoryuken.com/images/0/03/Sf2ww-ehonda-lk-s1.png)|
-![djhk3](http://wiki.shoryuken.com/images/7/75/Sf2ww-ehonda-clhk-r24-29.png)|
-![djhk4](http://wiki.shoryuken.com/images/f/f8/Sf2ww-ehonda-fmk-a10-12.png)|
-![djhk5](http://wiki.shoryuken.com/images/b/b2/Sf2ww-ehonda-fmk-a13-15.png)|
-![djhk6](http://wiki.shoryuken.com/images/7/7f/Sf2ww-ehonda-fmk-r16-17.png)|
-![djhk7](http://wiki.shoryuken.com/images/7/75/Sf2ww-ehonda-clhk-r24-29.png)|
-![djhk8](http://wiki.shoryuken.com/images/0/03/Sf2ww-ehonda-lk-s1.png)|
-![djhk9](http://wiki.shoryuken.com/images/4/45/Sf2ww-ehonda-lp-s0.png)|
+|![djhk1](http://wiki.shoryuken.com/images/f/f1/Sf2ww-blankaa-cllp-r3.png)|
+![djhk2](http://wiki.shoryuken.com/images/2/2c/Sf2ww-blankaa-fmp-s1.png)|
+![djhk3](http://wiki.shoryuken.com/images/7/79/Sf2ww-blankaa-fmp-a1.png)|
+![djhk4](http://wiki.shoryuken.com/images/6/6c/Sf2ww-blankaa-fmp-a2.png)|
+![djhk5](http://wiki.shoryuken.com/images/c/c9/Sf2ww-blankaa-fmp-a3.png)|
+![djhk6](http://wiki.shoryuken.com/images/9/96/Sf2ww-blankaa-fmp-r1.png)|
+![djhk7](http://wiki.shoryuken.com/images/7/73/Sf2ww-blankaa-fmp-r2.png)|
+![djhk8](http://wiki.shoryuken.com/images/2/2c/Sf2ww-blankaa-fmp-s1.png)|
+![djhk9](http://wiki.shoryuken.com/images/f/f1/Sf2ww-blankaa-cllp-r3.png)|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|3|3|3|3|3|2|2|2|1|
+|5|4|4|3|2|5|4|3|1|
 
 ##### Throws
-Throw:
-
-|     Damage    |32 |
-|:-------------:|:-:|
-|       Duration|-|
-|        Stun   |7~13|
-|     Stun Timer|100 |
-|Range(from axis)|64|
-|Range advantage|36|
-
 Hold:
 
-|     Damage    |24+(4*n) |
+|     Damage    |20+(4*n) |
 |:-------------:|:-:|
-|       Duration|300|
-|        Stun   |7~13|
+|       Duration|130|
+|        Stun   |-|
 |     Stun Timer|-|
 |Range(from axis)|64|
-|Range advantage|36|
-![throw](http://wiki.shoryuken.com/images/8/84/Sf2ww-honda-throw.png)
+|Range advantage|35|
+![throw](http://wiki.shoryuken.com/images/d/d8/Sf2ww-blankaa-throw.png)
 
 ##### Special Moves
 * **Sumo Headbutt:**
