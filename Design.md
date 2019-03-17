@@ -805,6 +805,40 @@ If near the opponent, the player can hold ![backwards](https://cdn.discordapp.co
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |2|3|13|3|3|3|~|
 
+* **Neutral Jumping HK:**
+
+|     Damage    |24 |
+|:-------------:|:-:|
+|        Stun   |11~17|
+|     Stun Timer|60 |
+
+|![njhk1](http://wiki.shoryuken.com/images/b/be/Sf2ww-ryu-njhk-s1.png)|
+![njhk2](http://wiki.shoryuken.com/images/8/8d/Sf2ww-ryu-njhk-a1.png)|
+![njhk3](http://wiki.shoryuken.com/images/0/0f/Sf2ww-ryu-njhk-a2.png)|
+![njhk4](http://wiki.shoryuken.com/images/2/2a/Sf2ww-ryu-njhk-r1.png)|
+![njhk5](http://wiki.shoryuken.com/images/d/db/Sf2ww-ryu-njhk-r2.png)|
+![njhk6](http://wiki.shoryuken.com/images/7/78/Sf2ww-ryu-jmp-r1.png)|
+![njhk7](http://wiki.shoryuken.com/images/c/ca/Sf2ww-ryu-jmp-r2.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|2|4|4|3|3|3|~|
+
+* **Diagonal Jumping HK:**
+
+|     Damage    |22 |
+|:-------------:|:-:|
+|        Stun   |11~17|
+|     Stun Timer|60 |
+
+|![djhk1](http://wiki.shoryuken.com/images/8/8a/Sf2ww-ryu-djlk-s1.png)|
+![djhk2](http://wiki.shoryuken.com/images/1/1e/Sf2ww-ryu-djmk-s1.png)|
+![djhk3](http://wiki.shoryuken.com/images/4/4e/Sf2ww-ryu-djhk-a.png)|
+![djhk4](http://wiki.shoryuken.com/images/1/1e/Sf2ww-ryu-djmk-s1.png)|
+![djhk5](http://wiki.shoryuken.com/images/7/78/Sf2ww-ryu-jmp-r1.png)|
+![djhk6](http://wiki.shoryuken.com/images/c/ca/Sf2ww-ryu-jmp-r2.png)|
+![djhk7](http://wiki.shoryuken.com/images/1/17/Sf2ww-ryu-jmp-r3.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|2|3|7|3|3|3|~|
+
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
 
