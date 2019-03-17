@@ -862,6 +862,42 @@ Startup:
 |:-:|:-:|:-:|:-:|
 |2|6|1|1|
 
+Active:
+
+LP version:
+
+|     Damage    |12 |
+|:-------------:|:-:|
+|        Stun   |13~19|
+|     Stun Timer|120 |
+|Frame advantage|-|
+|Frame Count Simplified|40|
+
+MP version:
+
+|     Damage    |14 |
+|:-------------:|:-:|
+|        Stun   |13~19|
+|     Stun Timer|120 |
+|Frame advantage|-|
+|Frame Count Simplified|40|
+
+LP version:
+
+|     Damage    |16 |
+|:-------------:|:-:|
+|        Stun   |13~19|
+|     Stun Timer|120 |
+|Frame advantage|-|
+|Frame Count Simplified|40|
+
+|![h1](http://wiki.shoryuken.com/images/d/dc/Sf2ww-ryu-hdk-lp-a1.png)|
+![h2](http://wiki.shoryuken.com/images/b/bb/Sf2ww-ryu-hdk-lp-a2.png)|
+![h3](http://wiki.shoryuken.com/images/d/d1/Sf2ww-ryu-hdk-lp-a3.png)|
+![h4](http://wiki.shoryuken.com/images/d/df/Sf2ww-ryu-hdk-lp-a4.png)|
+|:-:|:-:|:-:|:-:|
+|1|1|2|2..|
+
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
 
