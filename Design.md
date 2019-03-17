@@ -157,7 +157,15 @@ There are also Bonus stages which propose different challenges which the player 
 
 Street Fighter II: The World Warrior wanted to separate itself from the very first installment of the franchise. which seemed more like an arcade beat'em up than a fighting game. in order to do so, the need for a gameplay that really felt like a fight was needed.
 
-First of all we f
+The game mechanics in Street Fighter II: The World Warrior can be divided into 3 major categories from which we can extract different submechanics. 
+
+Firs we find movement mechanics, which are those which are related to the movement options given to the player. Blocking incoming attacks, moving, crouching or jumping are in this category.
+
+Then we find fighting mechanics. These are the ones that allow the player to deal damage against an opponent. Fighting mechanics are more complex than movement ones because of their wide array of variations, however to simplify, these allow the player to deal damage to his opponent.
+
+Movement mechanics and fighting mechanics are combined to perform special attacks, which would be included into fighting mechanics, but can usually have some movement options in themselves. Take Ryu's Tatsumaki or E.Hondas Sumo Headbutt, which both include damage dealing capabilities together with movement options.
+
+Lastly we find the winning or loosing mechanics in the game. These are simple, beat your opponent before the timer runs out (the timer being 99 seconds) or be the one who dealt more damage when the time runs out. 
 
 ### Difficulty
 ### Controls and Actions
