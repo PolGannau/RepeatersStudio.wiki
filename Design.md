@@ -12,9 +12,7 @@
 
 > [Controls and Actions](#controls-and-actions)
 
-> [Frame Data](#frame-data)
-
-> [Character Hitboxes](#character-hitboxes)
+> [Frame Data and Hitboxes](#frame-data-and-hitboxes)
 
 ## Narrative Structure
 
@@ -333,8 +331,7 @@ The 8 directional stick performed different actions in each position:
 | ![quarter1](https://cdn.discordapp.com/attachments/556547182443102260/556869018485653515/Secuencia_qcf.png)+![punch](https://cdn.discordapp.com/attachments/556547182443102260/556869013578448896/Secuencia_p.png) | Yoga Flame |
 | ![halfturn](https://cdn.discordapp.com/attachments/556547182443102260/556869012030488576/Secuencia_hcf.png)+![punch](https://cdn.discordapp.com/attachments/556547182443102260/556869013578448896/Secuencia_p.png) | Yoga Fire |
 
-### Frame Data
-### Character Hitboxes
+### Frame Data and Hitboxes
 
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
