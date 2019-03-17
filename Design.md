@@ -75,6 +75,11 @@ In game Zangief works mainly as a grappler, rooting the enemy with his especial 
 
 Zangief has multiple iconic moves, the most important of them being the Screw Piledriver (or Spinning Piledriver), the Double Lariat and the Suplex. The first one is used by grabbing the opponent and dropping them to the ground from the air in a spinning motion. The second by opening both arms and spinning into the enemy. The last one is a classic suplex, grabbing the opponent over one's head and dropping them by falling backwards.
 
+![]
+![]
+![]
+
+> Zangief's
  
 **Dhalsim**
 
@@ -84,6 +89,12 @@ Dhalsim in game is a control character, being able to attack from afar or to cro
 
 Dhalsim counts with various notably distinctive attacks. First we have the Yoga Flame and Fire, in which he breathes fire in order to damage the enemy. Flame is close up crowd control and damage, Fire is a long range projectile. Then we have the Yoga Mummy, a dash which can be used to deal damage and close the gap from your opponent. Lastly we have multiple attacks in which dhalsim elongates his arms and legs in order to hit from affar, being the most noticeable considering the background from the character.
 
+![]
+![]
+![]
+
+> Dhalsim's
+
 **E. Honda**
 
 Edmond Honda(more popularly known as E. Honda) is another playable character from Street Fighter II: World Warrior, first introduced to the franchise in this game. He is a sumo wrestler from Japan who wants to prove his style, being elaborated in the lore his reasoning is that "is only natural that a Sumo should become the World's strongest".
@@ -91,6 +102,12 @@ Edmond Honda(more popularly known as E. Honda) is another playable character fro
 In game E.Honda is a ngrappler which boasts of multiple ways of approaching the enemy in order to attack with one of his many techniques. Favoring an agressive and close up playstyle, E.Honda lacks in range but makes up for it in mobility and control techniques.
 
 E.Honda has two very distinctive grapples, the Bear Hug and the Knee bash, both of which crowd control the opponent while dealing damage. He also has a couple of closers, the most notable one being his Sumo Headbutt. His signature attack however, is The Hundred Hand Slaps, in which he covers the area in front of him by slapping in a cone. Hundred Hand Slaps is higly similar to Chun-Li's Lightning Kick.
+
+![]
+![]
+![]
+
+> E.Honda's
 
 **Blanka**
 
@@ -100,6 +117,12 @@ Blanka in game is an all-rounder character, mostly benefitted from hit and run t
 
 Blanka has two attacks which are his most iconic ones. First the Electric Shock attack, which leaves him unable to move but on contact with enemies it stuns briefly and damages them. Then we have all the Rolling Attacks, in which he curls as a ball and dashes forward. Blanka also possesses a grapple which is known as the Head Bite, in which he hugs the enemy from the waist up with his legs in orther to bite their head (as the name states).
 
+![Electric Shock](https://cdn.discordapp.com/attachments/556547182443102260/556547305499525123/Blanka-SF2-Electric-Thunder.gif)
+![Rolling Attack](https://cdn.discordapp.com/attachments/556547182443102260/556547308343394306/Blanka-SF2-Rolling-Attack.gif)
+![Head Bite](https://cdn.discordapp.com/attachments/556547182443102260/556547309828309002/Blanka-SF2-Wild-Fang.gif)
+
+> Blanka's Electric Shock, Rolling Attack and Head Bite
+
 **Guile**
 
 Guile is a playable character introduced into the franchise in Street Fighter II: World Warrior. He's a USA Air Force Major in a quest to defeat an evil organisation (called Shadaloo, which is run by M. Bison) and finding his best friend. His style is reminiscent of boxing with a mixture of kick-based martial arts.
@@ -107,6 +130,12 @@ Guile is a playable character introduced into the franchise in Street Fighter II
 In game, Guile is a fast character which benefits the most of a reactionary playstile, due to his short range and small control capabilities. However, since he's a fast character, his playstyle can also be approached in an "upclose and personal" fighting manner, more on the high risk high reward spectre.
 
 Guile has some notable special attacks. In the first place we find Sonic Boom, a harrass-like ranged attack which consists of a projectile launched forward. Secondly we find Flash Kick, a kick upwards ended in a backflip. At last we have a classic supplex. 
+
+![Sonic Boom](https://cdn.discordapp.com/attachments/556547182443102260/556547364911972362/Guile-SF2-Sonic-Boom.gif)
+![Flash Kick](https://cdn.discordapp.com/attachments/556547182443102260/556547362873671680/Guile-SF2-Somersault-Kick.gif)
+![Suplex](https://cdn.discordapp.com/attachments/556547182443102260/556547355810332672/Guile-SF2-Dragon-Suplex.gif)
+
+> Guile's Sonic Boom, Flash Kick and Suplex
 
 ### Non-Playable Characters
 
