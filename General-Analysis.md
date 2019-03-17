@@ -119,6 +119,52 @@ The company sold more than 60,000 video game arcade cabinets of the original ver
 
 ## History of the Game
 
+The *Street Fighter II: The World Warrior* is a competitive fighting game developed by *Capcom*.
+
+![Capcom](http://www.capcom-europe.com/wp-content/themes/capcom/images/logo-capcom.png)
+
+> *Capcom Logo*
+
+As a brief story of *Capcom* it was craeted in May 30, 1979, and has the headquarters in Osaka. This corporation has been the developer and publisher of many others well known video games as *Mega Man (1987)*, *Resident Evil (1996)*, *Devil May Cry (2001)* and *Monster Hunter (2004)*.
+This game was released in 1991 for arcades, as a sequel to the 1987 game Street Fighter, now adding more playable characters, each one with their own fighting style ans special moves.
+
+*Street Fighter II* had a good recieving so in 1992 it was ported to the *Super Nintendo Entertainment System (SNES)* even populaizing it more and earning its selling numbers grow up. Finally had all the next ports:
+
+|   Release Date   |   Platform   |       Developer      |               Publisher              |
+|:----------------:|:------------:|:--------------------:|:------------------------------------:|
+|              1992|          SNES|                Capcom|                   Capcom / Bandai(EU)|
+|              1992|         Amiga|  Creative Materials  |                             U.S. Gold|
+|              1992|      Atari ST|  Creative Materials  |                             U.S. Gold|
+|              1992|  Commodore 64|  Creative Materials  |                             U.S. Gold|
+|              1992|   Amstard CPC|  Creative Materials  |                             U.S. Gold|
+|              1992|   ZX Spectrum|Tiertex Design Studios|                             U.S. Gold|
+|              1992|            PC|  Creative Materials  |U.S. Gold(EU)/Hi Tech Expressions (NA)|
+|              1994|   CPS Changer|                Capcom|                                Capcom|
+|              1995|      Game Boy|                 Sun L|                       Capcom Nintendo|
+|              1997| Master System|               Tec Toy|                               Tec Toy|
+|              1998|   Sega Saturn|                Capcom|                                Capcom|
+|              1998|   PlayStation|                Capcom|                                Capcom|
+|              2004|        Mobile|                Capcom|                                Capcom|
+|              2006| PlayStation 2|       Digital Eclipse|                                Capcom|
+|              2006|          Xbox|       Digital Eclipse|                                Capcom|
+|              2006|PlayStation Portable|          Capcom|                                Capcom|
+|              2018| PlayStation 4|       Digital Eclipse|                                Capcom|
+|              2018|      Xbox One|       Digital Eclipse|                                Capcom|
+|              2018| Nintendo Switch|     Digital Eclipse|                                Capcom|
+|              2018|       Windows|       Digital Eclipse|                                Capcom|
+
+The *Street Fighter II* finally had their own series as there are different versions of the game being:
+
+* *Street Fighter II - The World Warrior* (orignial)
+* *Street Fighter II - Champion Edition*
+* *Street Fighter II Turbo/Street Fighter II - Hyper Fighting*
+* *Super Street Fighter II - The New Challengers*
+* *Super Street Fighter II Turbo / Super Street Fighter II X - Grand Master Challenge*
+* *Hyper Sreet Fighter II: The Anniversary Edition*
+* *Ultra Sreet Fighter II: The Final Challengers*
+
+In some cases each game had their own ports to some consols too.
+
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/Design)
 
