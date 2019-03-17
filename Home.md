@@ -1,6 +1,8 @@
 # STREET FIGHTER II: The World Warrior
 
-![Street Fighter Title Screen](https://vignette.wikia.nocookie.net/streetfighter/images/a/a1/SF2-title.jpg/revision/latest) 
+<p align="center">
+  <img width="460" height="300" src="https://vignette.wikia.nocookie.net/streetfighter/images/a/a1/SF2-title.jpg/revision/latest">
+</p>
 > *Street Fighter Title Screen*
 
 
