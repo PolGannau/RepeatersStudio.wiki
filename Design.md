@@ -839,6 +839,29 @@ If near the opponent, the player can hold ![backwards](https://cdn.discordapp.co
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |2|3|7|3|3|3|~|
 
+##### Throws
+
+|     Damage    |32 |
+|:-------------:|:-:|
+|       Duration|130|
+|        Stun   |7~13|
+|     Stun Timer|100 |
+|Range(from axis)|48|
+|Range advantage|19|
+![throw](http://wiki.shoryuken.com/images/5/5e/Sf2ww-ryu-throw.png)
+
+##### Special Moves
+* **Hadoken:**
+
+Startup:
+
+|![hsu1](http://wiki.shoryuken.com/images/f/ff/Sf2ww-ryu-hdk-s1.png)|
+![hsu2](http://wiki.shoryuken.com/images/d/d6/Sf2ww-ryu-hdk-s2.png)|
+![hsu3](http://wiki.shoryuken.com/images/f/f0/Sf2ww-ryu-hdk-s3.png)|
+![hsu4](http://wiki.shoryuken.com/images/3/3f/Sf2ww-ryu-hdk-s4.png)|
+|:-:|:-:|:-:|:-:|
+|2|6|1|1|
+
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
 
