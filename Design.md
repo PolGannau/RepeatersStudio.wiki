@@ -255,7 +255,7 @@ However, the 1v1 aspect of the game is what makes it great, and because of that 
 
 ### Controls and Actions
 
-**Basic Controls**
+**Basic Controls:**
 
 ![Original Capcom Fighting games game pad](https://cdn.discordapp.com/attachments/556547182443102260/556865493315878924/sf2.png)
 
@@ -269,7 +269,7 @@ The 8 directional stick performed different actions in each position:
 | ![jumpback](https://cdn.discordapp.com/attachments/556547182443102260/556865483799003146/Secuencia_ub.png)or![jump](https://cdn.discordapp.com/attachments/556547182443102260/556865480061616128/Secuencia_u.png)or![jumpforward](https://cdn.discordapp.com/attachments/556547182443102260/556865487640723467/Secuencia_uf.png) | Jump. Jumping diagonally propells the player in the direction in which the stick is moved. |
 | --- | --- |
 
-| ![crouchback](https://cdn.discordapp.com/attachments/556547182443102260/556865467524841493/Secuencia_db.png)or![crouch](https://cdn.discordapp.com/attachments/556547182443102260/556865464291164160/Secuencia_d.png)or![crouchfront](https://cdn.discordapp.com/attachments/556547182443102260/556865472071598090/Secuencia_df.png) | Crouch. |
+| ![crouchback](https://cdn.discordapp.com/attachments/556547182443102260/556865467524841493/Secuencia_db.png)or![crouch](https://cdn.discordapp.com/attachments/556547182443102260/556865464291164160/Secuencia_d.png)or![crouchfront](https://cdn.discordapp.com/attachments/556547182443102260/556865472071598090/Secuencia_df.png) | Crouch |
 | --- | --- |
 
 | ![backwards](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png) |
@@ -280,11 +280,12 @@ The 8 directional stick performed different actions in each position:
  Block crouching attacks. |
 | --- | --- |
 
-#### Character Combos
+#### Character Combos:
 
 **Ryu**
 
-
+| ![quarter1](https://cdn.discordapp.com/attachments/556547182443102260/556869018485653515/Secuencia_qcf.png)and![punch](https://cdn.discordapp.com/attachments/556547182443102260/556869013578448896/Secuencia_p.png) | Hadoken |
+| --- | --- |
 
 **Chun-Li**
 
