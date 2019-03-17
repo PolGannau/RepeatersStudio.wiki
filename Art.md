@@ -28,8 +28,24 @@ Aesthetically, the game is colorful and denotes quite a bright tone, relying on 
 | Dhalsim | ![Dhalsim's Spritesheet](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Images/Characters/dhalsimSprite.png) |
 | Vega | ![Vega's Spritesheet](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Images/Characters/vegaSprites.png) |
 | Sagat | ![Sagat's Spritesheet](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Images/Characters/sagatSprite.png) |
+| Balrog | ![Balrog's Spritesheet](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Images/Characters/balrogSprite.png) |
 | M. Bison | ![M.Bison's Spritesheet](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Images/Characters/Bison.png) |
+
 ## Stage Art
+| Stage | Art |
+| --- | --- |
+| Ryu | ![Ryu's Stage](https://vignette.wikia.nocookie.net/street-fighter-sprites/images/0/0a/Ryu-SF2-Stage.png/revision/latest?cb=20180217101908) |
+| E. Honda | ![E.Honda's Stage](https://vignette.wikia.nocookie.net/street-fighter-sprites/images/c/c6/E.Honda-SF2-Stage.png/revision/latest?cb=20180217102350) |
+| Blanka | ![Blanka's Stage](https://vignette.wikia.nocookie.net/street-fighter-sprites/images/5/52/Blanka-SF2-Stage.png/revision/latest?cb=20180217102554) |
+| Guile | ![Guile's Stage](https://vignette.wikia.nocookie.net/street-fighter-sprites/images/c/cf/Guile-SF2-Stage.png/revision/latest?cb=20180217103053) |
+| Ken | ![Ken's Stage](https://vignette.wikia.nocookie.net/street-fighter-sprites/images/f/ff/Ken-SF2-Stage.png/revision/latest?cb=20180217105713) |
+| Chun Li | ![Chun Li's Stage](https://vignette.wikia.nocookie.net/street-fighter-sprites/images/1/19/Chun-Li-SF2-Stage.png/revision/latest?cb=20180217105938) |
+| Zangief | ![Zangief's Stage](https://vignette.wikia.nocookie.net/street-fighter-sprites/images/7/79/Zangief-SF2-Stage.png/revision/latest?cb=20180217110115) |
+| Dhalsim | ![Dhalsim's Stage](https://vignette.wikia.nocookie.net/street-fighter-sprites/images/7/7a/Dhalsim-SF2-Stage.png/revision/latest?cb=20180217110307) |
+| Vega | ![Vega's Stage](https://vignette.wikia.nocookie.net/street-fighter-sprites/images/a/a8/Vega-SF2-Stage.png/revision/latest?cb=20180217110623) |
+| Sagat | ![Sagat's Stage](https://vignette.wikia.nocookie.net/street-fighter-sprites/images/e/e8/Sagat-SF2-Stage.png/revision/latest?cb=20180217110837) |
+| Balrog | ![Balrog's Stage](https://vignette.wikia.nocookie.net/street-fighter-sprites/images/0/00/Balrog-SF2-Stage.png/revision/latest?cb=20180217110520) |
+| M. Bison | ![M. Bison's Stage](https://vignette.wikia.nocookie.net/street-fighter-sprites/images/2/20/M.Bison-SF2-Stage.png/revision/latest?cb=20180217110948) |
 
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/Audio)
 
