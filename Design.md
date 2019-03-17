@@ -920,6 +920,44 @@ Startup:
 |Strong|4|4|22|6|14|5|
 |Fierce|4|4|26|6|21|5|
 
+* **Tatsumaki Senpuu Kyaku:**
+
+Startup:
+
+|     Damage    |22 |
+|:-------------:|:-:|
+|        Stun   |13~19|
+|     Stun Timer|120 |
+|Frame advantage|-1|
+
+|![t1](http://wiki.shoryuken.com/images/1/10/Sf2ww-ryu-tsk-s1.png)|
+![t2](http://wiki.shoryuken.com/images/8/8c/Sf2ww-ryu-tsk-s2.png)|
+![t3](http://wiki.shoryuken.com/images/7/78/Sf2ww-ryu-tsk-s3.png)|
+|:-:|:-:|:-:|
+|4|4|3|
+
+Active:
+
+|![ta1](http://wiki.shoryuken.com/images/6/6f/Sf2ww-ryu-tsk-a1.png)|
+![ta2](http://wiki.shoryuken.com/images/3/3c/Sf2ww-ryu-tsk-m1.png)|
+![ta3](http://wiki.shoryuken.com/images/5/55/Sf2ww-ryu-tsk-a2.png)|
+![ta4](http://wiki.shoryuken.com/images/c/c9/Sf2ww-ryu-tsk-m2.png)|
+|:-:|:-:|:-:|:-:|
+|3|3|3|3|
+
+Short: 1 time
+Forward: 2 times
+Rounhouse: 3 times
+
+Recovery:
+
+|![tr1](http://wiki.shoryuken.com/images/3/31/Sf2ww-ryu-tsk-r1.png)|
+![tr2](http://wiki.shoryuken.com/images/b/b0/Sf2ww-ryu-tsk-r2.png)|
+![tr3](http://wiki.shoryuken.com/images/9/90/Sf2ww-ryu-tsk-r3.png)|
+![tr4](http://wiki.shoryuken.com/images/f/f3/Sf2ww-ryu-tsk-r4.png)|
+|:-:|:-:|:-:|:-:|
+|4|4|4|0|
+
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
 
