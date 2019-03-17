@@ -103,11 +103,11 @@ In game E.Honda is a ngrappler which boasts of multiple ways of approaching the 
 
 E.Honda has two very distinctive grapples, the Bear Hug and the Knee bash, both of which crowd control the opponent while dealing damage. He also has a couple of closers, the most notable one being his Sumo Headbutt. His signature attack however, is The Hundred Hand Slaps, in which he covers the area in front of him by slapping in a cone. Hundred Hand Slaps is higly similar to Chun-Li's Lightning Kick.
 
-![]
-![]
-![]
+![Sumo Headbutt](https://cdn.discordapp.com/attachments/556547182443102260/556547353008406558/E.Honda-SF2-Super-Zutsuki.gif)
+![Bear Hug](https://cdn.discordapp.com/attachments/556547182443102260/556821928518746132/E.Honda-SF2-Saba-Ori_1.gif)
+![Hundred Hand Slaps](https://cdn.discordapp.com/attachments/556547182443102260/556821931202969631/E.Honda-SF2-Hyakuretsu-Harite.gif)
 
-> E.Honda's
+> E.Honda's Sumo Headbutt, Bear Hug and Hundred Hand Slaps
 
 **Blanka**
 
