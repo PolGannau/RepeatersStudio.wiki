@@ -12,6 +12,8 @@ Street Fighter II: World Warrior relies on a midpoint between fiction and realit
 
 Aesthetically, the game is colorful and denotes quite a bright tone, relying on contrasting colors and bright tones in order to establish a relatively cheerful atmosphere, contrary to some of its counterparts like for example Mortal Kombat or Tekken. 
 
+![Roster2](https://cdn.discordapp.com/attachments/556547182443102260/556932126017323039/End_Screen_Arcade_Mode.jpg)
+
 ## Sprites
 ## Stage Art
 
