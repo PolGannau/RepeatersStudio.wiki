@@ -1,3 +1,6 @@
+![](https://img.discogs.com/E5BBUiio-gp_KtvkQxW6xmvzJMk=/fit-in/600x602/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-607460-1137804367.jpeg.jpg)
+> *Cover for the Street Fighter II Soundtrack CD*
+
 # Page Index
 
 > [Game Music](#game-music)
