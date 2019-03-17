@@ -266,7 +266,6 @@ The 8 directional stick performed different actions in each position:
 | ![forward](https://cdn.discordapp.com/attachments/556547182443102260/556865476928733214/Secuencia_f.png)
 or
 ![backwards](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png) | Move forward or backwards. |
-
 | --- | --- |
 
 | ![jumpback](https://cdn.discordapp.com/attachments/556547182443102260/556865483799003146/Secuencia_ub.png)
@@ -275,7 +274,6 @@ or
 or
 ![jumpforward](https://cdn.discordapp.com/attachments/556547182443102260/556865487640723467/Secuencia_uf.png) |
  Jump. Jumping diagonally propells the player in the direction in which the stick is moved. |
-
 | --- | --- |
 
 | ![crouchback](https://cdn.discordapp.com/attachments/556547182443102260/556865467524841493/Secuencia_db.png)
@@ -283,7 +281,6 @@ or
 ![crouch](https://cdn.discordapp.com/attachments/556547182443102260/556865464291164160/Secuencia_d.png)
 or 
 ![crouchfront](https://cdn.discordapp.com/attachments/556547182443102260/556865472071598090/Secuencia_df.png) | Crouch. | 
-
 | --- | --- |
 
 | ![backwards](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png) |
