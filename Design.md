@@ -18,7 +18,7 @@
 
 ## Narrative Structure
 
-**Street Fighter II: World Warrior** has little to no narrative structure, relying in a simple linear story mode, which only differs in opponent order and ending for each character, simply giving us a glimpse at their personalities through the victory quotes and the final scene which shows us the realisation of each character after winning, letting the player see the aftermatch of the tournament in each scenario explaining a different story.
+**Street Fighter II: World Warrior** has little to no narrative structure, relying in a simple linear story mode, which only differs in opponent order and ending for each character, simply giving us a glimpse at their personalities through the victory quotes and the final scene which shows us the realisation of each character after winning, letting the player see the aftermatch of the tournament, in each scenario explaining a different story.
 
 
 
@@ -263,30 +263,36 @@ Street Fighter II: The World Warrior used to be played with an 8 directional gam
 
 The 8 directional stick performed different actions in each position:
 
-![forward](https://cdn.discordapp.com/attachments/556547182443102260/556865476928733214/Secuencia_f.png)
+| ![forward](https://cdn.discordapp.com/attachments/556547182443102260/556865476928733214/Secuencia_f.png)
 or
-![backwards](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png)
- in order to move forward or backwards.
+![backwards](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png) | Move forward or backwards. |
 
-![jumpback](https://cdn.discordapp.com/attachments/556547182443102260/556865483799003146/Secuencia_ub.png)
+| --- | --- |
+
+| ![jumpback](https://cdn.discordapp.com/attachments/556547182443102260/556865483799003146/Secuencia_ub.png)
 or
 ![jump](https://cdn.discordapp.com/attachments/556547182443102260/556865480061616128/Secuencia_u.png)
 or
-![jumpforward](https://cdn.discordapp.com/attachments/556547182443102260/556865487640723467/Secuencia_uf.png)
-to jump. Jumping diagonally propells the player in the direction in which the stick is moved.
+![jumpforward](https://cdn.discordapp.com/attachments/556547182443102260/556865487640723467/Secuencia_uf.png) |
+ Jump. Jumping diagonally propells the player in the direction in which the stick is moved. |
 
-![crouchback](https://cdn.discordapp.com/attachments/556547182443102260/556865467524841493/Secuencia_db.png)
+| --- | --- |
+
+| ![crouchback](https://cdn.discordapp.com/attachments/556547182443102260/556865467524841493/Secuencia_db.png)
 or
 ![crouch](https://cdn.discordapp.com/attachments/556547182443102260/556865464291164160/Secuencia_d.png)
 or 
-![crouchfront](https://cdn.discordapp.com/attachments/556547182443102260/556865472071598090/Secuencia_df.png)
-to crouch.
+![crouchfront](https://cdn.discordapp.com/attachments/556547182443102260/556865472071598090/Secuencia_df.png) | Crouch. | 
 
-![backwards](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png)
-to block standing attacks.
+| --- | --- |
 
-![crouchback](https://cdn.discordapp.com/attachments/556547182443102260/556865467524841493/Secuencia_db.png)
-to block crouching attacks.
+| ![backwards](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png) |
+ Block standing attacks. |
+| --- | --- |
+
+| ![crouchback](https://cdn.discordapp.com/attachments/556547182443102260/556865467524841493/Secuencia_db.png) |
+ Block crouching attacks. |
+| --- | --- |
 
 #### Character Combos
 
