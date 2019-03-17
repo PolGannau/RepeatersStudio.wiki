@@ -16,6 +16,8 @@ There is also the typical pause menu, that it appears when you want to stop a fi
 ## Transition Between Menus
 The transitions of the menus are simply fades to black, so you notice that the menu is changed or that the loading screen before battle is shown.
 ## HUD Analysis
+In the hud of this game shows the 1Player or 2Players with the score of each, under this there is the life bar of each player with the K.O in the middle of the lifes of the players and the time under this K.O. This hud has a clear structure because you can detect the different parts of it and, with no problem, you can associate everything with what has to do.
+ ![2 players hud image](http://wiki.shoryuken.com/images/9/93/CEfight.png)
 
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/Design) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/Audio)
