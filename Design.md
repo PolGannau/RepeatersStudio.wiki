@@ -946,7 +946,9 @@ Active:
 |3|3|3|3|
 
 Short: 1 time
+
 Forward: 2 times
+
 Rounhouse: 3 times
 
 Recovery:
@@ -957,6 +959,41 @@ Recovery:
 ![tr4](http://wiki.shoryuken.com/images/f/f3/Sf2ww-ryu-tsk-r4.png)|
 |:-:|:-:|:-:|:-:|
 |4|4|4|0|
+
+##### Misc Animations
+
+|![wb](http://wiki.shoryuken.com/images/c/cd/Sf2ww-ryu-bwd.png)|
+![n](http://wiki.shoryuken.com/images/7/7b/Sf2ww-ryu-cllp-n.png)|
+![wf](http://wiki.shoryuken.com/images/b/b2/Sf2ww-ryu-fwd.png)|
+![c](http://wiki.shoryuken.com/images/9/90/Sf2ww-ryu-cr-n.png)|
+|:-------:|:-----:|:----------:|:----:|
+|Walk back|Neutral|Walk Forward|Crouch|
+
+* **Standing Reel:**
+
+![sr1](http://wiki.shoryuken.com/images/e/e8/Sf2ww-ryu-reel1.png)
+![sr2](http://wiki.shoryuken.com/images/0/0f/Sf2ww-ryu-reel2.png)
+![sr3](http://wiki.shoryuken.com/images/6/67/Sf2ww-ryu-reel3.png)
+![sr4](http://wiki.shoryuken.com/images/2/27/Sf2ww-ryu-reel4.png)
+
+* **Standing Gut Reel:**
+
+![sgr1](http://wiki.shoryuken.com/images/9/95/Sf2ww-ryu-gutreel1.png)
+![sgr2](http://wiki.shoryuken.com/images/5/56/Sf2ww-ryu-gutreel2.png)
+![sgr3](http://wiki.shoryuken.com/images/0/06/Sf2ww-ryu-gutreel3.png)
+![sgr4](http://wiki.shoryuken.com/images/f/fb/Sf2ww-ryu-gutreel4.png)
+
+* **Crouching Reel:**
+
+![cr1](http://wiki.shoryuken.com/images/9/9e/Sf2ww-ryu-creel1.png)
+![cr2](http://wiki.shoryuken.com/images/0/07/Sf2ww-ryu-creel2.png)
+![cr3](http://wiki.shoryuken.com/images/9/9e/Sf2ww-ryu-creel3.png)
+
+* **Dizzy:**
+
+![d1](http://wiki.shoryuken.com/images/c/c6/Sf2ww-ryu-dizzy1.png)
+![d2](http://wiki.shoryuken.com/images/0/0f/Sf2ww-ryu-dizzy2.png)
+![d3](http://wiki.shoryuken.com/images/3/3d/Sf2ww-ryu-dizzy3.png)
 
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
