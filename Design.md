@@ -291,29 +291,47 @@ The 8 directional stick performed different actions in each position:
 | ![kick](https://cdn.discordapp.com/attachments/556547182443102260/556869045488451604/Secuencia_k.png)![spam](https://cdn.discordapp.com/attachments/556547182443102260/556869601355497473/Secuencia_rap.png) | Lightning Kick |
 
 **Ken**
+
+| Input | Outcome |
 | --- | --- |
-| --- | --- |
-| --- | --- |
+| ![quarter1](https://cdn.discordapp.com/attachments/556547182443102260/556869018485653515/Secuencia_qcf.png)+![punch](https://cdn.discordapp.com/attachments/556547182443102260/556869013578448896/Secuencia_p.png) | Hadoken |
+| ![quarter2](https://cdn.discordapp.com/attachments/556547182443102260/556869015839047680/Secuencia_qcb.png)+![kick](https://cdn.discordapp.com/attachments/556547182443102260/556869045488451604/Secuencia_k.png) | Tatsumaki Senpukyaku |
+| ![z](https://cdn.discordapp.com/attachments/556547182443102260/556868900218994689/Secuencia_dp.png)+![punch](https://cdn.discordapp.com/attachments/556547182443102260/556869013578448896/Secuencia_p.png) | Shoryuken |
+
 **E.Honda**
+
+| Input | Outcome |
 | --- | --- |
-| --- | --- |
-| --- | --- |
+| (hold)![back](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png)![front](https://cdn.discordapp.com/attachments/556547182443102260/556865476928733214/Secuencia_f.png)+![punch](https://cdn.discordapp.com/attachments/556547182443102260/556869013578448896/Secuencia_p.png) | Summo Headbutt |
+| ![punch](https://cdn.discordapp.com/attachments/556547182443102260/556869013578448896/Secuencia_p.png)![spam](https://cdn.discordapp.com/attachments/556547182443102260/556869601355497473/Secuencia_rap.png) | Hundred Hand Slaps |
+
 **Blanka**
+
+| Input | Outcome |
 | --- | --- |
-| --- | --- |
-| --- | --- |
+| ![punch](https://cdn.discordapp.com/attachments/556547182443102260/556869013578448896/Secuencia_p.png)![spam](https://cdn.discordapp.com/attachments/556547182443102260/556869601355497473/Secuencia_rap.png) | Electric Shock |
+| (hold)![back](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png)![front](https://cdn.discordapp.com/attachments/556547182443102260/556865476928733214/Secuencia_f.png)+![punch](https://cdn.discordapp.com/attachments/556547182443102260/556869013578448896/Secuencia_p.png) | Rolling Attack |
+
 **Zangief**
+
+| Input | Outcome |
 | --- | --- |
-| --- | --- |
-| --- | --- |
+| ![3xp](https://cdn.discordapp.com/attachments/556547182443102260/556887664712745000/Secuencia_3p.png)or![3xk](https://cdn.discordapp.com/attachments/556547182443102260/556887660590006283/Secuencia_3k.png) | Double Lariat |
+| ![turn](https://cdn.discordapp.com/attachments/556547182443102260/556868958515626004/Secuencia_360.png)+![punch](https://cdn.discordapp.com/attachments/556547182443102260/556869013578448896/Secuencia_p.png) | Screw Piledriver |
+
 **Guile**
+
+| Input | Outcome |
 | --- | --- |
-| --- | --- |
-| --- | --- |
+| (hold)![back](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png)![front](https://cdn.discordapp.com/attachments/556547182443102260/556865476928733214/Secuencia_f.png)+![punch](https://cdn.discordapp.com/attachments/556547182443102260/556869013578448896/Secuencia_p.png) | Sonic Boom |
+| (hold)![crouch](https://cdn.discordapp.com/attachments/556547182443102260/556865464291164160/Secuencia_d.png)![jump](https://cdn.discordapp.com/attachments/556547182443102260/556865480061616128/Secuencia_u.png)+![kick](https://cdn.discordapp.com/attachments/556547182443102260/556869045488451604/Secuencia_k.png) | Flash Kick |
+
 **Dhalsim**
+
+| Input | Outcome |
 | --- | --- |
-| --- | --- |
-| --- | --- |
+| ![quarter1](https://cdn.discordapp.com/attachments/556547182443102260/556869018485653515/Secuencia_qcf.png)+![punch](https://cdn.discordapp.com/attachments/556547182443102260/556869013578448896/Secuencia_p.png) | Yoga Flame |
+| ![halfturn](https://cdn.discordapp.com/attachments/556547182443102260/556869012030488576/Secuencia_hcf.png)+![punch](https://cdn.discordapp.com/attachments/556547182443102260/556869013578448896/Secuencia_p.png) | Yoga Fire |
 
 ### Frame Data
 ### Character Hitboxes
