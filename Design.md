@@ -696,7 +696,7 @@ If near the opponent, the player can hold ![backwards](https://cdn.discordapp.co
 |:-:|:-:|
 |2|~|
 
-* **Neutral/Diagonal Jumping LP:**
+* **Neutral/Diagonal Jumping MP:**
 
 |     Damage    |16 |
 |:-------------:|:-:|
@@ -712,6 +712,40 @@ If near the opponent, the player can hold ![backwards](https://cdn.discordapp.co
 ![ndjmp7](http://wiki.shoryuken.com/images/1/17/Sf2ww-ryu-jmp-r3.png)|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |2|2|20|4|4|4|~|
+
+* **Neutral Jumping HP:**
+
+|     Damage    |24 |
+|:-------------:|:-:|
+|        Stun   |11~17|
+|     Stun Timer|60 |
+
+|![ndjmp1](http://wiki.shoryuken.com/images/c/c3/Sf2ww-ryu-njlp-s1.png)|
+![ndjmp2](http://wiki.shoryuken.com/images/e/ef/Sf2ww-ryu-jmp-s2.png)|
+![ndjmp3](http://wiki.shoryuken.com/images/d/d1/Sf2ww-ryu-jmp-a.png)|
+![ndjmp4](http://wiki.shoryuken.com/images/e/ef/Sf2ww-ryu-jmp-s2.png)|
+![ndjmp5](http://wiki.shoryuken.com/images/7/78/Sf2ww-ryu-jmp-r1.png)|
+![ndjmp6](http://wiki.shoryuken.com/images/c/ca/Sf2ww-ryu-jmp-r2.png)|
+![ndjmp7](http://wiki.shoryuken.com/images/1/17/Sf2ww-ryu-jmp-r3.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|2|2|20|4|4|4|~|
+
+* **Diagonal Jumping HP:**
+
+|     Damage    |22 |
+|:-------------:|:-:|
+|        Stun   |11~17|
+|     Stun Timer|60 |
+
+|![ndjmp1](http://wiki.shoryuken.com/images/c/c3/Sf2ww-ryu-njlp-s1.png)|
+![ndjmp2](http://wiki.shoryuken.com/images/e/ef/Sf2ww-ryu-jmp-s2.png)|
+![ndjmp3](http://wiki.shoryuken.com/images/d/d1/Sf2ww-ryu-jmp-a.png)|
+![ndjmp4](http://wiki.shoryuken.com/images/e/ef/Sf2ww-ryu-jmp-s2.png)|
+![ndjmp5](http://wiki.shoryuken.com/images/7/78/Sf2ww-ryu-jmp-r1.png)|
+![ndjmp6](http://wiki.shoryuken.com/images/c/ca/Sf2ww-ryu-jmp-r2.png)|
+![ndjmp7](http://wiki.shoryuken.com/images/1/17/Sf2ww-ryu-jmp-r3.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|2|2|8|4|4|4|~|
 
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
