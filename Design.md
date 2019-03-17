@@ -75,11 +75,11 @@ In game Zangief works mainly as a grappler, rooting the enemy with his especial 
 
 Zangief has multiple iconic moves, the most important of them being the Screw Piledriver (or Spinning Piledriver), the Double Lariat and the Suplex. The first one is used by grabbing the opponent and dropping them to the ground from the air in a spinning motion. The second by opening both arms and spinning into the enemy. The last one is a classic suplex, grabbing the opponent over one's head and dropping them by falling backwards.
 
-![]
-![]
-![]
+![Screw Piledriver](https://cdn.discordapp.com/attachments/556547182443102260/556547315205275682/chupapoto.gif)
+![Double Lariat](https://cdn.discordapp.com/attachments/556547182443102260/556547412487831562/Zangief-SF2-Double-Lariat.gif)
+![Suplex](https://cdn.discordapp.com/attachments/556547182443102260/556547405143605321/Zangief-SF2-Brain-Buster.gif)
 
-> Zangief's
+> Zangief's Screw Piledriver, Double Lariat and Suplex
  
 **Dhalsim**
 
@@ -89,11 +89,11 @@ Dhalsim in game is a control character, being able to attack from afar or to cro
 
 Dhalsim counts with various notably distinctive attacks. First we have the Yoga Flame and Fire, in which he breathes fire in order to damage the enemy. Flame is close up crowd control and damage, Fire is a long range projectile. Then we have the Yoga Mummy, a dash which can be used to deal damage and close the gap from your opponent. Lastly we have multiple attacks in which dhalsim elongates his arms and legs in order to hit from affar, being the most noticeable considering the background from the character.
 
-![]
-![]
-![]
+![Yoga Flame](https://cdn.discordapp.com/attachments/556547182443102260/556820342061137946/Dhalsim-SF2-Yoga-Flame.gif)
+![Yoga Fire](https://cdn.discordapp.com/attachments/556547182443102260/556820339494223896/Dhalsim-SF2-Yoga-Fire.gif)
+![Drill Kick](https://cdn.discordapp.com/attachments/556547182443102260/556820333198442496/Dhalsim-SF2-Drill-Kick.gif)
 
-> Dhalsim's
+> Dhalsim's Yoga Flame, Yoga Fire and Drill Kick (from his basic moveset)
 
 **E. Honda**
 
