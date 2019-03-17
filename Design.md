@@ -257,6 +257,12 @@ However, the 1v1 aspect of the game is what makes it great, and because of that 
 
 **Basic Controls**
 
+Street Fighter II: The World Warrior used to be played with an 8 directional game stick and 6 buttons. Each button was either a kick or a punch, those being either light, medium or heavy (3 buttons for each of the punches and 3 more for each of the kicks).
+
+The 8 directional stick performed different actions in each position:
+
+
+
 #### Character Combos
 
 **Ryu**
