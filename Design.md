@@ -61,6 +61,12 @@ In game, Ken is an all rounder. Since his Kit is the same as Ryu's, with minor a
 
 Ken is, together with Ryu and Sagat, one of the only characters that got passed from the first installment of the franchise.
 
+![Hadoken](https://cdn.discordapp.com/attachments/556547182443102260/556817877513011201/Ken-SF2-Hadouken.gif)
+![Tatsumaki](https://cdn.discordapp.com/attachments/556547182443102260/556547371614339092/Ken-SF2-Tatsumaki-Senpuukyaku.gif)
+![Shoryuken](https://cdn.discordapp.com/attachments/556547182443102260/556817871041200138/Ken-SF2-Shoryuken.gif)
+
+> Ken's Hadoken, Tatsumaki and Shoryuken.
+
 **Zangief**
 
 Zangief is one of the playable characters in Street Fighter II: World Warrior. He is a pro wrestler(known as "The Red Cyclone") and is regarded as a Russian Hero. Zangief fights for the glory of his country, using a wide array of wrestling-style moves.
