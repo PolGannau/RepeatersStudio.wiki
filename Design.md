@@ -530,13 +530,14 @@ The 8 directional stick performed different actions in each position:
 | Special Cancel|Yes|
 |Frame Advantage|+6|
 
-|![csmk1](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
-![csmk2](http://wiki.shoryuken.com/images/d/dd/Sf2ww-ryu-cllk-s1.png)|
-![csmk3](http://wiki.shoryuken.com/images/c/cf/Sf2ww-ryu-cllk-a1.png)|
-![csmk4](http://wiki.shoryuken.com/images/d/dd/Sf2ww-ryu-cllk-s1.png)|
-![csmk5](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
-|:-:|:-:|:-:|:-:|:-:|
-|2|3|6|3|1|
+|![csmk1](http://wiki.shoryuken.com/images/e/e5/Sf2ww-ryu-clmk-s1.png)|
+![csmk2](http://wiki.shoryuken.com/images/2/2b/Sf2ww-ryu-clmk-s2.png)|
+![csmk3](http://wiki.shoryuken.com/images/b/b9/Sf2ww-ryu-clmk-a.png)|
+![csmk4](http://wiki.shoryuken.com/images/2/2b/Sf2ww-ryu-clmk-s2.png)|
+![csmk5](http://wiki.shoryuken.com/images/e/e5/Sf2ww-ryu-clmk-s1.png)|
+![csmk6](http://wiki.shoryuken.com/images/b/be/Sf2ww-ryu-mk-r1.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|2|1|6|4|4|1|
 
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
