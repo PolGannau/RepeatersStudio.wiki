@@ -909,14 +909,16 @@ Startup:
 |Frame advantage|-18/-26/-40|
 
 |
-|![h1](http://wiki.shoryuken.com/images/d/dc/Sf2ww-ryu-hdk-lp-a1.png)|
-![h2](http://wiki.shoryuken.com/images/b/bb/Sf2ww-ryu-hdk-lp-a2.png)|
-![h3](http://wiki.shoryuken.com/images/d/d1/Sf2ww-ryu-hdk-lp-a3.png)|
-![h4](http://wiki.shoryuken.com/images/d/df/Sf2ww-ryu-hdk-lp-a4.png)|
-![h4](http://wiki.shoryuken.com/images/d/df/Sf2ww-ryu-hdk-lp-a4.png)|
-![h4](http://wiki.shoryuken.com/images/d/df/Sf2ww-ryu-hdk-lp-a4.png)|
+|![h1](http://wiki.shoryuken.com/images/2/2b/Sf2ww-ryu-srk-s1.png)|
+![h2](http://wiki.shoryuken.com/images/c/c4/Sf2ww-ryu-srk-a1.png)|
+![h3](http://wiki.shoryuken.com/images/9/98/Sf2ww-ryu-srk-a2.png)|
+![h4](http://wiki.shoryuken.com/images/3/35/Sf2ww-ryu-srk-r1.png)|
+![h5](http://wiki.shoryuken.com/images/6/6d/Sf2ww-ryu-srk-r2.png)|
+![h6](http://wiki.shoryuken.com/images/d/d4/Sf2ww-ryu-srk-r3.png)|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|Jab|4|4|14|6|11|5|
+|   Jab|4|4|14|6|11|5|
+|Strong|4|4|22|6|14|5|
+|Fierce|4|4|26|6|21|5|
 
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
