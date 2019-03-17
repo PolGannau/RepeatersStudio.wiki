@@ -16,6 +16,8 @@
 
 * > [Ryu](#ryu)
 
+* > [E.Honda](#honda)
+
 ## Narrative Structure
 
 **Street Fighter II: World Warrior** has little to no narrative structure, relying in a simple linear story mode, which only differs in opponent order and ending for each character, simply giving us a glimpse at their personalities through the victory quotes and the final scene which shows us the realisation of each character after winning, letting the player see the aftermatch of the tournament, in each scenario explaining a different story.
@@ -337,6 +339,665 @@ If near the opponent, the player can hold ![backwards](https://cdn.discordapp.co
 ### Frame Data and Hitboxes
 
 #### Ryu
+##### Standing Normals
+* **Standing LP:**
+
+|     Damage    | 6 |
+|:-------------:|:-:|
+|        Stun   |1~7|
+|     Stun Timer|40 |
+|   Chain Cancel|Yes|
+| Special Cancel|Yes|
+|Frame Advantage| +6|
+
+|![slp1](http://wiki.shoryuken.com/images/b/be/Sf2ww-ryu-lp-s1.png)|
+![slp2](http://wiki.shoryuken.com/images/8/84/Sf2ww-ryu-lp-a.png)|
+![slp3](http://wiki.shoryuken.com/images/b/be/Sf2ww-ryu-lp-s1.png)|
+![slp4](http://wiki.shoryuken.com/images/6/63/Sf2ww-ryu-lp-r1.png)|
+|:-:|:-:|:-:|:-:|
+|2|4|4|1|
+
+* **Standing MP:**
+
+|     Damage    |16 |
+|:-------------:|:-:|
+|        Stun   |5~11|
+|     Stun Timer|60 |
+|   Chain Cancel|No|
+| Special Cancel|Yes|
+|Frame Advantage| +10|
+
+|![smp1](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+![smp2](http://wiki.shoryuken.com/images/4/40/Sf2ww-ryu-mp-s2.png)|
+![smp3](http://wiki.shoryuken.com/images/6/67/Sf2ww-ryu-mp-a.png)|
+![smp4](http://wiki.shoryuken.com/images/4/40/Sf2ww-ryu-mp-s2.png)|
+![smp5](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+![smp6](http://wiki.shoryuken.com/images/d/df/Sf2ww-ryu-lp-r2.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|1|2|4|3|3|1|
+
+* **Standing HP:**
+
+|     Damage    |26 |
+|:-------------:|:-:|
+|        Stun   |11~17|
+|     Stun Timer|80 |
+|   Chain Cancel|No|
+| Special Cancel|No|
+|Frame Advantage| -6|
+
+|![shp1](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+![shp2](http://wiki.shoryuken.com/images/4/40/Sf2ww-ryu-mp-s2.png)|
+![shp3](http://wiki.shoryuken.com/images/d/d4/Sf2ww-ryu-hp-a.png)|
+![shp4](http://wiki.shoryuken.com/images/4/40/Sf2ww-ryu-mp-s2.png)|
+![shp5](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+![shp6](http://wiki.shoryuken.com/images/d/df/Sf2ww-ryu-lp-r2.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|3|2|6|10|12|1|
+
+* **Standing LK:**
+
+|     Damage    |8 |
+|:-------------:|:-:|
+|        Stun   |1~7|
+|     Stun Timer|40 |
+|   Chain Cancel|Yes|
+| Special Cancel|No|
+|Frame Advantage|+3|
+
+|![slk1](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+![slk2](http://wiki.shoryuken.com/images/1/1d/Sf2ww-ryu-lk-s2.png)|
+![slk3](http://wiki.shoryuken.com/images/c/c2/Sf2ww-ryu-lk-a.png)|
+![slk4](http://wiki.shoryuken.com/images/1/1d/Sf2ww-ryu-lk-s2.png)|
+![slk5](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+|:-:|:-:|:-:|:-:|:-:|
+|3|3|8|4|1|
+
+* **Standing MK:**
+
+|     Damage    |8 |
+|:-------------:|:-:|
+|        Stun   |5~11|
+|     Stun Timer|60 |
+|   Chain Cancel|No|
+| Special Cancel|Yes|
+|Frame Advantage|+1|
+
+|![smk1](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+![smk2](http://wiki.shoryuken.com/images/1/1d/Sf2ww-ryu-lk-s2.png)|
+![smk3](http://wiki.shoryuken.com/images/c/c2/Sf2ww-ryu-lk-a.png)|
+![smk4](http://wiki.shoryuken.com/images/1/1d/Sf2ww-ryu-lk-s2.png)|
+![smk5](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+|:-:|:-:|:-:|:-:|:-:|
+|5|6|12|6|1|
+
+* **Standing HK:**
+
+|     Damage    |22 |
+|:-------------:|:-:|
+|        Stun   |11~17|
+|     Stun Timer|80 |
+|   Chain Cancel|No|
+| Special Cancel|No|
+|Frame Advantage|-2|
+
+|![shk1](http://wiki.shoryuken.com/images/6/63/Sf2ww-ryu-hk-s1.png)|
+![shk2](http://wiki.shoryuken.com/images/0/0e/Sf2ww-ryu-hk-a1.png)|
+![shk3](http://wiki.shoryuken.com/images/6/6c/Sf2ww-ryu-hk-a2.png)|
+![shk4](http://wiki.shoryuken.com/images/e/e7/Sf2ww-ryu-hk-r1.png)|
+![shk5](http://wiki.shoryuken.com/images/1/1d/Sf2ww-ryu-hk-r2.png)|
+|:-:|:-:|:-:|:-:|:-:|
+|5|6|12|6|1|
+
+##### Close Standing Normals
+
+* **Close Standing LP:**
+
+|     Damage    |6 |
+|:-------------:|:-:|
+|        Stun   |1~7|
+|     Stun Timer|40 |
+|   Chain Cancel|Yes|
+| Special Cancel|Yes|
+|Frame Advantage|+6|
+
+|![cslp1](http://wiki.shoryuken.com/images/a/a1/Sf2ww-ryu-cllp-s1.png)|
+![cslp2](http://wiki.shoryuken.com/images/3/30/Sf2ww-ryu-cllp-a.png)|
+![cslp3](http://wiki.shoryuken.com/images/a/a1/Sf2ww-ryu-cllp-s1.png)|
+|:-:|:-:|:-:|
+|1+2|4|5|
+
+* **Close Standing MP:**
+
+|     Damage    |16 |
+|:-------------:|:-:|
+|        Stun   |5~11|
+|     Stun Timer|60 |
+|   Chain Cancel|No|
+| Special Cancel|Yes|
+|Frame Advantage|+2|
+
+|![csmp1](http://wiki.shoryuken.com/images/a/a1/Sf2ww-ryu-cllp-s1.png)|
+![csmp2](http://wiki.shoryuken.com/images/4/4b/Sf2ww-ryu-clmp-s.png)|
+![csmp3](http://wiki.shoryuken.com/images/0/05/Sf2ww-ryu-clmp-a.png)|
+![csmp4](http://wiki.shoryuken.com/images/e/e1/Sf2ww-ryu-clmp-r1.png)|
+![csmp5](http://wiki.shoryuken.com/images/f/f5/Sf2ww-ryu-clmp-r2.png)|
+![csmp6](http://wiki.shoryuken.com/images/4/4b/Sf2ww-ryu-clmp-s.png)|
+![csmp7](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|1|2|2|6|4|3|4|
+
+* **Close Standing HP:**
+
+|     Damage    |22 |
+|:-------------:|:-:|
+|        Stun   |11~17|
+|     Stun Timer|80 |
+|   Chain Cancel|No|
+| Special Cancel|Yes|
+|Frame Advantage|-8|
+
+|![cshp1](http://wiki.shoryuken.com/images/d/d1/Sf2ww-ryu-clhp-s.png)|
+![cshp2](http://wiki.shoryuken.com/images/5/5a/Sf2ww-ryu-clhp-a1.png)|
+![cshp3](http://wiki.shoryuken.com/images/4/4d/Sf2ww-ryu-clhp-a2.png)|
+![cshp4](http://wiki.shoryuken.com/images/c/c2/Sf2ww-ryu-clhp-r1.png)|
+![cshp5](http://wiki.shoryuken.com/images/a/aa/Sf2ww-ryu-clhp-r2.png)|
+|:-:|:-:|:-:|:-:|:-:|
+|3|2|6|10|13|
+
+* **Close Standing LK:**
+
+|     Damage    |8 |
+|:-------------:|:-:|
+|        Stun   |1~7|
+|     Stun Timer|40 |
+|   Chain Cancel|Yes|
+| Special Cancel|Yes|
+|Frame Advantage|+5|
+
+|![cslk1](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+![cslk2](http://wiki.shoryuken.com/images/d/dd/Sf2ww-ryu-cllk-s1.png)|
+![cslk3](http://wiki.shoryuken.com/images/c/cf/Sf2ww-ryu-cllk-a1.png)|
+![cslk4](http://wiki.shoryuken.com/images/d/dd/Sf2ww-ryu-cllk-s1.png)|
+![cslk5](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+|:-:|:-:|:-:|:-:|:-:|
+|2|3|6|3|1|
+
+* **Close Standing MK:**
+
+|     Damage    |16 |
+|:-------------:|:-:|
+|        Stun   |5~11|
+|     Stun Timer|60 |
+|   Chain Cancel|No|
+| Special Cancel|Yes|
+|Frame Advantage|+6|
+
+|![csmk1](http://wiki.shoryuken.com/images/e/e5/Sf2ww-ryu-clmk-s1.png)|
+![csmk2](http://wiki.shoryuken.com/images/2/2b/Sf2ww-ryu-clmk-s2.png)|
+![csmk3](http://wiki.shoryuken.com/images/b/b9/Sf2ww-ryu-clmk-a.png)|
+![csmk4](http://wiki.shoryuken.com/images/2/2b/Sf2ww-ryu-clmk-s2.png)|
+![csmk5](http://wiki.shoryuken.com/images/e/e5/Sf2ww-ryu-clmk-s1.png)|
+![csmk6](http://wiki.shoryuken.com/images/b/be/Sf2ww-ryu-mk-r1.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|2|1|6|4|4|1|
+
+* **Close Standing HK:**
+
+|     Damage    |24,6 |
+|:-------------:|:-:|
+|        Stun   |11~17|
+|     Stun Timer|80 |
+|   Chain Cancel|No|
+| Special Cancel|No|
+|Frame Advantage|+8|
+
+|![cshk1](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+![cshk2](http://wiki.shoryuken.com/images/e/ec/Sf2ww-ryu-clhk-s1.png)|
+![cshk3](http://wiki.shoryuken.com/images/1/13/Sf2ww-ryu-clhk-a1.png)|
+![cshk4](http://wiki.shoryuken.com/images/6/66/Sf2ww-ryu-clhk-a2.png)|
+![cshk5](http://wiki.shoryuken.com/images/e/ec/Sf2ww-ryu-clhk-s1.png)|
+![cshk6](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|3|4|8|4|10|1|
+
+##### Crouching Normals
+
+* **Crouching LP:**
+
+|     Damage    |6 |
+|:-------------:|:-:|
+|        Stun   |1~7|
+|     Stun Timer|40 |
+|   Chain Cancel|Yes|
+| Special Cancel|Yes|
+|Frame Advantage|+6|
+
+|![clp1](http://wiki.shoryuken.com/images/5/59/Sf2ww-ryu-crlp-s1.png)|
+![clp2](http://wiki.shoryuken.com/images/f/f2/Sf2ww-ryu-crlp-a.png)|
+![clp3](http://wiki.shoryuken.com/images/5/59/Sf2ww-ryu-crlp-s1.png)|
+![clp4](http://wiki.shoryuken.com/images/4/4c/Sf2ww-ryu-crlp-r1.png)|
+|:-:|:-:|:-:|:-:|
+|2|4|4|1|
+
+* **Crouching MP:**
+
+|     Damage    |14 |
+|:-------------:|:-:|
+|        Stun   |5~11|
+|     Stun Timer|60 |
+|   Chain Cancel|No|
+| Special Cancel|Yes|
+|Frame Advantage|+10|
+
+|![cmp1](http://wiki.shoryuken.com/images/7/7a/Sf2ww-ryu-crmp-s1.png)|
+![cmp2](http://wiki.shoryuken.com/images/3/33/Sf2ww-ryu-crmp-s2.png)|
+![cmp3](http://wiki.shoryuken.com/images/a/ac/Sf2ww-ryu-crmp-a.png)|
+![cmp4](http://wiki.shoryuken.com/images/3/33/Sf2ww-ryu-crmp-s2.png)|
+![cmp5](http://wiki.shoryuken.com/images/7/7a/Sf2ww-ryu-crmp-s1.png)|
+![cmp6](http://wiki.shoryuken.com/images/3/33/Sf2ww-ryu-crmp-s2.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|1|2|4|3|3|1|
+
+* **Crouching HP:**
+
+|     Damage    |22 |
+|:-------------:|:-:|
+|        Stun   |11~17|
+|     Stun Timer|80 |
+|   Chain Cancel|No|
+| Special Cancel|Yes|
+|Frame Advantage|-11|
+
+|![chp1](http://wiki.shoryuken.com/images/d/d2/Sf2ww-ryu-crhp-s1.png)|
+![chp2](http://wiki.shoryuken.com/images/3/3d/Sf2ww-ryu-crhp-a1.png)|
+![chp3](http://wiki.shoryuken.com/images/3/3d/Sf2ww-ryu-crhp-a2.png)|
+![chp4](http://wiki.shoryuken.com/images/f/ff/Sf2ww-ryu-crhp-r1.png)|
+![chp5](http://wiki.shoryuken.com/images/d/d2/Sf2ww-ryu-crhp-s1.png)|
+![chp6](http://wiki.shoryuken.com/images/e/ef/Sf2ww-ryu-crhp-r2.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|3|3|8|10|12|1|
+
+* **Crouching LK:**
+
+|     Damage    |6 |
+|:-------------:|:-:|
+|        Stun   |1~7|
+|     Stun Timer|40 |
+|   Chain Cancel|Yes|
+| Special Cancel|Yes|
+|Frame Advantage|+6|
+
+|![clk1](http://wiki.shoryuken.com/images/c/cc/Sf2ww-ryu-crlk-s1.png)|
+![clk2](http://wiki.shoryuken.com/images/d/d7/Sf2ww-ryu-crlk-a.png)|
+![clk3](http://wiki.shoryuken.com/images/c/cc/Sf2ww-ryu-crlk-s1.png)|
+![clk4](http://wiki.shoryuken.com/images/4/4c/Sf2ww-ryu-crlp-r1.png)|
+|:-:|:-:|:-:|:-:|
+|2|4|4|1|
+
+* **Crouching MK:**
+
+|     Damage    |14 |
+|:-------------:|:-:|
+|        Stun   |5~11|
+|     Stun Timer|60 |
+|   Chain Cancel|No|
+| Special Cancel|Yes|
+|Frame Advantage|+6|
+
+|![cmk1](http://wiki.shoryuken.com/images/c/cc/Sf2ww-ryu-crlk-s1.png)|
+![cmk2](http://wiki.shoryuken.com/images/1/1b/Sf2ww-ryu-crlk-s2.png)|
+![cmk3](http://wiki.shoryuken.com/images/6/60/Sf2ww-ryu-crmk-a.png)|
+![cmk4](http://wiki.shoryuken.com/images/1/1b/Sf2ww-ryu-crlk-s2.png)|
+![cmk5](http://wiki.shoryuken.com/images/c/cc/Sf2ww-ryu-crlk-s1.png)|
+![cmk6](http://wiki.shoryuken.com/images/4/4c/Sf2ww-ryu-crlp-r1.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|1|2|6|4|4|1|
+
+* **Crouching HK:**
+
+|     Damage    |22 |
+|:-------------:|:-:|
+|        Stun   |11~17|
+|     Stun Timer|80 |
+|   Chain Cancel|No|
+| Special Cancel|Yes|
+|Frame Advantage|+2|
+
+|![chk1](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-crhk-s1.png)|
+![chk2](http://wiki.shoryuken.com/images/c/c8/Sf2ww-ryu-crhk-a.png)|
+![chk3](http://wiki.shoryuken.com/images/7/78/Sf2ww-ryu-crhk-s2.png)|
+![chk4](http://wiki.shoryuken.com/images/c/c0/Sf2ww-ryu-crhk-r1.png)|
+![chk5](http://wiki.shoryuken.com/images/5/5e/Sf2ww-ryu-crhk-r2.png)|
+|:-:|:-:|:-:|:-:|:-:|
+|3|6|6|8|11|
+
+##### Aerial Normals 
+
+* **Neutral Jumping LP:**
+
+|     Damage    |10 |
+|:-------------:|:-:|
+|        Stun   |1~7|
+|     Stun Timer|40 |
+
+|![njlp1](http://wiki.shoryuken.com/images/c/c3/Sf2ww-ryu-njlp-s1.png)|
+![njlp2](http://wiki.shoryuken.com/images/b/b4/Sf2ww-ryu-njlp-a.png)|
+|:-:|:-:|
+|2|~|
+
+* **Diagonal Jumping LP:**
+
+|     Damage    |8 |
+|:-------------:|:-:|
+|        Stun   |1~7|
+|     Stun Timer|40 |
+
+|![djlp1](http://wiki.shoryuken.com/images/c/c3/Sf2ww-ryu-njlp-s1.png)|
+![djlp2](http://wiki.shoryuken.com/images/b/b4/Sf2ww-ryu-njlp-a.png)|
+|:-:|:-:|
+|2|~|
+
+* **Neutral/Diagonal Jumping MP:**
+
+|     Damage    |16 |
+|:-------------:|:-:|
+|        Stun   |5~11|
+|     Stun Timer|50 |
+
+|![ndjmp1](http://wiki.shoryuken.com/images/c/c3/Sf2ww-ryu-njlp-s1.png)|
+![ndjmp2](http://wiki.shoryuken.com/images/e/ef/Sf2ww-ryu-jmp-s2.png)|
+![ndjmp3](http://wiki.shoryuken.com/images/d/d1/Sf2ww-ryu-jmp-a.png)|
+![ndjmp4](http://wiki.shoryuken.com/images/e/ef/Sf2ww-ryu-jmp-s2.png)|
+![ndjmp5](http://wiki.shoryuken.com/images/7/78/Sf2ww-ryu-jmp-r1.png)|
+![ndjmp6](http://wiki.shoryuken.com/images/c/ca/Sf2ww-ryu-jmp-r2.png)|
+![ndjmp7](http://wiki.shoryuken.com/images/1/17/Sf2ww-ryu-jmp-r3.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|2|2|20|4|4|4|~|
+
+* **Neutral Jumping HP:**
+
+|     Damage    |24 |
+|:-------------:|:-:|
+|        Stun   |11~17|
+|     Stun Timer|60 |
+
+|![ndjmp1](http://wiki.shoryuken.com/images/c/c3/Sf2ww-ryu-njlp-s1.png)|
+![ndjmp2](http://wiki.shoryuken.com/images/e/ef/Sf2ww-ryu-jmp-s2.png)|
+![ndjmp3](http://wiki.shoryuken.com/images/d/d1/Sf2ww-ryu-jmp-a.png)|
+![ndjmp4](http://wiki.shoryuken.com/images/e/ef/Sf2ww-ryu-jmp-s2.png)|
+![ndjmp5](http://wiki.shoryuken.com/images/7/78/Sf2ww-ryu-jmp-r1.png)|
+![ndjmp6](http://wiki.shoryuken.com/images/c/ca/Sf2ww-ryu-jmp-r2.png)|
+![ndjmp7](http://wiki.shoryuken.com/images/1/17/Sf2ww-ryu-jmp-r3.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|2|2|20|4|4|4|~|
+
+* **Diagonal Jumping HP:**
+
+|     Damage    |22 |
+|:-------------:|:-:|
+|        Stun   |11~17|
+|     Stun Timer|60 |
+
+|![ndjmp1](http://wiki.shoryuken.com/images/c/c3/Sf2ww-ryu-njlp-s1.png)|
+![ndjmp2](http://wiki.shoryuken.com/images/e/ef/Sf2ww-ryu-jmp-s2.png)|
+![ndjmp3](http://wiki.shoryuken.com/images/d/d1/Sf2ww-ryu-jmp-a.png)|
+![ndjmp4](http://wiki.shoryuken.com/images/e/ef/Sf2ww-ryu-jmp-s2.png)|
+![ndjmp5](http://wiki.shoryuken.com/images/7/78/Sf2ww-ryu-jmp-r1.png)|
+![ndjmp6](http://wiki.shoryuken.com/images/c/ca/Sf2ww-ryu-jmp-r2.png)|
+![ndjmp7](http://wiki.shoryuken.com/images/1/17/Sf2ww-ryu-jmp-r3.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|2|2|8|4|4|4|~|
+
+* **Neutral Jumping LK:**
+
+|     Damage    |10 |
+|:-------------:|:-:|
+|        Stun   |1~7|
+|     Stun Timer|40 |
+
+|![njlk1](http://wiki.shoryuken.com/images/8/83/Sf2ww-ryu-njlk-s1.png)|
+![njlk2](http://wiki.shoryuken.com/images/9/91/Sf2ww-ryu-njlk-a.png)|
+![njlk3](http://wiki.shoryuken.com/images/3/3d/Sf2ww-ryu-njlk-r1.png)|
+|:-:|:-:|:-:|
+|3|40|~|
+
+* **Diagonal Jumping LK:**
+
+|     Damage    |8 |
+|:-------------:|:-:|
+|        Stun   |1~7|
+|     Stun Timer|40 |
+
+|![djlk1](http://wiki.shoryuken.com/images/8/8a/Sf2ww-ryu-djlk-s1.png)|
+![djlk2](http://wiki.shoryuken.com/images/6/67/Sf2ww-ryu-djlk-s2.png)|
+![djlk3](http://wiki.shoryuken.com/images/b/bb/Sf2ww-ryu-djlk-a.png)|
+|:-:|:-:|:-:|
+|2|3|~|
+
+* **Neutral Jumping MK:**
+
+|     Damage    |16 |
+|:-------------:|:-:|
+|        Stun   |5~11|
+|     Stun Timer|50 |
+
+|![njmk1](http://wiki.shoryuken.com/images/4/4b/Sf2ww-ryu-njmk-s1.png)|
+![njmk2](http://wiki.shoryuken.com/images/a/ad/Sf2ww-ryu-njmk-a.png)|
+![njmk3](http://wiki.shoryuken.com/images/7/78/Sf2ww-ryu-jmp-r1.png)|
+![njmk4](http://wiki.shoryuken.com/images/c/ca/Sf2ww-ryu-jmp-r2.png)|
+![njmk5](http://wiki.shoryuken.com/images/1/17/Sf2ww-ryu-jmp-r3.png)|
+|:-:|:-:|:-:|:-:|:-:|
+|5|13|6|6|~|
+
+* **Diagonal Jumping MK:**
+
+|     Damage    |16 |
+|:-------------:|:-:|
+|        Stun   |5~11|
+|     Stun Timer|50 |
+
+|![djmk1](http://wiki.shoryuken.com/images/8/8a/Sf2ww-ryu-djlk-s1.png)|
+![djmk2](http://wiki.shoryuken.com/images/1/1e/Sf2ww-ryu-djmk-s1.png)|
+![djmk3](http://wiki.shoryuken.com/images/0/02/Sf2ww-ryu-djmk-a.png)|
+![djmk4](http://wiki.shoryuken.com/images/1/1e/Sf2ww-ryu-djmk-s1.png)|
+![djmk5](http://wiki.shoryuken.com/images/7/78/Sf2ww-ryu-jmp-r1.png)|
+![djmk6](http://wiki.shoryuken.com/images/c/ca/Sf2ww-ryu-jmp-r2.png)|
+![djmk7](http://wiki.shoryuken.com/images/1/17/Sf2ww-ryu-jmp-r3.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|2|3|13|3|3|3|~|
+
+* **Neutral Jumping HK:**
+
+|     Damage    |24 |
+|:-------------:|:-:|
+|        Stun   |11~17|
+|     Stun Timer|60 |
+
+|![njhk1](http://wiki.shoryuken.com/images/b/be/Sf2ww-ryu-njhk-s1.png)|
+![njhk2](http://wiki.shoryuken.com/images/8/8d/Sf2ww-ryu-njhk-a1.png)|
+![njhk3](http://wiki.shoryuken.com/images/0/0f/Sf2ww-ryu-njhk-a2.png)|
+![njhk4](http://wiki.shoryuken.com/images/2/2a/Sf2ww-ryu-njhk-r1.png)|
+![njhk5](http://wiki.shoryuken.com/images/d/db/Sf2ww-ryu-njhk-r2.png)|
+![njhk6](http://wiki.shoryuken.com/images/7/78/Sf2ww-ryu-jmp-r1.png)|
+![njhk7](http://wiki.shoryuken.com/images/c/ca/Sf2ww-ryu-jmp-r2.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|2|4|4|3|3|3|~|
+
+* **Diagonal Jumping HK:**
+
+|     Damage    |22 |
+|:-------------:|:-:|
+|        Stun   |11~17|
+|     Stun Timer|60 |
+
+|![djhk1](http://wiki.shoryuken.com/images/8/8a/Sf2ww-ryu-djlk-s1.png)|
+![djhk2](http://wiki.shoryuken.com/images/1/1e/Sf2ww-ryu-djmk-s1.png)|
+![djhk3](http://wiki.shoryuken.com/images/4/4e/Sf2ww-ryu-djhk-a.png)|
+![djhk4](http://wiki.shoryuken.com/images/1/1e/Sf2ww-ryu-djmk-s1.png)|
+![djhk5](http://wiki.shoryuken.com/images/7/78/Sf2ww-ryu-jmp-r1.png)|
+![djhk6](http://wiki.shoryuken.com/images/c/ca/Sf2ww-ryu-jmp-r2.png)|
+![djhk7](http://wiki.shoryuken.com/images/1/17/Sf2ww-ryu-jmp-r3.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|2|3|7|3|3|3|~|
+
+##### Throws
+
+|     Damage    |32 |
+|:-------------:|:-:|
+|       Duration|130|
+|        Stun   |7~13|
+|     Stun Timer|100 |
+|Range(from axis)|48|
+|Range advantage|19|
+![throw](http://wiki.shoryuken.com/images/5/5e/Sf2ww-ryu-throw.png)
+
+##### Special Moves
+* **Hadoken:**
+
+Startup:
+
+|![hsu1](http://wiki.shoryuken.com/images/f/ff/Sf2ww-ryu-hdk-s1.png)|
+![hsu2](http://wiki.shoryuken.com/images/d/d6/Sf2ww-ryu-hdk-s2.png)|
+![hsu3](http://wiki.shoryuken.com/images/f/f0/Sf2ww-ryu-hdk-s3.png)|
+![hsu4](http://wiki.shoryuken.com/images/3/3f/Sf2ww-ryu-hdk-s4.png)|
+|:-:|:-:|:-:|:-:|
+|2|6|1|1|
+
+Active:
+
+LP version:
+
+|     Damage    |12 |
+|:-------------:|:-:|
+|        Stun   |13~19|
+|     Stun Timer|120 |
+|Frame advantage|-|
+|Frame Count Simplified|40|
+
+MP version:
+
+|     Damage    |14 |
+|:-------------:|:-:|
+|        Stun   |13~19|
+|     Stun Timer|120 |
+|Frame advantage|-|
+|Frame Count Simplified|40|
+
+LP version:
+
+|     Damage    |16 |
+|:-------------:|:-:|
+|        Stun   |13~19|
+|     Stun Timer|120 |
+|Frame advantage|-|
+|Frame Count Simplified|40|
+
+|![h1](http://wiki.shoryuken.com/images/d/dc/Sf2ww-ryu-hdk-lp-a1.png)|
+![h2](http://wiki.shoryuken.com/images/b/bb/Sf2ww-ryu-hdk-lp-a2.png)|
+![h3](http://wiki.shoryuken.com/images/d/d1/Sf2ww-ryu-hdk-lp-a3.png)|
+![h4](http://wiki.shoryuken.com/images/d/df/Sf2ww-ryu-hdk-lp-a4.png)|
+|:-:|:-:|:-:|:-:|
+|1|1|2|2..|
+
+* **Shoryuken:**
+
+Startup:
+
+|     Damage    |32 |
+|:-------------:|:-:|
+|        Stun   |13~19|
+|     Stun Timer|120 |
+|Frame advantage|-18/-26/-40|
+
+|
+|![h1](http://wiki.shoryuken.com/images/2/2b/Sf2ww-ryu-srk-s1.png)|
+![h2](http://wiki.shoryuken.com/images/c/c4/Sf2ww-ryu-srk-a1.png)|
+![h3](http://wiki.shoryuken.com/images/9/98/Sf2ww-ryu-srk-a2.png)|
+![h4](http://wiki.shoryuken.com/images/3/35/Sf2ww-ryu-srk-r1.png)|
+![h5](http://wiki.shoryuken.com/images/6/6d/Sf2ww-ryu-srk-r2.png)|
+![h6](http://wiki.shoryuken.com/images/d/d4/Sf2ww-ryu-srk-r3.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|   Jab|4|4|14|6|11|5|
+|Strong|4|4|22|6|14|5|
+|Fierce|4|4|26|6|21|5|
+
+* **Tatsumaki Senpuu Kyaku:**
+
+Startup:
+
+|     Damage    |22 |
+|:-------------:|:-:|
+|        Stun   |13~19|
+|     Stun Timer|120 |
+|Frame advantage|-1|
+
+|![t1](http://wiki.shoryuken.com/images/1/10/Sf2ww-ryu-tsk-s1.png)|
+![t2](http://wiki.shoryuken.com/images/8/8c/Sf2ww-ryu-tsk-s2.png)|
+![t3](http://wiki.shoryuken.com/images/7/78/Sf2ww-ryu-tsk-s3.png)|
+|:-:|:-:|:-:|
+|4|4|3|
+
+Active:
+
+|![ta1](http://wiki.shoryuken.com/images/6/6f/Sf2ww-ryu-tsk-a1.png)|
+![ta2](http://wiki.shoryuken.com/images/3/3c/Sf2ww-ryu-tsk-m1.png)|
+![ta3](http://wiki.shoryuken.com/images/5/55/Sf2ww-ryu-tsk-a2.png)|
+![ta4](http://wiki.shoryuken.com/images/c/c9/Sf2ww-ryu-tsk-m2.png)|
+|:-:|:-:|:-:|:-:|
+|3|3|3|3|
+
+Short: 1 time
+
+Forward: 2 times
+
+Rounhouse: 3 times
+
+Recovery:
+
+|![tr1](http://wiki.shoryuken.com/images/3/31/Sf2ww-ryu-tsk-r1.png)|
+![tr2](http://wiki.shoryuken.com/images/b/b0/Sf2ww-ryu-tsk-r2.png)|
+![tr3](http://wiki.shoryuken.com/images/9/90/Sf2ww-ryu-tsk-r3.png)|
+![tr4](http://wiki.shoryuken.com/images/f/f3/Sf2ww-ryu-tsk-r4.png)|
+|:-:|:-:|:-:|:-:|
+|4|4|4|0|
+
+##### Misc Animations
+
+|![wb](http://wiki.shoryuken.com/images/c/cd/Sf2ww-ryu-bwd.png)|
+![n](http://wiki.shoryuken.com/images/7/7b/Sf2ww-ryu-cllp-n.png)|
+![wf](http://wiki.shoryuken.com/images/b/b2/Sf2ww-ryu-fwd.png)|
+![c](http://wiki.shoryuken.com/images/9/90/Sf2ww-ryu-cr-n.png)|
+|:-------:|:-----:|:----------:|:----:|
+|Walk back|Neutral|Walk Forward|Crouch|
+
+* **Standing Reel:**
+
+![sr1](http://wiki.shoryuken.com/images/e/e8/Sf2ww-ryu-reel1.png)
+![sr2](http://wiki.shoryuken.com/images/0/0f/Sf2ww-ryu-reel2.png)
+![sr3](http://wiki.shoryuken.com/images/6/67/Sf2ww-ryu-reel3.png)
+![sr4](http://wiki.shoryuken.com/images/2/27/Sf2ww-ryu-reel4.png)
+
+* **Standing Gut Reel:**
+
+![sgr1](http://wiki.shoryuken.com/images/9/95/Sf2ww-ryu-gutreel1.png)
+![sgr2](http://wiki.shoryuken.com/images/5/56/Sf2ww-ryu-gutreel2.png)
+![sgr3](http://wiki.shoryuken.com/images/0/06/Sf2ww-ryu-gutreel3.png)
+![sgr4](http://wiki.shoryuken.com/images/f/fb/Sf2ww-ryu-gutreel4.png)
+
+* **Crouching Reel:**
+
+![cr1](http://wiki.shoryuken.com/images/9/9e/Sf2ww-ryu-creel1.png)
+![cr2](http://wiki.shoryuken.com/images/0/07/Sf2ww-ryu-creel2.png)
+![cr3](http://wiki.shoryuken.com/images/9/9e/Sf2ww-ryu-creel3.png)
+
+* **Dizzy:**
+
+![d1](http://wiki.shoryuken.com/images/c/c6/Sf2ww-ryu-dizzy1.png)
+![d2](http://wiki.shoryuken.com/images/0/0f/Sf2ww-ryu-dizzy2.png)
+![d3](http://wiki.shoryuken.com/images/3/3d/Sf2ww-ryu-dizzy3.png)
+
+#### Hodna
 ##### Standing Normals
 * **Standing LP:**
 
