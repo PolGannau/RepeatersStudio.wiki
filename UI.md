@@ -31,4 +31,4 @@ In the hud of this game shows the 1Player or 2Players with the score of each, un
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/Design) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/Audio)
 
-[Go to Top](#workflow-menus)
+[Go to Top](#page-index)
