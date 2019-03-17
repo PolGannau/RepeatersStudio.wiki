@@ -292,6 +292,8 @@ to block crouching attacks.
 
 **Ryu**
 
+
+
 **Chun-Li**
 
 **Ken**
