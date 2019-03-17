@@ -18,17 +18,17 @@ Aesthetically, the game is colorful and denotes quite a bright tone, relying on 
 
 | Character | Spritesheet |
 | --- | --- |
-| Ryu | --- |
-| E. Honda | --- |
-| Blanka | --- |
-| Guile | --- |
-| Ken | --- |
-| Chun Li | --- |
-| Zangief | --- |
-| Dhalsim | --- |
-| Vega | --- |
-| Sagat | --- |
-| M. Bison | --- |
+| Ryu | ![Ryu's Spritesheet](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Images/Characters/ryuSprites.png) |
+| E. Honda | ![E.Honda's Spritesheet](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Images/Characters/hondaSprite.png) |
+| Blanka | ![Blanka's Spritesheet](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Images/Characters/blankaSprites.png) |
+| Guile | ![Guile's Spritesheet](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Images/Characters/guileSprite.png) |
+| Ken | ![Ken's Spritesheet](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Images/Characters/kenSprites.png) |
+| Chun Li | ![Chun Li's Spritesheet](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Images/Characters/chunliSprites.png) |
+| Zangief | ![Zangief's Spritesheet](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Images/Characters/zangiefSprite.png) |
+| Dhalsim | ![Dhalsim's Spritesheet](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Images/Characters/dhalsimSprite.png) |
+| Vega | ![Vega's Spritesheet](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Images/Characters/vegaSprites.png) |
+| Sagat | ![Sagat's Spritesheet](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Images/Characters/sagatSprite.png) |
+| M. Bison | ![M.Bison's Spritesheet](https://github.com/PolGannau/RepeatersStudio/blob/master/Wiki%20Documents/Images/Characters/Bison.png) |
 ## Stage Art
 
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/Audio)
