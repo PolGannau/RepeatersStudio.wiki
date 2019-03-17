@@ -333,6 +333,62 @@ The 8 directional stick performed different actions in each position:
 
 ### Frame Data and Hitboxes
 
+#### Ryu
+* **Standing LP:**
+
+|     Damage    | 6 |
+|:-------------:|:-:|
+|        Stun   |1~7|
+|     Stun Timer|40 |
+|   Chain Cancel|Yes|
+| Special Cancel|Yes|
+|Frame Advantage| +6|
+
+|![slp1](http://wiki.shoryuken.com/images/b/be/Sf2ww-ryu-lp-s1.png)|
+![slp2](http://wiki.shoryuken.com/images/8/84/Sf2ww-ryu-lp-a.png)|
+![slp3](http://wiki.shoryuken.com/images/b/be/Sf2ww-ryu-lp-s1.png)|
+![slp4](http://wiki.shoryuken.com/images/6/63/Sf2ww-ryu-lp-r1.png)|
+|:-:|:-:|:-:|:-:|
+|2|4|4|1|
+
+* **Standing MP:**
+
+|     Damage    |16 |
+|:-------------:|:-:|
+|        Stun   |5~11|
+|     Stun Timer|60 |
+|   Chain Cancel|No|
+| Special Cancel|Yes|
+|Frame Advantage| +10|
+
+|![smp1](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+![smp2](http://wiki.shoryuken.com/images/4/40/Sf2ww-ryu-mp-s2.png)|
+![smp3](http://wiki.shoryuken.com/images/6/67/Sf2ww-ryu-mp-a.png)|
+![smp4](http://wiki.shoryuken.com/images/4/40/Sf2ww-ryu-mp-s2.png)|
+![smp5](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+![smp6](http://wiki.shoryuken.com/images/d/df/Sf2ww-ryu-lp-r2.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|1|2|4|3|3|1|
+
+* **Standing HP:**
+
+|     Damage    |26 |
+|:-------------:|:-:|
+|        Stun   |11~17|
+|     Stun Timer|80 |
+|   Chain Cancel|No|
+| Special Cancel|No|
+|Frame Advantage| -6|
+
+|![shp1](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+![shp2](http://wiki.shoryuken.com/images/4/40/Sf2ww-ryu-mp-s2.png)|
+![shp3](http://wiki.shoryuken.com/images/d/d4/Sf2ww-ryu-hp-a.png)|
+![shp4](http://wiki.shoryuken.com/images/4/40/Sf2ww-ryu-mp-s2.png)|
+![shp5](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
+![shp6](http://wiki.shoryuken.com/images/d/df/Sf2ww-ryu-lp-r2.png)|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|3|2|6|10|12|1|
+
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
 
