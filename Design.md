@@ -129,40 +129,59 @@ M. Bison uses hard hitting attacks and gap closers in combination to leave littl
 
 All the stages that are seen through 1v1 mode and story mode are just different in appareance, making them the same and having no impact or effect in the gameplay. There's one for each character, playable and non playable.
 
+In story mode we encounter each opponent in its own stage, which are the following:
 
+![Ryu Stage](https://cdn.discordapp.com/attachments/556547182443102260/556813992769617963/Ryu-SF2-Stage.png)
 > Ryu Stage
 
+![Chun-Li Stage](https://cdn.discordapp.com/attachments/556547182443102260/556813963401363456/Chun-Li-SF2-Stage.png)
 > Chun-Li Stage
 
+![Ken Stage](https://cdn.discordapp.com/attachments/556547182443102260/556813982976180254/Ken-SF2-Stage.png)
 > Ken Stage
 
+![E.Honda Stage](https://cdn.discordapp.com/attachments/556547182443102260/556813973119434753/E.Honda-SF2-Stage.png)
 > E.Honda Stage
 
+![Blanka Stage](https://cdn.discordapp.com/attachments/556547182443102260/556813959416643599/Blanka-SF2-Stage.png)
 > Blanka Stage
 
+![Guile Stage](https://cdn.discordapp.com/attachments/556547182443102260/556813978530086912/Guile-SF2-Stage.png)
 > Guile Stage
 
+![Dhalsim Stage](https://cdn.discordapp.com/attachments/556547182443102260/556813968103047170/Dhalsim-SF2-Stage.png)
 > Dhalsim Stage
 
+![Zangief Stage](https://cdn.discordapp.com/attachments/556547182443102260/556814023010680862/Zangief-SF2-Stage.png)
 > Zangief Stage
 
+![BalrogStage](https://cdn.discordapp.com/attachments/556547182443102260/556813956854054952/Balrog-SF2-Stage.png)
 > Balrog Stage
 
+![Sagat Stage](https://cdn.discordapp.com/attachments/556547182443102260/556813995680464897/Sagat-SF2-Stage.png)
 > Sagat Stage
 
+![Vega Stage](https://cdn.discordapp.com/attachments/556547182443102260/556814016970883093/Vega-SF2-Stage.png)
 > Vega Stage
 
+![M.Bison Stage](https://cdn.discordapp.com/attachments/556547182443102260/556813987430531081/M.Bison-SF2-Stage.png)
 > M. Bison Stage
 
 There are also Bonus stages which propose different challenges which the player has to complete in certain amounts of time.
 
 **Car Stage**:The player is made to destroy a car in 40 seconds or less to complete successfully the stage.
+
+![Car Stage](https://cdn.discordapp.com/attachments/556547182443102260/556814005822423040/SF2-Bonus-Stage-Car.png)
 > Car Stage
 
 **Barrels Stage**:The player is tasked with destroying falling barrels, the timer being 20 seconds.
+
+![Barrels Stage](https://cdn.discordapp.com/attachments/556547182443102260/556814000000729088/SF2-Bonus-Stage-Barrels.png)
 > Barrels Stage
 
 **Drums Stage**:The player is made to destroy multiple burning oil drums stacked in 40 seconds or less.
+
+![Drums Stage](https://cdn.discordapp.com/attachments/556547182443102260/556814011010908170/SF2-Bonus-Stage-Flames.png)
 > Drums Stage
 
 ## Gameplay Mechanics
