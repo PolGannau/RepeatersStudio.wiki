@@ -63,4 +63,4 @@
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/UI) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/Art)
 
-[Go to Top](#game-music)
+[Go to Top](#page-index)
