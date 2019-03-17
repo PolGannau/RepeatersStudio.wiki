@@ -747,6 +747,19 @@ If near the opponent, the player can hold ![backwards](https://cdn.discordapp.co
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |2|2|8|4|4|4|~|
 
+* **Neutral Jumping LK:**
+
+|     Damage    |10 |
+|:-------------:|:-:|
+|        Stun   |1~7|
+|     Stun Timer|40 |
+
+|![njlk1](http://wiki.shoryuken.com/images/8/83/Sf2ww-ryu-njlk-s1.png)|
+![njlk2](http://wiki.shoryuken.com/images/9/91/Sf2ww-ryu-njlk-a.png)|
+![njlk3](http://wiki.shoryuken.com/images/3/3d/Sf2ww-ryu-njlk-r1.png)|
+|:-:|:-:|:-:|
+|3|40|~|
+
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
 
