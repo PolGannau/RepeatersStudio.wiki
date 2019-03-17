@@ -634,7 +634,7 @@ The 8 directional stick performed different actions in each position:
 
 * **Crouching MK:**
 
-|     Damage    |16 |
+|     Damage    |14 |
 |:-------------:|:-:|
 |        Stun   |5~11|
 |     Stun Timer|60 |
@@ -642,33 +642,32 @@ The 8 directional stick performed different actions in each position:
 | Special Cancel|Yes|
 |Frame Advantage|+6|
 
-|![cmk1](http://wiki.shoryuken.com/images/e/e5/Sf2ww-ryu-clmk-s1.png)|
-![cmk2](http://wiki.shoryuken.com/images/2/2b/Sf2ww-ryu-clmk-s2.png)|
-![cmk3](http://wiki.shoryuken.com/images/b/b9/Sf2ww-ryu-clmk-a.png)|
-![cmk4](http://wiki.shoryuken.com/images/2/2b/Sf2ww-ryu-clmk-s2.png)|
-![cmk5](http://wiki.shoryuken.com/images/e/e5/Sf2ww-ryu-clmk-s1.png)|
-![cmk6](http://wiki.shoryuken.com/images/b/be/Sf2ww-ryu-mk-r1.png)|
+|![cmk1](http://wiki.shoryuken.com/images/c/cc/Sf2ww-ryu-crlk-s1.png)|
+![cmk2](http://wiki.shoryuken.com/images/1/1b/Sf2ww-ryu-crlk-s2.png)|
+![cmk3](http://wiki.shoryuken.com/images/6/60/Sf2ww-ryu-crmk-a.png)|
+![cmk4](http://wiki.shoryuken.com/images/1/1b/Sf2ww-ryu-crlk-s2.png)|
+![cmk5](http://wiki.shoryuken.com/images/c/cc/Sf2ww-ryu-crlk-s1.png)|
+![cmk6](http://wiki.shoryuken.com/images/4/4c/Sf2ww-ryu-crlp-r1.png)|
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|2|1|6|4|4|1|
+|1|2|6|4|4|1|
 
 * **Crouching HK:**
 
-|     Damage    |24,6 |
+|     Damage    |22 |
 |:-------------:|:-:|
 |        Stun   |11~17|
 |     Stun Timer|80 |
 |   Chain Cancel|No|
-| Special Cancel|No|
-|Frame Advantage|+8|
+| Special Cancel|Yes|
+|Frame Advantage|+2|
 
-|![chk1](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
-![chk2](http://wiki.shoryuken.com/images/e/ec/Sf2ww-ryu-clhk-s1.png)|
-![chk3](http://wiki.shoryuken.com/images/1/13/Sf2ww-ryu-clhk-a1.png)|
-![chk4](http://wiki.shoryuken.com/images/6/66/Sf2ww-ryu-clhk-a2.png)|
-![chk5](http://wiki.shoryuken.com/images/e/ec/Sf2ww-ryu-clhk-s1.png)|
-![chk6](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-mp-s1.png)|
-|:-:|:-:|:-:|:-:|:-:|:-:|
-|3|4|8|4|10|1|
+|![chk1](http://wiki.shoryuken.com/images/5/5d/Sf2ww-ryu-crhk-s1.png)|
+![chk2](http://wiki.shoryuken.com/images/c/c8/Sf2ww-ryu-crhk-a.png)|
+![chk3](http://wiki.shoryuken.com/images/7/78/Sf2ww-ryu-crhk-s2.png)|
+![chk4](http://wiki.shoryuken.com/images/c/c0/Sf2ww-ryu-crhk-r1.png)|
+![chk5](http://wiki.shoryuken.com/images/5/5e/Sf2ww-ryu-crhk-r2.png)|
+|:-:|:-:|:-:|:-:|:-:|
+|3|6|6|8|11|
 
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
