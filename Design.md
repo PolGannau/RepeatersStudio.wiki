@@ -271,6 +271,7 @@ The 8 directional stick performed different actions in each position:
 | ![backwards](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png) | Block standing attacks. |
 | ![crouchback](https://cdn.discordapp.com/attachments/556547182443102260/556865467524841493/Secuencia_db.png) | Block crouching attacks. |
 
+If near the opponent, the player can hold ![backwards](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png) or ![forward](https://cdn.discordapp.com/attachments/556547182443102260/556865476928733214/Secuencia_f.png) and a specific kick or punch button (commonly the heavy punch one) in order to throw his enemy in the direction previously signaled. Some characters have grabs instead of throws, which deal less damage in a longer periode of time. 
 
 #### Character Combos:
 
