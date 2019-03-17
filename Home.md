@@ -3,7 +3,9 @@
 <p align="center">
   <img width="460" height="300" src="https://vignette.wikia.nocookie.net/streetfighter/images/a/a1/SF2-title.jpg/revision/latest">
 </p>
+
 > *Street Fighter Title Screen*
+
 
 
 The **Street Fighter II: The World Warrior** is a game developed and released in 1991 by Capcom. It is found in the genre of fighting games originally playable in an arcade machine.
