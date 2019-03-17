@@ -2316,4 +2316,4 @@ HP version:
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
 
-[Go to Top](#narrative-structure)
+[Go to Top](#page-index)
