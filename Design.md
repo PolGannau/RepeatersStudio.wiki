@@ -168,7 +168,18 @@ Movement mechanics and fighting mechanics are combined to perform special attack
 Lastly we find the winning or loosing mechanics in the game. These are simple, beat your opponent before the timer runs out (the timer being 99 seconds) or be the one who dealt more damage when the time runs out. 
 
 ### Difficulty
+
+Street Fighter II: The World Warrior is a relatively simple game. That is not to say it is easy, since fighting games usually have a high skill ceiling, but considering the amount of different combinations given us, the number is pretty low, making the skill floor quite approachable. 
+
+If we look at the Story Mode, its difficulty is quite tame. The player will usually be able to trap the AI opponent through crowd control loops or ranged attacks, making for an easy clear.
+
+However, the 1v1 aspect of the game is what makes it great, and because of that we must consider what general difficulty playing against another player poses. With that in mind, we can say that the game is on the easier side, considering the amount of controls and special attacks per character are low, and there isn't as many information to have in mind when playing (contrary to some of its contemporaries like Samurai Showdown). The characters in game all also have pretty clear playstyles which makes for a clean and simple gameplay in the end. 
+
+
 ### Controls and Actions
+
+Street Fighter II: The World Warrior 
+
 ### Frame Data
 ### Character Hitboxes
 
