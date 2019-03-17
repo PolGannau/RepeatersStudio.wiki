@@ -2204,98 +2204,114 @@ Hold:
 ![throw](http://wiki.shoryuken.com/images/d/d8/Sf2ww-blankaa-throw.png)
 
 ##### Special Moves
-* **Sumo Headbutt:**
+* **Electri Thunder:**
 
-|     Damage    |18/26/28|
+LP version:
+
+|     Damage    |28|
 |:-------------:|:-:|
 |        Stun   |13~19|
 |     Stun Timer|120 |
-|Frame Advantage|-11/-14,KD/-4|
+|Frame Advantage|-23|
 
 |
-|![h1](http://wiki.shoryuken.com/images/3/3e/Sf2ww-honda-hblp-s0-2.png)|
-![h2](http://wiki.shoryuken.com/images/b/bb/Sf2ww-honda-hblp-s3-6.png)|
-![h3](http://wiki.shoryuken.com/images/5/5b/Sf2ww-honda-hblp-s7-12.png)|
-![h4](http://wiki.shoryuken.com/images/2/29/Sf2ww-honda-hblp-a0-2.png)|
-![h5](http://wiki.shoryuken.com/images/6/6a/Sf2ww-honda-hblp-a3-5.png)|
-![h6](http://wiki.shoryuken.com/images/2/27/Sf2ww-honda-hblp-a6-8.png)|
-![h7](http://wiki.shoryuken.com/images/0/0b/Sf2ww-honda-hblp-r0-3f.png)|
-![h8](http://wiki.shoryuken.com/images/c/c0/Sf2ww-honda-hblp-r4-7f.png)|
-![h9](http://wiki.shoryuken.com/images/c/c3/Sf2ww-honda-hblp-r8-11f.png)|
-![h10](http://wiki.shoryuken.com/images/1/10/Sf2ww-honda-hblp-r12.png)|
-![h11](http://wiki.shoryuken.com/images/6/6a/Sf2ww-honda-hblp-r13.png)|
-![h12](http://wiki.shoryuken.com/images/1/17/Sf2ww-honda-hblp-r14.png)|
-![h13](http://wiki.shoryuken.com/images/0/04/Sf2ww-honda-hblp-r15.png)|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|   Jab|3|4|6|3|3|22|4|4|4|8|2|2|1|
-|Strong|1|3|4|2|2|2|53|4|4|4|8|2|2|1|
-|Fierce|-|1|4|1|1|63|4|4|4|8|2|2|1|
+|![h1](http://wiki.shoryuken.com/images/7/76/Sf2ww-blanka-cllp-r3.png)|
+![h2](http://wiki.shoryuken.com/images/d/d1/Sf2ww-blanka-elec-lp-a.png)|
+|:-:|:-:|
+|8|52+|
 
-* **One Hundred Slaps:**
+MP version:
 
-Startup:
-
-|
-|![h1](http://wiki.shoryuken.com/images/e/e4/Sf2ww-honda-ohs-s1.png)|
-![h2](http://wiki.shoryuken.com/images/8/85/Sf2ww-honda-ohs-s2.png)|
-|:-:|:-:|:-:|
-|   Jab|4|4|
-|Strong|4|4|
-|Fierce|4|4|
-
-Active:
-
-|     Damage    |24/26/28|
+|     Damage    |32|
 |:-------------:|:-:|
 |        Stun   |13~19|
 |     Stun Timer|120 |
-|Frame advantage|-|
+|Frame Advantage|KD/-4|
 
 |
-|![h1](http://wiki.shoryuken.com/images/7/79/Sf2ww-honda-ohh-a1.png)|
-![h2](http://wiki.shoryuken.com/images/6/6e/Sf2ww-honda-ohh-a2.png)|
-![h3](http://wiki.shoryuken.com/images/d/d0/Sf2ww-honda-a3.png)|
-![h4](http://wiki.shoryuken.com/images/8/8f/Sf2ww-honda-ohh-a4.png)|
-![h5](http://wiki.shoryuken.com/images/0/09/Sf2ww-honda-ohh-a5.png)|
-![h6](http://wiki.shoryuken.com/images/0/0a/Sf2ww-honda-ohh-a6.png)|
-![h7](http://wiki.shoryuken.com/images/8/85/Sf2ww-honda-ohs-s2.png)|
-![h8](http://wiki.shoryuken.com/images/e/e4/Sf2ww-honda-ohs-s1.png)|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|   Jab|4|4|4|4|4|4|4|4|1|1|
-|Strong|2|2|2|2|2|2|2|2|3|1|
-|Fierce|1|1|1|1|1|1|1|1|5|1|
+|![h1](http://wiki.shoryuken.com/images/7/76/Sf2ww-blanka-cllp-r3.png)|
+![h2](http://wiki.shoryuken.com/images/d/d1/Sf2ww-blanka-elec-lp-a.png)|
+|:-:|:-:|
+|8|34+|
+
+HP version:
+
+|     Damage    |36|
+|:-------------:|:-:|
+|        Stun   |13~19|
+|     Stun Timer|120 |
+|Frame Advantage|+9|
+
+|
+|![h1](http://wiki.shoryuken.com/images/7/76/Sf2ww-blanka-cllp-r3.png)|
+![h2](http://wiki.shoryuken.com/images/d/d1/Sf2ww-blanka-elec-lp-a.png)|
+|:-:|:-:|
+|8|25+|
+
+* **Rolling Attack:**
+
+LP/MP version:
+
+|     Damage    |22/24|
+|:-------------:|:-:|
+|        Stun   |13~19|
+|     Stun Timer|120 |
+|Frame Advantage|-17|
+
+|
+|![h1](http://wiki.shoryuken.com/images/2/2c/Sf2ww-blanka-roll-lp-a1.png)|
+|:-:|
+|25|
+
+HP version:
+
+|     Damage    |26|
+|:-------------:|:-:|
+|        Stun   |13~19|
+|     Stun Timer|120 |
+|Frame Advantage|-17|
+
+|
+|![h1](http://wiki.shoryuken.com/images/2/2c/Sf2ww-blanka-roll-lp-a1.png)|
+|:-:|
+|~|
 
 ##### Misc Animations
 
-|![wb](http://wiki.shoryuken.com/images/6/6c/Sf2ww-honda-bwd.png)|
-![n](http://wiki.shoryuken.com/images/6/6a/Sf2ww-honda-lp-s0.png)|
-![wf](http://wiki.shoryuken.com/images/e/e4/Sf2ww-honda-fwd.png)|
-![c](http://wiki.shoryuken.com/images/0/06/Sf2ww-honda-cr.png)|
+|![wb](http://wiki.shoryuken.com/images/a/a3/Sf2ww-blanka-bwd.png)|
+![n](http://wiki.shoryuken.com/images/7/76/Sf2ww-blanka-cllp-r3.png)|
+![wf](http://wiki.shoryuken.com/images/3/3b/Sf2ww-blanka-fwd.png)|
+![c](http://wiki.shoryuken.com/images/d/d2/Sf2ww-blanka-crlp-r3.png)|
 |:-------:|:-----:|:----------:|:----:|
 |Walk back|Neutral|Walk Forward|Crouch|
 
 * **Standing Reel:**
 
-![sr1](http://wiki.shoryuken.com/images/6/6d/Sf2ww-honda-reel1.png)
-![sr2](http://wiki.shoryuken.com/images/2/24/Sf2ww-honda-reel2.png)
-![sr3](http://wiki.shoryuken.com/images/6/64/Sf2ww-honda-reel3.png)
+![sr1](http://wiki.shoryuken.com/images/5/51/Sf2ww-blanka-reel1.png)
+![sr2](http://wiki.shoryuken.com/images/a/a0/Sf2ww-blanka-reel2.png)
+![sr3](http://wiki.shoryuken.com/images/7/79/Sf2ww-blanka-reel3.png)
+![sr4](http://wiki.shoryuken.com/images/f/f0/Sf2ww-blanka-reel4.png)
 
 * **Standing Gut Reel:**
 
-![sgr1](http://wiki.shoryuken.com/images/9/96/Sf2ww-honda-gutreel1.png)
-![sgr2](http://wiki.shoryuken.com/images/1/15/Sf2ww-honda-gutreel2.png)
-![sgr3](http://wiki.shoryuken.com/images/c/c5/Sf2ww-honda-gutreel3.png)
+![sgr1](http://wiki.shoryuken.com/images/2/2c/Sf2ww-blanka-gutreel1.png)
+![sgr2](http://wiki.shoryuken.com/images/1/17/Sf2ww-blanka-gutreel2.png)
+![sgr3](http://wiki.shoryuken.com/images/5/59/Sf2ww-blanka-gutreel3.png)
+![sgr4](http://wiki.shoryuken.com/images/c/cd/Sf2ww-blanka-gutreel4.png)
 
 * **Crouching Reel:**
 
-![cr1](http://wiki.shoryuken.com/images/8/81/Sf2ww-honda-creel1.png)
-![cr2](http://wiki.shoryuken.com/images/1/12/Sf2ww-honda-creel2.png)
+![cr1](http://wiki.shoryuken.com/images/e/ef/Sf2ww-blanka-creel1.png)
+![cr2](http://wiki.shoryuken.com/images/d/d2/Sf2ww-blanka-creel2.png)
+![cr3](http://wiki.shoryuken.com/images/8/89/Sf2ww-blanka-creel3.png)
 
 * **Dizzy:**
 
-![d1](http://wiki.shoryuken.com/images/2/26/Sf2ww-honda-dizzy1.png)
-![d2](http://wiki.shoryuken.com/images/5/5b/Sf2ww-honda-dizzy2.png)
-![d3](http://wiki.shoryuken.com/images/2/29/Sf2ww-honda-dizzy3.png)
+![d1](http://wiki.shoryuken.com/images/6/63/Sf2ww-blanka-dizzy1.png)
+![d2](http://wiki.shoryuken.com/images/4/4e/Sf2ww-blanka-dizzy2.png)
+![d3](http://wiki.shoryuken.com/images/d/db/Sf2ww-blanka-dizzy3.png)
+![d4](http://wiki.shoryuken.com/images/f/fb/Sf2ww-blanka-dizzy4.png)
+![d5](http://wiki.shoryuken.com/images/c/ca/Sf2ww-blanka-dizzy5.png)
 
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
