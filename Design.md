@@ -14,12 +14,6 @@
 
 > [Frame Data and Hitboxes](#frame-data-and-hitboxes)
 
-* > [Ryu](#ryu)
-
-* > [E.Honda](#e-honda)
-
-* > [Blanka](#blanka)
-
 ## Narrative Structure
 
 **Street Fighter II: World Warrior** has little to no narrative structure, relying in a simple linear story mode, which only differs in opponent order and ending for each character, simply giving us a glimpse at their personalities through the victory quotes and the final scene which shows us the realisation of each character after winning, letting the player see the aftermatch of the tournament, in each scenario explaining a different story.
@@ -2312,6 +2306,8 @@ HP version:
 ![d3](http://wiki.shoryuken.com/images/d/db/Sf2ww-blanka-dizzy3.png)
 ![d4](http://wiki.shoryuken.com/images/f/fb/Sf2ww-blanka-dizzy4.png)
 ![d5](http://wiki.shoryuken.com/images/c/ca/Sf2ww-blanka-dizzy5.png)
+
+
 
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
