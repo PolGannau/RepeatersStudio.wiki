@@ -2302,7 +2302,21 @@ HP version:
 ![d4](http://wiki.shoryuken.com/images/f/fb/Sf2ww-blanka-dizzy4.png)
 ![d5](http://wiki.shoryuken.com/images/c/ca/Sf2ww-blanka-dizzy5.png)
 
+The same information about the other characters is here:
 
+[**Guile**](http://wiki.shoryuken.com/Street_Fighter_2:_World_Warrior/Guile)
+
+[**Ken**](http://wiki.shoryuken.com/Street_Fighter_2:_World_Warrior/Ken)
+
+[**Chun-li**](http://wiki.shoryuken.com/Street_Fighter_2:_World_Warrior/Chun-Li)
+
+[**Zangief**](http://wiki.shoryuken.com/Street_Fighter_2:_World_Warrior/Zangief)
+
+[**Dhalism**](http://wiki.shoryuken.com/Street_Fighter_2:_World_Warrior/Dhalsim)
+
+All credit for all the frame data and hitboxes information to:
+
+[http://wiki.shoryuken.com/Main_Page](http://wiki.shoryuken.com/Main_Page)
 
 [< Previous Page](https://github.com/PolGannau/RepeatersStudio/wiki/General-Analysis) /
 [Next Page >](https://github.com/PolGannau/RepeatersStudio/wiki/UI)
