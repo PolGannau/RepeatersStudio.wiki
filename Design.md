@@ -165,6 +165,11 @@ M. Bison is the final boss for Street Fighter II: World Warrior. He's the head o
 
 M. Bison uses hard hitting attacks and gap closers in combination to leave little room for action. 
 
+![Roster](https://cdn.discordapp.com/attachments/556547182443102260/556824134731038751/streetfighter2-character-art-complete-file.png)
+
+> From left to right in the first row: Ryu, Ken, Guile. Chun-Li, Dhalsim and E.Honda.
+> From left to right in the second row: Zangief, Blanka, Balrog, Vega, Sagat and M. Bison.
+
 ## Stages
 
 All the stages that are seen through 1v1 mode and story mode are just different in appareance, making them the same and having no impact or effect in the gameplay. There's one for each character, playable and non playable.
