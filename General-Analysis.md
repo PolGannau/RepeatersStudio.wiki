@@ -97,6 +97,25 @@ The series is about to add another game title, *Samurai Shodown VII* early summe
 ## Market Positioning
 Due to the low stock the games were selling for seven times the cost ($119.19 or $213 in 2019).
 The original arcade version of the game, was awarded as the *Best Game of 1991* in their *Fifth Annual Grand Prize* and also won in the genre of *Best Action Game*.
+All version of *Street Fighter II* are estimated to have grossed a total of **10,61 billion** in revenue, mostly from the arcade market, making it one of the top three highest-grossing video games of all time, after *Space Invaders (1978)* and *Pac-Man (1980)*.
+
+The company sold more than 60,000 video game arcade cabinets of the original version of *Street Fighter II*, followed by *Street Fighter II: Champion Edition* of which 140,000 cabinets were sold only in Japan, were each one had a price of $1,300, amounting to $182 million. Here is more data:
+
+|       **Game**       |       **Cabinet Sales**      |
+|:--------------------:|:----------------------------:|
+| *The World Warrior*  |     60,000+ (as of 2001)     |
+|*The Champion Edition*|140,000+ in Japan (as of 1992)|
+|       *Turbo*        |              __              |
+|       **Total**      |         **200,000+**         |
+
+**Coin Revenue (USS):**
+
+|      **No Inflation**      |  **2019 Inflation**  |
+|:--------------------------:|:--------------------:|
+| $687 million+ (as of 1995) |       $1,26 billion+ |
+|$1,625 billion+ (as of 1995)|        $2,9 billion+ |
+|           Unknown          |              Unknown |
+|         **$2,312 billion+**|   **$4,25 billion+** |
 
 ## History of the Game
 
