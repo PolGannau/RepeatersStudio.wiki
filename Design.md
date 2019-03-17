@@ -126,7 +126,39 @@ M. Bison is the final boss for Street Fighter II: World Warrior. He's the head o
 M. Bison uses hard hitting attacks and gap closers in combination to leave little room for action. 
 
 ## Stages
+
+All the stages that are seen through 1v1 mode and story mode are just different in appareance, making them the same and having no impact or effect in the gameplay. There's one for each character, playable and non playable.
+
+> Ryu Stage
+> Chun-Li Stage
+> Ken Stage
+> E.Honda Stage
+> Blanka Stage
+> Guile Stage
+> Dhalsim Stage
+> Zangief Stage
+> Balrog Stage
+> Sagat Stage
+> Vega Stage
+> M. Bison Stage
+
+There are also Bonus stages which propose different challenges which the player has to complete in certain amounts of time.
+
+**Car Stage**:The player is made to destroy a car in 40 seconds or less to complete successfully the stage.
+> Car Stage
+
+**Barrels Stage**:The player is tasked with destroying falling barrels, the timer being 20 seconds.
+> Barrels Stage
+
+**Drums Stage**:The player is made to destroy multiple burning oil drums stacked in 40 seconds or less.
+> Drums Stage
+
 ## Gameplay Mechanics
+
+Street Fighter II: The World Warrior wanted to separate itself from the very first installment of the franchise. which seemed more like an arcade beat'em up than a fighting game. in order to do so, the need for a gameplay that really felt like a fight was needed.
+
+First of all we f
+
 ### Difficulty
 ### Controls and Actions
 ### Frame Data
