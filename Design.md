@@ -263,27 +263,25 @@ Street Fighter II: The World Warrior used to be played with an 8 directional gam
 
 The 8 directional stick performed different actions in each position:
 
+| Input | Outcome |
+| --- | --- |
 |![forward](https://cdn.discordapp.com/attachments/556547182443102260/556865476928733214/Secuencia_f.png)or![backwards](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png)| Move forward or backwards. | 
-| --- | --- |
 | ![jumpback](https://cdn.discordapp.com/attachments/556547182443102260/556865483799003146/Secuencia_ub.png) or ![jump](https://cdn.discordapp.com/attachments/556547182443102260/556865480061616128/Secuencia_u.png) or ![jumpforward](https://cdn.discordapp.com/attachments/556547182443102260/556865487640723467/Secuencia_uf.png) | Jump. Jumping diagonally propells the player in the direction in which the stick is moved. |
-| --- | --- |
 | ![crouchback](https://cdn.discordapp.com/attachments/556547182443102260/556865467524841493/Secuencia_db.png)or![crouch](https://cdn.discordapp.com/attachments/556547182443102260/556865464291164160/Secuencia_d.png)or![crouchfront](https://cdn.discordapp.com/attachments/556547182443102260/556865472071598090/Secuencia_df.png) | Crouch |
-| --- | --- |
-| ![backwards](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png) |
- Block standing attacks. |
-| --- | --- |
-| ![crouchback](https://cdn.discordapp.com/attachments/556547182443102260/556865467524841493/Secuencia_db.png) |
- Block crouching attacks. |
-| --- | --- |
+| ![backwards](https://cdn.discordapp.com/attachments/556547182443102260/556865458758746182/Secuencia_b.png) | Block standing attacks. |
+| ![crouchback](https://cdn.discordapp.com/attachments/556547182443102260/556865467524841493/Secuencia_db.png) | Block crouching attacks. |
+
 
 #### Character Combos:
 
 **Ryu**
 
+| Input | Outcome |
+| --- | --- |
 | ![quarter1](https://cdn.discordapp.com/attachments/556547182443102260/556869018485653515/Secuencia_qcf.png)+![punch](https://cdn.discordapp.com/attachments/556547182443102260/556869013578448896/Secuencia_p.png) | Hadoken |
-| --- | --- |
-| --- | --- |
-| --- | --- |
+| ![quarter2](https://cdn.discordapp.com/attachments/556547182443102260/556869015839047680/Secuencia_qcb.png)+![kick](https://cdn.discordapp.com/attachments/556547182443102260/556869045488451604/Secuencia_k.png) | Tatsumaki Senpukyaku |
+| ![z](https://cdn.discordapp.com/attachments/556547182443102260/556868900218994689/Secuencia_dp.png)+![punch](https://cdn.discordapp.com/attachments/556547182443102260/556869013578448896/Secuencia_p.png) | Shoryuken |
+
 
 **Chun-Li**
 | --- | --- |
