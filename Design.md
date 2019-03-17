@@ -16,7 +16,7 @@
 
 * > [Ryu](#ryu)
 
-* > [E.Honda](#honda)
+* > [E.Honda](#e-honda)
 
 ## Narrative Structure
 
@@ -997,7 +997,7 @@ Recovery:
 ![d2](http://wiki.shoryuken.com/images/0/0f/Sf2ww-ryu-dizzy2.png)
 ![d3](http://wiki.shoryuken.com/images/3/3d/Sf2ww-ryu-dizzy3.png)
 
-#### Hodna
+#### E Honda
 ##### Standing Normals
 * **Standing LP:**
 
