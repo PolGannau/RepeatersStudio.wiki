@@ -129,17 +129,29 @@ M. Bison uses hard hitting attacks and gap closers in combination to leave littl
 
 All the stages that are seen through 1v1 mode and story mode are just different in appareance, making them the same and having no impact or effect in the gameplay. There's one for each character, playable and non playable.
 
+
 > Ryu Stage
+
 > Chun-Li Stage
+
 > Ken Stage
+
 > E.Honda Stage
+
 > Blanka Stage
+
 > Guile Stage
+
 > Dhalsim Stage
+
 > Zangief Stage
+
 > Balrog Stage
+
 > Sagat Stage
+
 > Vega Stage
+
 > M. Bison Stage
 
 There are also Bonus stages which propose different challenges which the player has to complete in certain amounts of time.
@@ -178,7 +190,26 @@ However, the 1v1 aspect of the game is what makes it great, and because of that 
 
 ### Controls and Actions
 
-Street Fighter II: The World Warrior 
+**Basic Controls**
+
+#### Character Combos
+
+**Ryu**
+
+**Chun-Li**
+
+**Ken**
+
+**E.Honda**
+
+**Blanka**
+
+**Zangief**
+
+**Guile**
+
+**Dhalsim**
+
 
 ### Frame Data
 ### Character Hitboxes
